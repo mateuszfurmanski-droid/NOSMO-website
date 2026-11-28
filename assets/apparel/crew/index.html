@@ -129,7 +129,7 @@ body:has(#photo-viewer[open]){overflow:hidden}
     "name": "LEO Newport",
     "group": "T-shirts",
     "hiVis": true,
-    "detail": "Yellow \u00b7 V-neck \u00b7 Print approval pending",
+    "detail": "Yellow \u00b7 V-neck \u00b7 Hex Fade 06 \u00b7 Compact mark \u00b7 Print approval pending",
     "image": "https://nosmotechnology.co.uk/assets/apparel/details/leo-newport-yellow-card.webp",
     "sizes": [
       "S",
@@ -148,8 +148,26 @@ body:has(#photo-viewer[open]){overflow:hidden}
     "name": "Helly Hansen Lifa Active 75113",
     "group": "T-shirts",
     "hiVis": true,
-    "detail": "Yellow \u00b7 Technical tee \u00b7 Print approval pending",
+    "detail": "Yellow \u00b7 Technical tee \u00b7 Hex Fade 06 \u00b7 Compact mark \u00b7 Print approval pending",
     "image": "https://nosmotechnology.co.uk/assets/apparel/details/hh-75113-yellow-card.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ]
+  },
+  {
+    "id": "vector-lattice-10",
+    "name": "Vector Lattice 10",
+    "group": "T-shirts",
+    "hiVis": true,
+    "detail": "HH 75113 concept \u00b7 Full-garment design \u00b7 Sample enquiry",
+    "image": "https://nosmotechnology.co.uk/assets/apparel/details/vector-lattice-10-card.webp",
     "sizes": [
       "XS",
       "S",
@@ -201,7 +219,7 @@ body:has(#photo-viewer[open]){overflow:hidden}
     "name": "STONEKIT 84628",
     "group": "Polos",
     "hiVis": true,
-    "detail": "Yellow \u00b7 Polo \u00b7 Print approval pending",
+    "detail": "Yellow \u00b7 Polo \u00b7 Hex Fade 06 \u00b7 Compact mark \u00b7 Print approval pending",
     "image": "https://nosmotechnology.co.uk/assets/apparel/details/stonekit-84628-yellow-card.webp",
     "sizes": [
       "S",
@@ -233,7 +251,7 @@ body:has(#photo-viewer[open]){overflow:hidden}
     "name": "AWDis Cool T JC002",
     "group": "Long sleeves",
     "hiVis": false,
-    "detail": "Jet Black \u00b7 Quantum 09",
+    "detail": "Jet Black \u00b7 Quantum 09 \u00b7 Large QR edition",
     "image": "https://nosmotechnology.co.uk/assets/apparel/details/awdis-jc002-black-card.webp",
     "sizes": [
       "S",
@@ -285,7 +303,7 @@ const $=id=>document.getElementById(id);
 const selected=new Map(), cards=new Map();
 let group='All',pendingKey='',lastBody='',busy=false;
 const el=(tag,cls,txt)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(txt)node.textContent=txt;return node};
-const galleryRevision = '?rev=06-r2';
+const galleryRevision = '?rev=type-r3';
 const revisedPrints = new Set(['leo-newport-yellow','hh-75113-yellow','stonekit-84628-yellow']);
 const photoViewer = $('photo-viewer');
 const photoStage = $('photo-stage');
@@ -293,6 +311,14 @@ const zoomIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" str
 let activePhotoButton;
 function photoViews(model) {
  const source = model.image.replace(/-card\.webp$/,'.webp');
+ if (model.id === 'vector-lattice-10') {
+   const base = source.slice(0,-5);
+   return [
+     {name:'On garment',url:source},
+     {name:'Sleeve',url:base + '-sleeve.webp'},
+     {name:'Back mark',url:base + '-back-mark.webp'}
+   ];
+ }
  if (!revisedPrints.has(model.id)) return [{name:'On garment',url:source}];
  const base = source.slice(0,-5);
  return [
