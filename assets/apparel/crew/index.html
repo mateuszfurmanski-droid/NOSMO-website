@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Outfit your crew | NOSMO Work Apparel</title>
+<style>
+:root{color-scheme:dark;--ink:#f2f4ed;--mute:#b2b6ac;--lime:#deff22;--line:#44483e;background:#11130f;color:var(--ink);font-family:Inter,Arial,sans-serif}*{box-sizing:border-box}body{margin:0}main{max-width:1120px;margin:auto;padding:clamp(16px,4vw,48px);padding-bottom:70px}h1,h2,h3,p{margin:0}h1,h2{font-weight:850;letter-spacing:-.048em}h1{font-size:clamp(36px,6vw,70px);line-height:.98}h2{font-size:clamp(28px,4vw,44px);margin:24px 0 14px}header p,.sub{color:var(--mute);line-height:1.5}header p{margin-top:12px}.filters,.actions{display:flex;gap:7px;flex-wrap:wrap;margin:20px 0}.filters button,.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:25px;padding:9px 15px}button,input,textarea,select{font:inherit}button,a,input[type=checkbox]{cursor:pointer}button{font-weight:700}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--lime);outline-offset:3px}.filters [aria-pressed=true]{background:var(--ink);color:#171914}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}.card{background:#20231e;border:1px solid var(--line);border-radius:10px;overflow:hidden}.card.active{border-color:var(--lime)}.pick{display:block;cursor:pointer}.pick img{width:100%;height:clamp(125px,15vw,172px);background:#191c18;object-fit:contain;display:block}.copy{padding:13px 14px;display:block}.title{display:flex;gap:8px;align-items:start;font-size:17px;font-weight:700;line-height:1.14}.title input{width:20px;height:20px;accent-color:var(--lime);margin:0;flex:none}.detail{display:block;color:var(--mute);font-size:13px;line-height:1.4;margin:6px 0 0 28px}.edit{border-top:1px solid var(--line);padding:12px 14px}.edit label,fieldset label,.fields label{display:block;font-size:14px;font-weight:650}.edit input,.fields input,.fields select,.fields textarea{width:100%;margin-top:6px;border:1px solid #62685b;color:var(--ink);background:#10120e;border-radius:5px;padding:10px;min-height:42px}.edit input[type=number]{max-width:95px}.edit label+label{margin-top:10px}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:800px}.wide{grid-column:1/-1}.fields textarea{min-height:110px;resize:vertical}.fields small{font-weight:400;color:var(--mute)}[hidden]{display:none!important}.bar{position:sticky;bottom:0;background:#24271ff5;border:1px solid #606650;border-radius:9px;margin:15px 0 0;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}.cta{background:var(--lime);color:#171914;border:0;border-radius:6px;padding:13px 18px;font-weight:780}.cta:disabled{background:#515548;color:#e3e5dd;cursor:default}.error{color:#ffb8a4;margin:10px 0}.review{padding:0;list-style:none;max-width:800px}.review li{border-bottom:1px solid var(--line);padding:10px 0;display:flex;gap:12px;justify-content:space-between}.review small{display:block;color:var(--mute);margin-top:3px}.ref{color:var(--lime);font-size:24px;font-weight:bold;margin:16px 0}.honey{position:absolute;left:-10000px;top:auto}.topline{font-size:12px;letter-spacing:.1em;font-weight:bold;color:var(--lime);margin-bottom:12px}.actions{align-items:center}.shop{color:var(--ink)}@media(max-width:720px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.title{font-size:15px}.copy{padding:10px}.detail{margin-left:0}.fields{grid-template-columns:1fr}.pick img{height:130px}}@media(max-width:370px){.grid{grid-template-columns:1fr}.bar{flex-wrap:wrap}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style></head><body><main>
+<header><div class="topline">NOSMO WORK APPAREL</div><h1>Outfit your crew</h1><p>Mix garments and colours in one quote. Choose how many you need of each.</p></header>
+<section id="selection" aria-labelledby="choose"><h2 id="choose" tabindex="-1">Choose garments</h2><nav class="filters" id="filters" aria-label="Filter garments"></nav><div class="grid" id="cards"></div><p id="pickerr" class="error" role="alert"></p><div class="bar"><strong id="total" aria-live="polite">0 garments selected</strong><button type="button" class="cta" id="next">Review selection</button></div></section>
+<section id="details" hidden aria-labelledby="reviewTitle"><h2 id="reviewTitle" tabindex="-1">Your crew request</h2><ul class="review" id="review"></ul><button class="ghost" type="button" id="back">Edit garments</button>
+<h2>Quote details</h2><form id="request"><div class="fields"><label>Contact name<input name="name" autocomplete="name" maxlength="120" required></label><label>Company or team<input name="company" autocomplete="organization" maxlength="140" required></label><label>Email for your quote<input type="email" name="email" autocomplete="email" maxlength="254" required></label><label>Delivery postcode <small>(optional)</small><input name="postcode" autocomplete="postal-code" maxlength="80"></label><label>What branding do you need?<select name="branding"><option>Undecided</option><option>NOSMO print</option><option>Add our company logo</option><option>Both logos</option></select></label><label>When do you need it? <small>(optional)</small><input type="date" name="deadline"></label><label class="wide">Anything else we should know? <small>(optional)</small><textarea name="notes" placeholder="Logo placement, artwork preferences, delivery instructions or a question for NOSMO…" maxlength="2500"></textarea></label></div><label class="honey" aria-hidden="true">Website<input tabindex="-1" name="website" autocomplete="off"></label>
+<p class="error" id="status" role="alert"></p><div class="actions"><button class="cta" id="send">Send quote request</button><span class="sub">NOSMO will review quantities, availability and pricing.</span></div></form></section>
+<section id="complete" hidden><h2 id="done" tabindex="-1">Quote request received</h2><p>Your reference is</p><p class="ref" id="ref"></p><p class="sub">NOSMO will use the contact details you supplied to follow up.</p><div class="actions"><button class="ghost" type="button" id="another">Start another request</button></div></section><noscript>Enable JavaScript to select garments and submit your quote.</noscript></main>
+<script id="catalogue" type="application/json">[
+  {
+    "id": "quantum-09",
+    "name": "Quantum 09",
+    "group": "T-shirts",
+    "hiVis": false,
+    "detail": "Carbon & Lime \u00b7 Sample enquiry",
+    "image": "https://nosmotechnology.co.uk/assets/apparel/quantum-09-front.webp"
+  },
+  {
+    "id": "nosmo-core-tee-black",
+    "name": "NOSMO Core Tee",
+    "group": "T-shirts",
+    "hiVis": false,
+    "detail": "Black",
+    "image": "https://imgproxy.fourthwall.dev/NIMquVu36iOlqlpSYMp_URCA9mLTw0DOZHLcvALfsPg/w:720/sm:1/enc/V8ZCYNV1JXgE7aGo/ge_gwl3fvdXrHZmO/pO86vbmCVsYu5jBa/SRf0W7AfRLwXwPLX/iLNF_BZ8cMBxK5ji/FRfiJVcF62nd36yn/JCiUf5fjREeTu3Z1/UvhbBfFbN43Pfkgp/kTXgDz3OQRmhfPT4/uyG8DFV1YGIeusFI/0ge0a7LZT4QMj0IF/Lt27gjtnAPyXWJN9/3fPQuuj0lEIkoWnX/FvCSqQ.webp"
+  },
+  {
+    "id": "worksuit-heavy-tee-black",
+    "name": "WorkSuit Heavy Tee",
+    "group": "T-shirts",
+    "hiVis": false,
+    "detail": "Black",
+    "image": "https://imgproxy.fourthwall.dev/P38V6ZY6lofXUmDrDwf0RSjG2_ME_bgmHoO29uNLjl8/w:720/sm:1/enc/Co-PbCPR0XdemcuK/nCOHLk0plOvIGFhP/dLXx42y03gNAw6x7/7ffdX2ct50VcUrv1/uf1urjZhan-XcDem/FE3Eru-p2NiprRQS/h7j6GEfLPLgkKA5p/c5n1Oth8X4bRt0I-/qOhOmi_qUOjHFiCD/OyVZI5M3QFajmiXi/d4a561guS0nK_UeP/R6Wn-113cCUzlNsk/0qB1Zu3v7IG3c1Gt/aI0T1A.webp"
+  },
+  {
+    "id": "dual-mesh-06",
+    "name": "Dual Mesh 06",
+    "group": "T-shirts",
+    "hiVis": true,
+    "detail": "Hex Fade \u00b7 Two-layer mesh prototype",
+    "image": "https://nosmotechnology.co.uk/assets/apparel/dual-mesh-06-front.webp"
+  },
+  {
+    "id": "leo-newport-yellow",
+    "name": "LEO Newport",
+    "group": "T-shirts",
+    "hiVis": true,
+    "detail": "Yellow \u00b7 V-neck \u00b7 Print approval pending",
+    "image": "https://nosmotechnology.co.uk/assets/apparel/details/leo-newport-yellow-card.webp"
+  },
+  {
+    "id": "hh-75113-yellow",
+    "name": "Helly Hansen Lifa Active 75113",
+    "group": "T-shirts",
+    "hiVis": true,
+    "detail": "Yellow \u00b7 Technical tee \u00b7 Print approval pending",
+    "image": "https://nosmotechnology.co.uk/assets/apparel/details/hh-75113-yellow-card.webp"
+  },
+  {
+    "id": "awdis-jc001-yellow",
+    "name": "AWDis Cool T JC001",
+    "group": "T-shirts",
+    "hiVis": false,
+    "detail": "Electric Yellow \u00b7 Hex Fade 06",
+    "image": "https://nosmotechnology.co.uk/assets/apparel/details/awdis-jc001-yellow-card.webp"
+  },
+  {
+    "id": "awdis-jc001-black",
+    "name": "AWDis Cool T JC001",
+    "group": "T-shirts",
+    "hiVis": false,
+    "detail": "Jet Black \u00b7 Quantum 09",
+    "image": "https://nosmotechnology.co.uk/assets/apparel/details/awdis-jc001-black-card.webp"
+  },
+  {
+    "id": "stonekit-84628-yellow",
+    "name": "STONEKIT 84628",
+    "group": "Polos",
+    "hiVis": true,
+    "detail": "Yellow \u00b7 Polo \u00b7 Print approval pending",
+    "image": "https://nosmotechnology.co.uk/assets/apparel/details/stonekit-84628-yellow-card.webp"
+  },
+  {
+    "id": "nosmo-long-sleeve-black",
+    "name": "NOSMO Long Sleeve",
+    "group": "Long sleeves",
+    "hiVis": false,
+    "detail": "Black",
+    "image": "https://imgproxy.fourthwall.dev/V5EOOUDs8ZTPDRnlxw5Bi6Ndn3QG2hKOI5TN3Ge2xvg/w:720/sm:1/enc/7B8BT5RSbYPhMz_q/-6hS2ikjR0h16p3e/SSiryP1ykPGBj9Di/m9AQrGTu8beFd262/ExZogX8dgcmPl1l_/ZWNpmTnTsTH7ydxL/72iop7UMIoOcZvN9/Kqjlf-bkNASMjxH7/4Ah9H_8V1NnEL2eD/2O4_pQvvL2J6gtbx/0plYZTbrlS5VkEjN/wokjYD4HryhYquGY/qyHKmk_Eh_zuur_d/vT7u0g.webp"
+  },
+  {
+    "id": "awdis-jc002-black",
+    "name": "AWDis Cool T JC002",
+    "group": "Long sleeves",
+    "hiVis": false,
+    "detail": "Jet Black \u00b7 Quantum 09",
+    "image": "https://nosmotechnology.co.uk/assets/apparel/details/awdis-jc002-black-card.webp"
+  },
+  {
+    "id": "nosmo-system-hoodie-black",
+    "name": "NOSMO System Hoodie",
+    "group": "Hoodies",
+    "hiVis": false,
+    "detail": "Black",
+    "image": "https://imgproxy.fourthwall.dev/u7V0KF7fahu83XxuvKwKURlkqBkIwHPAmVVGGMcmxj8/w:720/sm:1/enc/XcGDwJ8NnVL20kD5/Nk8ak6m9Yn8f9EhB/nnZHD8vTI-Gw_5kI/9D4FdgGLuW8FZPZh/8eCpDnJzi-7EGfoB/fSOoQnhCQ_QdnfKh/-0Rrcocf5uRdLwcG/4EG3BFzkfIIxniLj/XuRXx35q-epORkXx/Z90XQLIifXZD1ub6/whKMksYnnn6E_WN3/oPxXTxUOXxvn7wu1/vqQbPbu9AhkSBkX2/ZSENeg.webp"
+  },
+  {
+    "id": "nosmo-zip-hoodie-black",
+    "name": "NOSMO Zip Hoodie",
+    "group": "Hoodies",
+    "hiVis": false,
+    "detail": "Black",
+    "image": "https://imgproxy.fourthwall.dev/ToGyphsAep_Vtpjn9BE8NTfH5XiVjMZX0kvnSvkzR5g/w:720/sm:1/enc/-9mg92zKr1d84R-j/ovCu0AMa6IroSFA0/xGdZ-1GkraJ8mAjO/Zgc4VQY3r_GdEnnx/pSnvGXk7FdLJTD1g/Pro-mYTX7UCY0Zrs/u1c7IOIrLxHobLcn/tU1jhxhwzp5S6tmx/o4ZNcRS1RFVYs7xp/phNIqcM5ChmfIRIi/8HgiMLZ7Iswjz5BL/QhMnfibs2tWyMtze/hAGo4mG-QpcbnlZF/7OXxjg.webp"
+  }
+]
+</script>
+<script>
+const models=JSON.parse(document.getElementById('catalogue').textContent);
+const $=id=>document.getElementById(id);
+const selected=new Map(), cards=new Map();
+let group='All',pendingKey='',lastBody='',busy=false;
+const el=(tag,cls,txt)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(txt)node.textContent=txt;return node};
+function count(){return [...selected.values()].reduce((n,i)=>n+(Number(i.quantity)||0),0)}
+function update(){const n=count();$('total').textContent=n+' garment'+(n===1?'':'s')+' · '+selected.size+' model'+(selected.size===1?'':'s');$('next').disabled=!selected.size;$('pickerr').textContent=''}
+function activate(id,on){const c=cards.get(id);c.check.checked=on;c.card.classList.toggle('active',on);c.edit.hidden=!on;if(on){selected.set(id,{id,quantity:c.qty.value||'1',sizes:c.sizes.value});c.qty.value=selected.get(id).quantity}else{selected.delete(id);c.qty.value='1';c.sizes.value=''}update()}
+function filter(name){group=name;for(const b of $('filters').children)b.setAttribute('aria-pressed',String(b.textContent===group));for(const m of models)cards.get(m.id).card.hidden=!(group==='All'||m.group===group||(group==='Hi-vis'&&m.hiVis))}
+for(const name of ['All','Hi-vis','T-shirts','Polos','Long sleeves','Hoodies']){const b=el('button','',name);b.type='button';b.onclick=()=>filter(name);$('filters').append(b)}
+for(const m of models){
+ const card=el('article','card'),pick=el('label','pick'),img=el('img'),copy=el('span','copy'),title=el('span','title'),check=el('input'),edit=el('div','edit');
+ img.src=m.image;img.alt='';img.loading='lazy';img.decoding='async';check.type='checkbox';check.setAttribute('aria-label','Select '+m.name+' · '+m.detail);title.append(check,document.createTextNode(m.name));copy.append(title,el('span','detail',m.detail));pick.append(img,copy);
+ const qLabel=el('label','','Quantity'),qty=el('input');qty.type='number';qty.value='1';qty.min='1';qty.max='9999';qty.step='1';qty.required=true;qty.inputMode='numeric';qty.setAttribute('aria-label','Quantity for '+m.name+' · '+m.detail);qLabel.append(qty);
+ const sLabel=el('label','','Sizes (optional)'),sizes=el('input');sizes.placeholder='e.g. 2 M, 3 L';sizes.maxLength=180;sLabel.append(sizes);edit.append(qLabel,sLabel);edit.hidden=true;card.append(pick,edit);$('cards').append(card);cards.set(m.id,{card,check,edit,qty,sizes});check.onchange=()=>activate(m.id,check.checked);qty.oninput=()=>{if(selected.has(m.id)){selected.get(m.id).quantity=qty.value;update()}};sizes.oninput=()=>{if(selected.has(m.id))selected.get(m.id).sizes=sizes.value}
+}
+filter('All');const initial=new URLSearchParams(location.search).get('model');if(cards.has(initial))activate(initial,true);update();
+function step(id,heading){for(const s of ['selection','details','complete'])$(s).hidden=s!==id;$(heading).focus();window.scrollTo(0,0)}
+$('back').onclick=()=>{if(!busy)step('selection','choose')};
+$('next').onclick=()=>{if(!selected.size)return;for(const item of selected.values()){const input=cards.get(item.id).qty;if(!input.checkValidity()){filter('All');input.focus();input.reportValidity();$('pickerr').textContent='Enter a whole quantity from 1 to 9,999 for each selected model.';return}}
+ $('review').replaceChildren();for(const m of models.filter(m=>selected.has(m.id))){const item=selected.get(m.id),li=el('li'),name=el('span','',m.name);name.append(el('small','',m.detail+(item.sizes?' · Sizes: '+item.sizes:'')));li.append(name,el('strong','','× '+item.quantity));$('review').append(li)}step('details','reviewTitle')};
+$('request').onsubmit=async event=>{event.preventDefault();if(busy||!selected.size)return;const fields=Object.fromEntries(new FormData(event.currentTarget));const items=[...selected.values()].map(i=>({...i,quantity:Number(i.quantity)}));const body=JSON.stringify({...fields,items});if(lastBody!==body){pendingKey=crypto.randomUUID();lastBody=body}busy=true;$('send').disabled=true;$('back').disabled=true;$('send').textContent='Sending…';$('status').textContent='';
+ try{const endpoint=location.hostname.endsWith('.chatgpt.site')?'/api/crew-requests':'https://nosmo-crew-quotes.mateusz-furmanski.chatgpt.site/api/crew-requests';const res=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...fields,items,id:pendingKey}),signal:AbortSignal.timeout(25000)});const result=await res.json();if(!res.ok||!result.reference)throw Error(result.error||'Please try again.');$('ref').textContent=result.reference;step('complete','done')}catch(e){$('status').textContent='We could not confirm receipt. Your selection is still here. Please try again.'}finally{busy=false;$('send').disabled=false;$('back').disabled=false;$('send').textContent='Send quote request'}};
+$('another').onclick=()=>{for(const id of [...selected.keys()])activate(id,false);$('request').reset();pendingKey='';lastBody='';filter('All');step('selection','choose')};
+</script></body></html>
