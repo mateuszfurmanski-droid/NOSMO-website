@@ -69,12 +69,32 @@ main{max-width:1060px;padding:clamp(6px,1.9vw,22px);padding-bottom:65px}
  .filters{gap:4px;margin:7px 0 10px}.filters button{font-size:.76rem;padding:6px 10px;min-height:32px}
 }
 .collection{margin-top:18px}.collection[hidden]{display:none}.collection h3{display:flex;align-items:baseline;gap:12px;font-size:1.3rem;margin:0 0 9px}.collection h3 small{font-size:.85rem;color:var(--mute);font-weight:500}.style-guide{margin:18px 0;color:var(--mute)}.style-guide summary{cursor:pointer;color:var(--ink)}.style-guide p{margin:.5em 0}.style-guide a{color:var(--lime)}
+main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#selection{position:relative}
+.collection h3{font-size:clamp(1.25rem,3vw,2rem);line-height:1.1;letter-spacing:-.035em;margin:0;padding:16px 54px 10px 4px}
+.collection + .collection{margin-top:12px}
+.browse-menu{position:absolute;top:2px;right:0;z-index:2}
+.browse-menu>summary{width:44px;height:44px;margin-left:auto;display:grid;place-items:center;list-style:none;cursor:pointer;border-radius:4px}
+.browse-menu>summary::-webkit-details-marker{display:none}
+.browse-menu>summary:focus-visible,summary:focus-visible{outline:2px solid var(--lime);outline-offset:-2px}
+.browse-menu[open]{background:#20231e;border:1px solid var(--line);border-radius:6px;padding:0 10px 10px;max-width:min(320px,95vw)}
+.browse-menu .filters{margin:0 0 12px}
+.style-guide{font-size:.9rem;color:var(--mute)}.style-guide summary{cursor:pointer;color:var(--ink)}.style-guide p{margin:8px 0}.style-guide a{color:var(--lime)}
+#pickerr:empty{display:none}.collection{margin-top:0}.collection h3{margin:0}
 </style></head><body><main>
-<header><div class="topline">NOSMO WORK APPAREL</div><h1>Outfit your crew</h1><p>Mix garments and colours in one quote. See the price per garment, add a company logo and set quantities by size.</p><p class="estimate-note">Estimates are in GBP. Delivery, one-off setup and prototype sampling are quoted separately.</p></header>
-<section id="selection" aria-labelledby="choose"><h2 id="choose" tabindex="-1">Choose garments</h2><nav class="filters" id="filters" aria-label="Filter garments"></nav><div id="cards">
-<section class="collection" data-tier="everyday"><h3>Everyday <small>Under £30</small></h3><div class="grid"></div></section>
-<section class="collection" data-tier="premium"><h3>Premium <small>£30 and over</small></h3><div class="grid"></div></section>
-</div><details class="style-guide"><summary>What the style numbers mean</summary><p>The two digits identify the print family. A letter identifies a design within that family. For example, 09B is Quantum in Twisted Mesh.</p><a href="https://nosmotechnology.co.uk/assets/apparel/details/t-shirt-collection.html#style-key" target="_blank" rel="noopener">View the NOSMO style guide</a></details><p id="pickerr" class="error" role="alert"></p><div class="bar"><div aria-live="polite"><strong id="total">0 garments selected</strong><strong class="total-price" id="basket-price"></strong></div><button type="button" class="cta" id="next">Review selection</button></div></section>
+<h1 class="sr-only">NOSMO Work Apparel</h1>
+<section id="selection" aria-labelledby="choose">
+<h2 id="choose" class="sr-only" tabindex="-1">Garment gallery</h2>
+<details class="browse-menu" id="browse-menu">
+ <summary aria-label="Filter garments and view style guide"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h9m4 0h5M3 17h3m4 0h11"/><circle cx="14" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></summary>
+ <nav class="filters" id="filters" aria-label="Filter garments"></nav>
+ <details class="style-guide"><summary>What the style numbers mean</summary><p>The two digits identify the print family. A letter identifies a design within that family. For example, 09B is Quantum in Twisted Mesh.</p><a href="https://nosmotechnology.co.uk/assets/apparel/details/t-shirt-collection.html#style-key" target="_blank" rel="noopener">View the NOSMO style guide</a></details>
+</details>
+<div id="cards">
+ <section class="collection" data-tier="essential"><h3>Essential</h3><div class="grid"></div></section>
+ <section class="collection" data-tier="pro"><h3>Pro</h3><div class="grid"></div></section>
+</div><p id="pickerr" class="error" role="alert"></p><div class="bar" id="quote-bar" hidden><div aria-live="polite"><strong id="total">0 garments selected</strong><strong class="total-price" id="basket-price"></strong></div><button type="button" class="cta" id="next">Review selection</button></div></section>
 <section id="details" hidden aria-labelledby="reviewTitle"><h2 id="reviewTitle" tabindex="-1">Your crew request</h2><ul class="review" id="review"></ul><p class="review-total"><strong>Estimated garment total</strong><strong id="review-price"></strong></p><p class="estimate-note">GBP per garment. Delivery, any one-off setup and prototype sampling costs will be confirmed in your quote before you order.</p><button class="ghost" type="button" id="back">Edit garments</button>
 <h2>Quote details</h2><form id="request"><div class="fields"><label>Contact name<input name="name" autocomplete="name" maxlength="120" required></label><label>Company or team<input name="company" autocomplete="organization" maxlength="140" required></label><label>Email for your quote<input type="email" name="email" autocomplete="email" maxlength="254" required></label><label>Delivery postcode <small>(optional)</small><input name="postcode" autocomplete="postal-code" maxlength="80"></label><label>When do you need it? <small>(optional)</small><input type="date" name="deadline"></label><label class="wide">Anything else we should know? <small>(optional)</small><textarea name="notes" placeholder="Logo placement, artwork preferences, delivery instructions or a question for NOSMO…" maxlength="2500"></textarea></label></div><label class="honey" aria-hidden="true">Website<input tabindex="-1" name="website" autocomplete="off"></label>
 <p class="error" id="status" role="alert"></p><div class="actions"><button class="cta" id="send">Send quote request</button><span class="sub">NOSMO will review quantities, availability and pricing.</span></div></form></section>
@@ -435,6 +455,7 @@ function update() {
  for (const item of selected.values()) amount += priceQuote(item.id, units(item), item.companyLogo).linePence;
  $('basket-price').textContent = 'Estimate ' + money(amount);
  $('next').disabled = !selected.size;
+ $('quote-bar').hidden = !selected.size;
  $('pickerr').textContent = '';
 }
 
@@ -513,6 +534,7 @@ function activate(id, on) {
 }
 function filter(name) {
  group = name;
+ $('browse-menu').open = false;
  for (const b of $('filters').children) b.setAttribute('aria-pressed',String(b.textContent === group));
  for (const m of models) cards.get(m.id).card.hidden = !(group === 'All' || m.group === group || (group === 'Hi-vis' && m.hiVis));
  for (const section of document.querySelectorAll('.collection')) section.hidden = !section.querySelector('.card:not([hidden])');
@@ -570,9 +592,9 @@ for (const m of models) {
  }
  edit.append(balance,linePrice); edit.hidden = true;
  const panel = el('div');
- panel.append(el('p','',m.detail),unitPrice,sizes,pick,edit,pricing);
+ panel.append(el('p','',m.detail),unitPrice,sizes,pick,edit,pricing,el('p','estimate-note','Delivery, setup and sample costs are quoted separately.'));
  card.append(zoom);
- const tier = standardPrice(m) < 3000 ? 'everyday' : 'premium';
+ const tier = standardPrice(m) < 3000 ? 'essential' : 'pro';
  document.querySelector('[data-tier="' + tier + '"] .grid').append(card);
  cards.set(m.id, {card,check,edit,total,rows,balance,amount,parts,logo,linePrice,panel,unitPrice,sizes,modelLabel,trigger:zoom});
  showRate(m.id,false,1);
