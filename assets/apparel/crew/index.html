@@ -2,6 +2,21 @@
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Outfit your crew | NOSMO Work Apparel</title>
 <style>
 :root{color-scheme:dark;--ink:#f2f4ed;--mute:#b2b6ac;--lime:#deff22;--line:#44483e;background:#11130f;color:var(--ink);font-family:Inter,Arial,sans-serif}*{box-sizing:border-box}body{margin:0}main{max-width:1120px;margin:auto;padding:clamp(16px,4vw,48px);padding-bottom:70px}h1,h2,h3,p{margin:0}h1,h2{font-weight:850;letter-spacing:-.048em}h1{font-size:clamp(36px,6vw,70px);line-height:.98}h2{font-size:clamp(28px,4vw,44px);margin:24px 0 14px}header p,.sub{color:var(--mute);line-height:1.5}header p{margin-top:12px}.filters,.actions{display:flex;gap:7px;flex-wrap:wrap;margin:20px 0}.filters button,.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:25px;padding:9px 15px}button,input,textarea,select{font:inherit}button,a,input[type=checkbox]{cursor:pointer}button{font-weight:700}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--lime);outline-offset:3px}.filters [aria-pressed=true]{background:var(--ink);color:#171914}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}.card{background:#20231e;border:1px solid var(--line);border-radius:10px;overflow:hidden}.card.active{border-color:var(--lime)}.pick{display:block;cursor:pointer}.pick img{width:100%;height:clamp(125px,15vw,172px);background:#191c18;object-fit:contain;display:block}.copy{padding:13px 14px;display:block}.title{display:flex;gap:8px;align-items:start;font-size:17px;font-weight:700;line-height:1.14}.title input{width:20px;height:20px;accent-color:var(--lime);margin:0;flex:none}.detail{display:block;color:var(--mute);font-size:13px;line-height:1.4;margin:6px 0 0 28px}.edit{border-top:1px solid var(--line);padding:12px 14px}.edit label,fieldset label,.fields label{display:block;font-size:14px;font-weight:650}.edit input,.fields input,.fields select,.fields textarea{width:100%;margin-top:6px;border:1px solid #62685b;color:var(--ink);background:#10120e;border-radius:5px;padding:10px;min-height:42px}.edit input[type=number]{max-width:95px}.edit label+label{margin-top:10px}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:800px}.wide{grid-column:1/-1}.fields textarea{min-height:110px;resize:vertical}.fields small{font-weight:400;color:var(--mute)}[hidden]{display:none!important}.bar{position:sticky;bottom:0;background:#24271ff5;border:1px solid #606650;border-radius:9px;margin:15px 0 0;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}.cta{background:var(--lime);color:#171914;border:0;border-radius:6px;padding:13px 18px;font-weight:780}.cta:disabled{background:#515548;color:#e3e5dd;cursor:default}.error{color:#ffb8a4;margin:10px 0}.review{padding:0;list-style:none;max-width:800px}.review li{border-bottom:1px solid var(--line);padding:10px 0;display:flex;gap:12px;justify-content:space-between}.review small{display:block;color:var(--mute);margin-top:3px}.ref{color:var(--lime);font-size:24px;font-weight:bold;margin:16px 0}.honey{position:absolute;left:-10000px;top:auto}.topline{font-size:12px;letter-spacing:.1em;font-weight:bold;color:var(--lime);margin-bottom:12px}.actions{align-items:center}.shop{color:var(--ink)}@media(max-width:720px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.title{font-size:15px}.copy{padding:10px}.detail{margin-left:0}.fields{grid-template-columns:1fr}.pick img{height:130px}}@media(max-width:370px){.grid{grid-template-columns:1fr}.bar{flex-wrap:wrap}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+.edit {padding:14px 16px}
+.counter-row {display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:50px}
+.counter-caption {font-size:1rem;font-weight:650}
+.counter-controls {display:inline-grid;grid-template-columns:44px minmax(42px,1fr) 44px;width:148px;align-items:center;
+ border:1px solid #515748;background:#151812;border-radius:7px;flex:none}
+.counter-controls button {min-width:0;height:44px;border:0;background:transparent;color:var(--lime);font-size:1.42rem;line-height:1;padding:0}
+.counter-controls button:disabled {color:#74796d;cursor:default}
+.counter-controls button:not(:disabled):active {background:#343b25}
+.edit .counter-controls input[type=number] {border:0;border-inline:1px solid var(--line);border-radius:0;background:transparent;
+ color:var(--ink);padding:0;margin:0;text-align:center;width:100%;height:36px;min-height:36px;max-width:none;font-size:1rem;
+ font-variant-numeric:tabular-nums;appearance:textfield;-moz-appearance:textfield}
+.counter-controls input::-webkit-inner-spin-button,.counter-controls input::-webkit-outer-spin-button {-webkit-appearance:none;margin:0}
+.size-heading {font-size:1rem;margin:12px 0 3px;padding-top:13px;border-top:1px solid var(--line);font-weight:700}
+.size-balance {font-size:.875rem;color:var(--mute);margin-top:9px;line-height:1.4}
+@media(max-width:595px){.grid{grid-template-columns:minmax(0,1fr)}.edit{padding:14px}.pick img{height:155px}}
 </style></head><body><main>
 <header><div class="topline">NOSMO WORK APPAREL</div><h1>Outfit your crew</h1><p>Mix garments and colours in one quote. Choose how many you need of each.</p></header>
 <section id="selection" aria-labelledby="choose"><h2 id="choose" tabindex="-1">Choose garments</h2><nav class="filters" id="filters" aria-label="Filter garments"></nav><div class="grid" id="cards"></div><p id="pickerr" class="error" role="alert"></p><div class="bar"><strong id="total" aria-live="polite">0 garments selected</strong><button type="button" class="cta" id="next">Review selection</button></div></section>
@@ -16,7 +31,18 @@
     "group": "T-shirts",
     "hiVis": false,
     "detail": "Carbon & Lime \u00b7 Sample enquiry",
-    "image": "https://nosmotechnology.co.uk/assets/apparel/quantum-09-front.webp"
+    "image": "https://nosmotechnology.co.uk/assets/apparel/quantum-09-front.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ]
   },
   {
     "id": "nosmo-core-tee-black",
@@ -24,7 +50,18 @@
     "group": "T-shirts",
     "hiVis": false,
     "detail": "Black",
-    "image": "https://imgproxy.fourthwall.dev/NIMquVu36iOlqlpSYMp_URCA9mLTw0DOZHLcvALfsPg/w:720/sm:1/enc/V8ZCYNV1JXgE7aGo/ge_gwl3fvdXrHZmO/pO86vbmCVsYu5jBa/SRf0W7AfRLwXwPLX/iLNF_BZ8cMBxK5ji/FRfiJVcF62nd36yn/JCiUf5fjREeTu3Z1/UvhbBfFbN43Pfkgp/kTXgDz3OQRmhfPT4/uyG8DFV1YGIeusFI/0ge0a7LZT4QMj0IF/Lt27gjtnAPyXWJN9/3fPQuuj0lEIkoWnX/FvCSqQ.webp"
+    "image": "https://imgproxy.fourthwall.dev/NIMquVu36iOlqlpSYMp_URCA9mLTw0DOZHLcvALfsPg/w:720/sm:1/enc/V8ZCYNV1JXgE7aGo/ge_gwl3fvdXrHZmO/pO86vbmCVsYu5jBa/SRf0W7AfRLwXwPLX/iLNF_BZ8cMBxK5ji/FRfiJVcF62nd36yn/JCiUf5fjREeTu3Z1/UvhbBfFbN43Pfkgp/kTXgDz3OQRmhfPT4/uyG8DFV1YGIeusFI/0ge0a7LZT4QMj0IF/Lt27gjtnAPyXWJN9/3fPQuuj0lEIkoWnX/FvCSqQ.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ]
   },
   {
     "id": "worksuit-heavy-tee-black",
@@ -32,7 +69,16 @@
     "group": "T-shirts",
     "hiVis": false,
     "detail": "Black",
-    "image": "https://imgproxy.fourthwall.dev/P38V6ZY6lofXUmDrDwf0RSjG2_ME_bgmHoO29uNLjl8/w:720/sm:1/enc/Co-PbCPR0XdemcuK/nCOHLk0plOvIGFhP/dLXx42y03gNAw6x7/7ffdX2ct50VcUrv1/uf1urjZhan-XcDem/FE3Eru-p2NiprRQS/h7j6GEfLPLgkKA5p/c5n1Oth8X4bRt0I-/qOhOmi_qUOjHFiCD/OyVZI5M3QFajmiXi/d4a561guS0nK_UeP/R6Wn-113cCUzlNsk/0qB1Zu3v7IG3c1Gt/aI0T1A.webp"
+    "image": "https://imgproxy.fourthwall.dev/P38V6ZY6lofXUmDrDwf0RSjG2_ME_bgmHoO29uNLjl8/w:720/sm:1/enc/Co-PbCPR0XdemcuK/nCOHLk0plOvIGFhP/dLXx42y03gNAw6x7/7ffdX2ct50VcUrv1/uf1urjZhan-XcDem/FE3Eru-p2NiprRQS/h7j6GEfLPLgkKA5p/c5n1Oth8X4bRt0I-/qOhOmi_qUOjHFiCD/OyVZI5M3QFajmiXi/d4a561guS0nK_UeP/R6Wn-113cCUzlNsk/0qB1Zu3v7IG3c1Gt/aI0T1A.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ]
   },
   {
     "id": "dual-mesh-06",
@@ -40,7 +86,18 @@
     "group": "T-shirts",
     "hiVis": true,
     "detail": "Hex Fade \u00b7 Two-layer mesh prototype",
-    "image": "https://nosmotechnology.co.uk/assets/apparel/dual-mesh-06-front.webp"
+    "image": "https://nosmotechnology.co.uk/assets/apparel/dual-mesh-06-front.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ]
   },
   {
     "id": "leo-newport-yellow",
@@ -48,7 +105,18 @@
     "group": "T-shirts",
     "hiVis": true,
     "detail": "Yellow \u00b7 V-neck \u00b7 Print approval pending",
-    "image": "https://nosmotechnology.co.uk/assets/apparel/details/leo-newport-yellow-card.webp"
+    "image": "https://nosmotechnology.co.uk/assets/apparel/details/leo-newport-yellow-card.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL",
+      "6XL"
+    ]
   },
   {
     "id": "hh-75113-yellow",
@@ -56,7 +124,17 @@
     "group": "T-shirts",
     "hiVis": true,
     "detail": "Yellow \u00b7 Technical tee \u00b7 Print approval pending",
-    "image": "https://nosmotechnology.co.uk/assets/apparel/details/hh-75113-yellow-card.webp"
+    "image": "https://nosmotechnology.co.uk/assets/apparel/details/hh-75113-yellow-card.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ]
   },
   {
     "id": "awdis-jc001-yellow",
@@ -64,7 +142,15 @@
     "group": "T-shirts",
     "hiVis": false,
     "detail": "Electric Yellow \u00b7 Hex Fade 06",
-    "image": "https://nosmotechnology.co.uk/assets/apparel/details/awdis-jc001-yellow-card.webp"
+    "image": "https://nosmotechnology.co.uk/assets/apparel/details/awdis-jc001-yellow-card.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   },
   {
     "id": "awdis-jc001-black",
@@ -72,7 +158,18 @@
     "group": "T-shirts",
     "hiVis": false,
     "detail": "Jet Black \u00b7 Quantum 09",
-    "image": "https://nosmotechnology.co.uk/assets/apparel/details/awdis-jc001-black-card.webp"
+    "image": "https://nosmotechnology.co.uk/assets/apparel/details/awdis-jc001-black-card.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ]
   },
   {
     "id": "stonekit-84628-yellow",
@@ -80,7 +177,15 @@
     "group": "Polos",
     "hiVis": true,
     "detail": "Yellow \u00b7 Polo \u00b7 Print approval pending",
-    "image": "https://nosmotechnology.co.uk/assets/apparel/details/stonekit-84628-yellow-card.webp"
+    "image": "https://nosmotechnology.co.uk/assets/apparel/details/stonekit-84628-yellow-card.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ]
   },
   {
     "id": "nosmo-long-sleeve-black",
@@ -88,7 +193,15 @@
     "group": "Long sleeves",
     "hiVis": false,
     "detail": "Black",
-    "image": "https://imgproxy.fourthwall.dev/V5EOOUDs8ZTPDRnlxw5Bi6Ndn3QG2hKOI5TN3Ge2xvg/w:720/sm:1/enc/7B8BT5RSbYPhMz_q/-6hS2ikjR0h16p3e/SSiryP1ykPGBj9Di/m9AQrGTu8beFd262/ExZogX8dgcmPl1l_/ZWNpmTnTsTH7ydxL/72iop7UMIoOcZvN9/Kqjlf-bkNASMjxH7/4Ah9H_8V1NnEL2eD/2O4_pQvvL2J6gtbx/0plYZTbrlS5VkEjN/wokjYD4HryhYquGY/qyHKmk_Eh_zuur_d/vT7u0g.webp"
+    "image": "https://imgproxy.fourthwall.dev/V5EOOUDs8ZTPDRnlxw5Bi6Ndn3QG2hKOI5TN3Ge2xvg/w:720/sm:1/enc/7B8BT5RSbYPhMz_q/-6hS2ikjR0h16p3e/SSiryP1ykPGBj9Di/m9AQrGTu8beFd262/ExZogX8dgcmPl1l_/ZWNpmTnTsTH7ydxL/72iop7UMIoOcZvN9/Kqjlf-bkNASMjxH7/4Ah9H_8V1NnEL2eD/2O4_pQvvL2J6gtbx/0plYZTbrlS5VkEjN/wokjYD4HryhYquGY/qyHKmk_Eh_zuur_d/vT7u0g.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   },
   {
     "id": "awdis-jc002-black",
@@ -96,7 +209,14 @@
     "group": "Long sleeves",
     "hiVis": false,
     "detail": "Jet Black \u00b7 Quantum 09",
-    "image": "https://nosmotechnology.co.uk/assets/apparel/details/awdis-jc002-black-card.webp"
+    "image": "https://nosmotechnology.co.uk/assets/apparel/details/awdis-jc002-black-card.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ]
   },
   {
     "id": "nosmo-system-hoodie-black",
@@ -104,7 +224,15 @@
     "group": "Hoodies",
     "hiVis": false,
     "detail": "Black",
-    "image": "https://imgproxy.fourthwall.dev/u7V0KF7fahu83XxuvKwKURlkqBkIwHPAmVVGGMcmxj8/w:720/sm:1/enc/XcGDwJ8NnVL20kD5/Nk8ak6m9Yn8f9EhB/nnZHD8vTI-Gw_5kI/9D4FdgGLuW8FZPZh/8eCpDnJzi-7EGfoB/fSOoQnhCQ_QdnfKh/-0Rrcocf5uRdLwcG/4EG3BFzkfIIxniLj/XuRXx35q-epORkXx/Z90XQLIifXZD1ub6/whKMksYnnn6E_WN3/oPxXTxUOXxvn7wu1/vqQbPbu9AhkSBkX2/ZSENeg.webp"
+    "image": "https://imgproxy.fourthwall.dev/u7V0KF7fahu83XxuvKwKURlkqBkIwHPAmVVGGMcmxj8/w:720/sm:1/enc/XcGDwJ8NnVL20kD5/Nk8ak6m9Yn8f9EhB/nnZHD8vTI-Gw_5kI/9D4FdgGLuW8FZPZh/8eCpDnJzi-7EGfoB/fSOoQnhCQ_QdnfKh/-0Rrcocf5uRdLwcG/4EG3BFzkfIIxniLj/XuRXx35q-epORkXx/Z90XQLIifXZD1ub6/whKMksYnnn6E_WN3/oPxXTxUOXxvn7wu1/vqQbPbu9AhkSBkX2/ZSENeg.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+    ]
   },
   {
     "id": "nosmo-zip-hoodie-black",
@@ -112,7 +240,17 @@
     "group": "Hoodies",
     "hiVis": false,
     "detail": "Black",
-    "image": "https://imgproxy.fourthwall.dev/ToGyphsAep_Vtpjn9BE8NTfH5XiVjMZX0kvnSvkzR5g/w:720/sm:1/enc/-9mg92zKr1d84R-j/ovCu0AMa6IroSFA0/xGdZ-1GkraJ8mAjO/Zgc4VQY3r_GdEnnx/pSnvGXk7FdLJTD1g/Pro-mYTX7UCY0Zrs/u1c7IOIrLxHobLcn/tU1jhxhwzp5S6tmx/o4ZNcRS1RFVYs7xp/phNIqcM5ChmfIRIi/8HgiMLZ7Iswjz5BL/QhMnfibs2tWyMtze/hAGo4mG-QpcbnlZF/7OXxjg.webp"
+    "image": "https://imgproxy.fourthwall.dev/ToGyphsAep_Vtpjn9BE8NTfH5XiVjMZX0kvnSvkzR5g/w:720/sm:1/enc/-9mg92zKr1d84R-j/ovCu0AMa6IroSFA0/xGdZ-1GkraJ8mAjO/Zgc4VQY3r_GdEnnx/pSnvGXk7FdLJTD1g/Pro-mYTX7UCY0Zrs/u1c7IOIrLxHobLcn/tU1jhxhwzp5S6tmx/o4ZNcRS1RFVYs7xp/phNIqcM5ChmfIRIi/8HgiMLZ7Iswjz5BL/QhMnfibs2tWyMtze/hAGo4mG-QpcbnlZF/7OXxjg.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ]
   }
 ]
 </script>
@@ -122,23 +260,129 @@ const $=id=>document.getElementById(id);
 const selected=new Map(), cards=new Map();
 let group='All',pendingKey='',lastBody='',busy=false;
 const el=(tag,cls,txt)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(txt)node.textContent=txt;return node};
-function count(){return [...selected.values()].reduce((n,i)=>n+(Number(i.quantity)||0),0)}
-function update(){const n=count();$('total').textContent=n+' garment'+(n===1?'':'s')+' · '+selected.size+' model'+(selected.size===1?'':'s');$('next').disabled=!selected.size;$('pickerr').textContent=''}
-function activate(id,on){const c=cards.get(id);c.check.checked=on;c.card.classList.toggle('active',on);c.edit.hidden=!on;if(on){selected.set(id,{id,quantity:c.qty.value||'1',sizes:c.sizes.value});c.qty.value=selected.get(id).quantity}else{selected.delete(id);c.qty.value='1';c.sizes.value=''}update()}
-function filter(name){group=name;for(const b of $('filters').children)b.setAttribute('aria-pressed',String(b.textContent===group));for(const m of models)cards.get(m.id).card.hidden=!(group==='All'||m.group===group||(group==='Hi-vis'&&m.hiVis))}
-for(const name of ['All','Hi-vis','T-shirts','Polos','Long sleeves','Hoodies']){const b=el('button','',name);b.type='button';b.onclick=()=>filter(name);$('filters').append(b)}
-for(const m of models){
- const card=el('article','card'),pick=el('label','pick'),img=el('img'),copy=el('span','copy'),title=el('span','title'),check=el('input'),edit=el('div','edit');
- img.src=m.image;img.alt='';img.loading='lazy';img.decoding='async';check.type='checkbox';check.setAttribute('aria-label','Select '+m.name+' · '+m.detail);title.append(check,document.createTextNode(m.name));copy.append(title,el('span','detail',m.detail));pick.append(img,copy);
- const qLabel=el('label','','Quantity'),qty=el('input');qty.type='number';qty.value='1';qty.min='1';qty.max='9999';qty.step='1';qty.required=true;qty.inputMode='numeric';qty.setAttribute('aria-label','Quantity for '+m.name+' · '+m.detail);qLabel.append(qty);
- const sLabel=el('label','','Sizes (optional)'),sizes=el('input');sizes.placeholder='e.g. 2 M, 3 L';sizes.maxLength=180;sLabel.append(sizes);edit.append(qLabel,sLabel);edit.hidden=true;card.append(pick,edit);$('cards').append(card);cards.set(m.id,{card,check,edit,qty,sizes});check.onchange=()=>activate(m.id,check.checked);qty.oninput=()=>{if(selected.has(m.id)){selected.get(m.id).quantity=qty.value;update()}};sizes.oninput=()=>{if(selected.has(m.id))selected.get(m.id).sizes=sizes.value}
+const LIMIT = 9999;
+const assigned = item => Object.values(item.sizeBreakdown).reduce((sum, n) => sum + n, 0);
+const units = item => Math.max(item.planned, assigned(item));
+
+function breakdownText(item) {
+ const sizes = Object.entries(item.sizeBreakdown).filter(([, n]) => n > 0).map(([size, n]) => size + ' × ' + n);
+ const unknown = units(item) - assigned(item);
+ if (unknown) sizes.push('Size to confirm × ' + unknown);
+ return sizes.join(' · ');
+}
+function update() {
+ const n = [...selected.values()].reduce((sum, item) => sum + units(item), 0);
+ $('total').textContent = n + (n === 1 ? ' garment' : ' garments') + ' · ' + selected.size + (selected.size === 1 ? ' model' : ' models');
+ $('next').disabled = !selected.size;
+ $('pickerr').textContent = '';
+}
+
+// Bounds are read at the moment of the edit because another size may have changed them.
+function makeCounter(label, accessibleName, onChange) {
+ const row = el('div', 'counter-row');
+ const caption = el('span', 'counter-caption', label);
+ const group = el('div', 'counter-controls');
+ const minus = el('button', '', '−'), plus = el('button', '', '+'), input = el('input');
+ let current = 0, min = 0, max = LIMIT;
+ group.setAttribute('role','group');
+ group.setAttribute('aria-label', accessibleName);
+ for (const [button, verb] of [[minus,'Decrease'],[plus,'Increase']]) {
+   button.type = 'button';
+   button.setAttribute('aria-label', verb + ' ' + accessibleName);
+ }
+ input.type = 'number'; input.inputMode = 'numeric'; input.step = '1';
+ input.setAttribute('aria-label', accessibleName);
+ function set(value, lower, upper) {
+   current = value; min = lower; max = upper;
+   input.value = String(value); input.min = String(min); input.max = String(max);
+   minus.disabled = value <= min; plus.disabled = value >= max;
+ }
+ minus.onclick = () => onChange(Math.max(min, current - 1));
+ plus.onclick = () => onChange(Math.min(max, current + 1));
+ input.oninput = () => {
+   if (input.validity.valid && input.value !== '' && Number.isInteger(input.valueAsNumber)) onChange(input.valueAsNumber);
+ };
+ function settle() {
+   const entered = input.valueAsNumber;
+   if (entered === current) return;
+   if (!Number.isFinite(entered)) { set(current, min, max); return; }
+   onChange(Math.max(min, Math.min(max, Math.floor(entered))));
+ }
+ input.onblur = settle;
+ input.onkeydown = event => { if (event.key === 'Enter') { event.preventDefault(); input.blur(); } };
+ group.append(minus, input, plus); row.append(caption, group);
+ return {row, set};
+}
+function renderItem(id) {
+ const item = selected.get(id), c = cards.get(id);
+ if (!item) return;
+ const allocated = assigned(item), total = units(item);
+ c.total.set(total, Math.max(1, allocated), LIMIT);
+ for (const [size, control] of c.rows) {
+   const n = item.sizeBreakdown[size] || 0;
+   control.set(n, 0, LIMIT - allocated + n);
+ }
+ const unassigned = total - allocated;
+ c.balance.textContent = unassigned ? unassigned + (unassigned === 1 ? ' garment still needs a size' : ' garments still need a size') : 'All sizes assigned';
+ update();
+}
+function activate(id, on) {
+ const c = cards.get(id);
+ c.check.checked = on; c.card.classList.toggle('active', on); c.edit.hidden = !on;
+ if (on) {
+   selected.set(id, {id, planned:1, sizeBreakdown:Object.fromEntries([...c.rows.keys()].map(size => [size, 0]))});
+   renderItem(id);
+ } else { selected.delete(id); update(); }
+}
+function filter(name) {
+ group = name;
+ for (const b of $('filters').children) b.setAttribute('aria-pressed',String(b.textContent === group));
+ for (const m of models) cards.get(m.id).card.hidden = !(group === 'All' || m.group === group || (group === 'Hi-vis' && m.hiVis));
+}
+for (const name of ['All','Hi-vis','T-shirts','Polos','Long sleeves','Hoodies']) {
+ const b = el('button','',name); b.type = 'button'; b.onclick = () => filter(name); $('filters').append(b);
+}
+for (const m of models) {
+ const card = el('article','card'), pick = el('label','pick'), img = el('img'), copy = el('span','copy');
+ const title = el('span','title'), check = el('input'), edit = el('div','edit');
+ const modelLabel = m.name + ' · ' + m.detail;
+ img.src = m.image; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
+ check.type = 'checkbox'; check.setAttribute('aria-label', 'Select ' + modelLabel);
+ title.append(check,document.createTextNode(m.name)); copy.append(title,el('span','detail',m.detail)); pick.append(img,copy);
+ const total = makeCounter('Quantity', 'total quantity for ' + modelLabel, n => {
+   const item = selected.get(m.id); if (!item) return;
+   item.planned = n; renderItem(m.id);
+ });
+ const label = el('h3','size-heading','Sizes'), rows = new Map(), balance = el('p','size-balance');
+ balance.setAttribute('aria-live','polite');
+ edit.append(total.row, label);
+ for (const size of m.sizes) {
+   const control = makeCounter(size, 'size ' + size + ' for ' + modelLabel, n => {
+     const item = selected.get(m.id); if (!item) return;
+     item.sizeBreakdown[size] = n; renderItem(m.id);
+   });
+   rows.set(size,control); edit.append(control.row);
+ }
+ edit.append(balance); edit.hidden = true; card.append(pick,edit); $('cards').append(card);
+ cards.set(m.id, {card,check,edit,total,rows,balance}); check.onchange = () => activate(m.id,check.checked);
 }
 filter('All');const initial=new URLSearchParams(location.search).get('model');if(cards.has(initial))activate(initial,true);update();
 function step(id,heading){for(const s of ['selection','details','complete'])$(s).hidden=s!==id;$(heading).focus();window.scrollTo(0,0)}
 $('back').onclick=()=>{if(!busy)step('selection','choose')};
-$('next').onclick=()=>{if(!selected.size)return;for(const item of selected.values()){const input=cards.get(item.id).qty;if(!input.checkValidity()){filter('All');input.focus();input.reportValidity();$('pickerr').textContent='Enter a whole quantity from 1 to 9,999 for each selected model.';return}}
- $('review').replaceChildren();for(const m of models.filter(m=>selected.has(m.id))){const item=selected.get(m.id),li=el('li'),name=el('span','',m.name);name.append(el('small','',m.detail+(item.sizes?' · Sizes: '+item.sizes:'')));li.append(name,el('strong','','× '+item.quantity));$('review').append(li)}step('details','reviewTitle')};
-$('request').onsubmit=async event=>{event.preventDefault();if(busy||!selected.size)return;const fields=Object.fromEntries(new FormData(event.currentTarget));const items=[...selected.values()].map(i=>({...i,quantity:Number(i.quantity)}));const body=JSON.stringify({...fields,items});if(lastBody!==body){pendingKey=crypto.randomUUID();lastBody=body}busy=true;$('send').disabled=true;$('back').disabled=true;$('send').textContent='Sending…';$('status').textContent='';
+$('next').onclick = () => {
+ if (!selected.size) return;
+ $('review').replaceChildren();
+ for (const model of models.filter(m => selected.has(m.id))) {
+   const item = selected.get(model.id), line = el('li'), name = el('span','',model.name);
+   name.append(el('small','',model.detail), el('small','',breakdownText(item)));
+   line.append(name,el('strong','','× ' + units(item))); $('review').append(line);
+ }
+ step('details','reviewTitle');
+};
+$('request').onsubmit=async event=>{event.preventDefault();if(busy||!selected.size)return;const fields=Object.fromEntries(new FormData(event.currentTarget));const items = [...selected.values()].map(item => ({
+   id:item.id, quantity:units(item), sizes:breakdownText(item),
+   sizeBreakdown:Object.fromEntries(Object.entries(item.sizeBreakdown).filter(([,n]) => n > 0))
+ }));const body=JSON.stringify({...fields,items});if(lastBody!==body){pendingKey=crypto.randomUUID();lastBody=body}busy=true;$('send').disabled=true;$('back').disabled=true;$('send').textContent='Sending…';$('status').textContent='';
  try{const endpoint=location.hostname.endsWith('.chatgpt.site')?'/api/crew-requests':'https://nosmo-crew-quotes.mateusz-furmanski.chatgpt.site/api/crew-requests';const res=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...fields,items,id:pendingKey}),signal:AbortSignal.timeout(25000)});const result=await res.json();if(!res.ok||!result.reference)throw Error(result.error||'Please try again.');$('ref').textContent=result.reference;step('complete','done')}catch(e){$('status').textContent='We could not confirm receipt. Your selection is still here. Please try again.'}finally{busy=false;$('send').disabled=false;$('back').disabled=false;$('send').textContent='Send quote request'}};
 $('another').onclick=()=>{for(const id of [...selected.keys()])activate(id,false);$('request').reset();pendingKey='';lastBody='';filter('All');step('selection','choose')};
 </script></body></html>
