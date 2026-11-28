@@ -166,10 +166,10 @@ main{max-width:1060px;padding:clamp(6px,1.9vw,22px);padding-bottom:65px}
   },
   {
     "id": "leo-newport-yellow",
-    "name": "LEO Newport",
+    "name": "Hi-Vis V-Neck Tee",
     "group": "T-shirts",
     "hiVis": true,
-    "detail": "Yellow \u00b7 V-neck \u00b7 Hex Fade 06 \u00b7 Compact mark \u00b7 Print approval pending",
+    "detail": "Yellow \u00b7 Hex Fade 06 \u00b7 Compact mark \u00b7 Print approval pending",
     "image": "https://nosmotechnology.co.uk/assets/apparel/details/leo-newport-yellow-card.webp",
     "sizes": [
       "S",
@@ -185,10 +185,10 @@ main{max-width:1060px;padding:clamp(6px,1.9vw,22px);padding-bottom:65px}
   },
   {
     "id": "hh-75113-yellow",
-    "name": "Helly Hansen Lifa Active 75113",
+    "name": "Technical Hi-Vis Tee",
     "group": "T-shirts",
     "hiVis": true,
-    "detail": "Yellow \u00b7 Technical tee \u00b7 Hex Fade 06 \u00b7 Compact mark \u00b7 Print approval pending",
+    "detail": "Yellow \u00b7 Hex Fade 06 \u00b7 Compact mark \u00b7 Print approval pending",
     "image": "https://nosmotechnology.co.uk/assets/apparel/details/hh-75113-yellow-card.webp",
     "sizes": [
       "XS",
@@ -206,7 +206,7 @@ main{max-width:1060px;padding:clamp(6px,1.9vw,22px);padding-bottom:65px}
     "name": "Vector Lattice 10",
     "group": "T-shirts",
     "hiVis": true,
-    "detail": "HH 75113 concept \u00b7 Full-garment design \u00b7 Sample enquiry",
+    "detail": "Yellow hi-vis tee \u00b7 Full-garment design \u00b7 Sample enquiry",
     "image": "https://nosmotechnology.co.uk/assets/apparel/details/vector-lattice-10-card.webp",
     "sizes": [
       "XS",
@@ -221,10 +221,10 @@ main{max-width:1060px;padding:clamp(6px,1.9vw,22px);padding-bottom:65px}
   },
   {
     "id": "awdis-jc001-yellow",
-    "name": "AWDis Cool T JC001",
+    "name": "Hex Fade 06 Sport Tee",
     "group": "T-shirts",
     "hiVis": false,
-    "detail": "Electric Yellow \u00b7 Hex Fade 06",
+    "detail": "Electric Yellow",
     "image": "https://nosmotechnology.co.uk/assets/apparel/details/awdis-jc001-yellow-card.webp",
     "sizes": [
       "XS",
@@ -237,10 +237,10 @@ main{max-width:1060px;padding:clamp(6px,1.9vw,22px);padding-bottom:65px}
   },
   {
     "id": "awdis-jc001-black",
-    "name": "AWDis Cool T JC001",
+    "name": "Quantum 09 Sport Tee",
     "group": "T-shirts",
     "hiVis": false,
-    "detail": "Jet Black \u00b7 Quantum 09",
+    "detail": "Jet Black",
     "image": "https://nosmotechnology.co.uk/assets/apparel/details/awdis-jc001-black-card.webp",
     "sizes": [
       "XS",
@@ -256,10 +256,10 @@ main{max-width:1060px;padding:clamp(6px,1.9vw,22px);padding-bottom:65px}
   },
   {
     "id": "stonekit-84628-yellow",
-    "name": "STONEKIT 84628",
+    "name": "Hi-Vis Polo",
     "group": "Polos",
     "hiVis": true,
-    "detail": "Yellow \u00b7 Polo \u00b7 Hex Fade 06 \u00b7 Compact mark \u00b7 Print approval pending",
+    "detail": "Yellow \u00b7 Hex Fade 06 \u00b7 Compact mark \u00b7 Print approval pending",
     "image": "https://nosmotechnology.co.uk/assets/apparel/details/stonekit-84628-yellow-card.webp",
     "sizes": [
       "S",
@@ -288,10 +288,10 @@ main{max-width:1060px;padding:clamp(6px,1.9vw,22px);padding-bottom:65px}
   },
   {
     "id": "awdis-jc002-black",
-    "name": "AWDis Cool T JC002",
+    "name": "Quantum 09 Long Sleeve",
     "group": "Long sleeves",
     "hiVis": false,
-    "detail": "Jet Black \u00b7 Quantum 09 \u00b7 Large QR edition",
+    "detail": "Jet Black \u00b7 Large QR edition",
     "image": "https://nosmotechnology.co.uk/assets/apparel/details/awdis-jc002-black-card.webp",
     "sizes": [
       "S",
@@ -338,7 +338,7 @@ main{max-width:1060px;padding:clamp(6px,1.9vw,22px);padding-bottom:65px}
 ]
 </script>
 <script type="module">
-import { priceQuote, rateVersion, companyLogoPence } from "./crew-prices-v1.js";
+import { priceQuote, rateVersion, companyLogoPence } from "./crew-prices-v1.js?labels=2";
 const money = pence => new Intl.NumberFormat("en-GB",{style:"currency",currency:"GBP"}).format(pence / 100);
 const models=JSON.parse(document.getElementById('catalogue').textContent);
 const $=id=>document.getElementById(id);
@@ -548,7 +548,7 @@ for (const m of models) {
  if (['quantum-09','dual-mesh-06','vector-lattice-10'].includes(m.id)) {
    pricing.append(el('p','estimate-note','Prototype budget per garment. Sample development and setup will be quoted separately.'));
  } else if (m.id === 'awdis-jc001-black') {
-   pricing.append(el('p','estimate-note','Base estimated from the Electric Yellow JC001. Black price to be confirmed.'));
+   pricing.append(el('p','estimate-note','The estimate uses the yellow sport tee’s base price. The black tee price still needs confirmation.'));
  }
  const logoLabel = el('label','extra-logo'), logo = el('input'), linePrice = el('p','unit-estimate');
  logo.type = 'checkbox'; logo.setAttribute('aria-label','Add a company logo to ' + modelLabel);

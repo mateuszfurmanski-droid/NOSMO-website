@@ -20,7 +20,7 @@ const large = patterned.map(key => key === 'qr' ? 'largeQr' : key);
 const catalogue = {
   'quantum-09': [3000, allowance, patterned],
   'dual-mesh-06': [4500, allowance, ['symbol','number','qr','name','frontArt','backArt']],
-  'vector-lattice-10': [6590, 'HH 75113 base allowance', ['sleeve','symbol','number','qr','name','frontArt','backArt']],
+  'vector-lattice-10': [6590, 'Technical hi-vis tee allowance', ['sleeve','symbol','number','qr','name','frontArt','backArt']],
   'leo-newport-yellow': [1274, blank, small],
   'hh-75113-yellow': [6590, blank, small],
   'stonekit-84628-yellow': [2148, blank, small],
