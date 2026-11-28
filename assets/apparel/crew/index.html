@@ -36,11 +36,16 @@ body:has(#photo-viewer[open]){overflow:hidden}
 .photo-stage{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;background:#090b09}
 .photo-stage img{display:block;width:100%;height:100%;max-width:none;object-fit:contain}
 .photo-stage.enlarged img{width:200%;height:200%}
+.unit-estimate{display:block;color:var(--lime);font-weight:750;margin-top:.55rem;font-variant-numeric:tabular-nums}
+.pricing{padding:0 14px 12px}.pricing summary{color:var(--ink);width:fit-content;cursor:pointer;padding:6px 0;font-size:.9rem;text-decoration:underline;text-underline-offset:3px}
+.parts{list-style:none;margin:.25rem 0 0;padding:0}.parts li{display:flex;justify-content:space-between;gap:.75rem;padding:.3rem 0;font-size:.9rem;color:var(--mute)}.parts li span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink)}
+.extra-logo{display:flex;gap:.55rem;align-items:center;min-height:44px;margin:0 0 .6rem;font-size:.95rem}.edit .extra-logo input{width:20px;height:20px;min-height:0;accent-color:var(--lime);flex:none}.estimate-note{color:var(--mute);font-size:.9rem;line-height:1.45;margin:.45rem 0}
+.review-amount{text-align:right;white-space:nowrap}.review-amount small{font-weight:400}.total-price{display:block;color:var(--lime);font-size:1.1rem;margin-top:.15rem}.review-total{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:14px;margin:12px 0 8px}
 </style></head><body><main>
-<header><div class="topline">NOSMO WORK APPAREL</div><h1>Outfit your crew</h1><p>Mix garments and colours in one quote. Choose how many you need of each.</p></header>
-<section id="selection" aria-labelledby="choose"><h2 id="choose" tabindex="-1">Choose garments</h2><nav class="filters" id="filters" aria-label="Filter garments"></nav><div class="grid" id="cards"></div><p id="pickerr" class="error" role="alert"></p><div class="bar"><strong id="total" aria-live="polite">0 garments selected</strong><button type="button" class="cta" id="next">Review selection</button></div></section>
-<section id="details" hidden aria-labelledby="reviewTitle"><h2 id="reviewTitle" tabindex="-1">Your crew request</h2><ul class="review" id="review"></ul><button class="ghost" type="button" id="back">Edit garments</button>
-<h2>Quote details</h2><form id="request"><div class="fields"><label>Contact name<input name="name" autocomplete="name" maxlength="120" required></label><label>Company or team<input name="company" autocomplete="organization" maxlength="140" required></label><label>Email for your quote<input type="email" name="email" autocomplete="email" maxlength="254" required></label><label>Delivery postcode <small>(optional)</small><input name="postcode" autocomplete="postal-code" maxlength="80"></label><label>What branding do you need?<select name="branding"><option>Undecided</option><option>NOSMO print</option><option>Add our company logo</option><option>Both logos</option></select></label><label>When do you need it? <small>(optional)</small><input type="date" name="deadline"></label><label class="wide">Anything else we should know? <small>(optional)</small><textarea name="notes" placeholder="Logo placement, artwork preferences, delivery instructions or a question for NOSMO…" maxlength="2500"></textarea></label></div><label class="honey" aria-hidden="true">Website<input tabindex="-1" name="website" autocomplete="off"></label>
+<header><div class="topline">NOSMO WORK APPAREL</div><h1>Outfit your crew</h1><p>Mix garments and colours in one quote. See the price per garment, add a company logo and set quantities by size.</p><p class="estimate-note">Estimates are in GBP. Delivery, one-off setup and prototype sampling are quoted separately.</p></header>
+<section id="selection" aria-labelledby="choose"><h2 id="choose" tabindex="-1">Choose garments</h2><nav class="filters" id="filters" aria-label="Filter garments"></nav><div class="grid" id="cards"></div><p id="pickerr" class="error" role="alert"></p><div class="bar"><div aria-live="polite"><strong id="total">0 garments selected</strong><strong class="total-price" id="basket-price"></strong></div><button type="button" class="cta" id="next">Review selection</button></div></section>
+<section id="details" hidden aria-labelledby="reviewTitle"><h2 id="reviewTitle" tabindex="-1">Your crew request</h2><ul class="review" id="review"></ul><p class="review-total"><strong>Estimated garment total</strong><strong id="review-price"></strong></p><p class="estimate-note">GBP per garment. Delivery, any one-off setup and prototype sampling costs will be confirmed in your quote before you order.</p><button class="ghost" type="button" id="back">Edit garments</button>
+<h2>Quote details</h2><form id="request"><div class="fields"><label>Contact name<input name="name" autocomplete="name" maxlength="120" required></label><label>Company or team<input name="company" autocomplete="organization" maxlength="140" required></label><label>Email for your quote<input type="email" name="email" autocomplete="email" maxlength="254" required></label><label>Delivery postcode <small>(optional)</small><input name="postcode" autocomplete="postal-code" maxlength="80"></label><label>When do you need it? <small>(optional)</small><input type="date" name="deadline"></label><label class="wide">Anything else we should know? <small>(optional)</small><textarea name="notes" placeholder="Logo placement, artwork preferences, delivery instructions or a question for NOSMO…" maxlength="2500"></textarea></label></div><label class="honey" aria-hidden="true">Website<input tabindex="-1" name="website" autocomplete="off"></label>
 <p class="error" id="status" role="alert"></p><div class="actions"><button class="cta" id="send">Send quote request</button><span class="sub">NOSMO will review quantities, availability and pricing.</span></div></form></section>
 <section id="complete" hidden><h2 id="done" tabindex="-1">Quote request received</h2><p>Your reference is</p><p class="ref" id="ref"></p><p class="sub">NOSMO will use the contact details you supplied to follow up.</p><div class="actions"><button class="ghost" type="button" id="another">Start another request</button></div></section><noscript>Enable JavaScript to select garments and submit your quote.</noscript></main>
 <dialog id="photo-viewer" aria-labelledby="photo-title">
@@ -297,7 +302,9 @@ body:has(#photo-viewer[open]){overflow:hidden}
   }
 ]
 </script>
-<script>
+<script type="module">
+import { priceQuote, rateVersion, companyLogoPence } from "./crew-prices-v1.js";
+const money = pence => new Intl.NumberFormat("en-GB",{style:"currency",currency:"GBP"}).format(pence / 100);
 const models=JSON.parse(document.getElementById('catalogue').textContent);
 const $=id=>document.getElementById(id);
 const selected=new Map(), cards=new Map();
@@ -378,6 +385,9 @@ function breakdownText(item) {
 function update() {
  const n = [...selected.values()].reduce((sum, item) => sum + units(item), 0);
  $('total').textContent = n + (n === 1 ? ' garment' : ' garments') + ' · ' + selected.size + (selected.size === 1 ? ' model' : ' models');
+ let amount = 0;
+ for (const item of selected.values()) amount += priceQuote(item.id, units(item), item.companyLogo).linePence;
+ $('basket-price').textContent = 'Estimate ' + money(amount);
  $('next').disabled = !selected.size;
  $('pickerr').textContent = '';
 }
@@ -418,10 +428,20 @@ function makeCounter(label, accessibleName, onChange) {
  group.append(minus, input, plus); row.append(caption, group);
  return {row, set};
 }
+function showRate(id, companyLogo, quantity) {
+ const c = cards.get(id), quote = priceQuote(id, quantity, companyLogo);
+ c.amount.textContent = money(quote.unitPence) + ' each · estimate';
+ c.parts.replaceChildren();
+ for (const [label, price] of quote.parts) {
+   const li = el('li'); li.append(el('span','',label),el('span','',money(price))); c.parts.append(li);
+ }
+ c.linePrice.textContent = quantity + ' × ' + money(quote.unitPence) + ' = ' + money(quote.linePence);
+}
 function renderItem(id) {
  const item = selected.get(id), c = cards.get(id);
  if (!item) return;
  const allocated = assigned(item), total = units(item);
+ showRate(id, item.companyLogo, total);
  c.total.set(total, Math.max(1, allocated), LIMIT);
  for (const [size, control] of c.rows) {
    const n = item.sizeBreakdown[size] || 0;
@@ -435,9 +455,9 @@ function activate(id, on) {
  const c = cards.get(id);
  c.check.checked = on; c.card.classList.toggle('active', on); c.edit.hidden = !on;
  if (on) {
-   selected.set(id, {id, planned:1, sizeBreakdown:Object.fromEntries([...c.rows.keys()].map(size => [size, 0]))});
+   selected.set(id, {id, companyLogo:false, planned:1, sizeBreakdown:Object.fromEntries([...c.rows.keys()].map(size => [size, 0]))});
    renderItem(id);
- } else { selected.delete(id); update(); }
+ } else { selected.delete(id); c.logo.checked = false; showRate(id,false,1); update(); }
 }
 function filter(name) {
  group = name;
@@ -458,13 +478,25 @@ for (const m of models) {
  img.src = m.image + (revisedPrints.has(m.id) ? galleryRevision : ''); img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
  check.type = 'checkbox'; check.setAttribute('aria-label', 'Select ' + modelLabel);
  title.append(check,document.createTextNode(m.name)); copy.append(title,el('span','detail',m.detail)); pick.append(copy);
+ const amount = el('span','unit-estimate'); copy.append(amount);
+ const pricing = el('details','pricing'), parts = el('ul','parts');
+ pricing.append(el('summary','','Price breakdown'),parts);
+ if (['quantum-09','dual-mesh-06','vector-lattice-10'].includes(m.id)) {
+   pricing.append(el('p','estimate-note','Prototype budget per garment. Sample development and setup will be quoted separately.'));
+ } else if (m.id === 'awdis-jc001-black') {
+   pricing.append(el('p','estimate-note','Base estimated from the Electric Yellow JC001. Black price to be confirmed.'));
+ }
+ const logoLabel = el('label','extra-logo'), logo = el('input'), linePrice = el('p','unit-estimate');
+ logo.type = 'checkbox'; logo.setAttribute('aria-label','Add a company logo to ' + modelLabel);
+ logoLabel.append(logo,document.createTextNode('Add a company logo +' + money(companyLogoPence) + ' each'));
+ logo.onchange = () => { const item = selected.get(m.id); if (item) { item.companyLogo = logo.checked; renderItem(m.id); } };
  const total = makeCounter('Quantity', 'total quantity for ' + modelLabel, n => {
    const item = selected.get(m.id); if (!item) return;
    item.planned = n; renderItem(m.id);
  });
  const label = el('h3','size-heading','Sizes'), rows = new Map(), balance = el('p','size-balance');
  balance.setAttribute('aria-live','polite');
- edit.append(total.row, label);
+ edit.append(logoLabel,total.row, label);
  for (const size of m.sizes) {
    const control = makeCounter(size, 'size ' + size + ' for ' + modelLabel, n => {
      const item = selected.get(m.id); if (!item) return;
@@ -472,8 +504,8 @@ for (const m of models) {
    });
    rows.set(size,control); edit.append(control.row);
  }
- edit.append(balance); edit.hidden = true; card.append(zoom,pick,edit); $('cards').append(card);
- cards.set(m.id, {card,check,edit,total,rows,balance}); check.onchange = () => activate(m.id,check.checked);
+ edit.append(balance,linePrice); edit.hidden = true; card.append(zoom,pick,pricing,edit); $('cards').append(card);
+ cards.set(m.id, {card,check,edit,total,rows,balance,amount,parts,logo,linePrice}); showRate(m.id,false,1); check.onchange = () => activate(m.id,check.checked);
 }
 filter('All');const initial=new URLSearchParams(location.search).get('model');if(cards.has(initial))activate(initial,true);update();
 function step(id,heading){for(const s of ['selection','details','complete'])$(s).hidden=s!==id;$(heading).focus();window.scrollTo(0,0)}
@@ -481,17 +513,30 @@ $('back').onclick=()=>{if(!busy)step('selection','choose')};
 $('next').onclick = () => {
  if (!selected.size) return;
  $('review').replaceChildren();
+ let totalPence = 0;
  for (const model of models.filter(m => selected.has(m.id))) {
    const item = selected.get(model.id), line = el('li'), name = el('span','',model.name);
    name.append(el('small','',model.detail), el('small','',breakdownText(item)));
-   line.append(name,el('strong','','× ' + units(item))); $('review').append(line);
+   const quote = priceQuote(item.id,units(item),item.companyLogo);
+   totalPence += quote.linePence;
+   if (item.companyLogo) name.append(el('small','','Company logo +' + money(companyLogoPence) + ' per garment'));
+   const breakdown = el('details','pricing'), parts = el('ul','parts');
+   breakdown.append(el('summary','','Unit price breakdown'),parts);
+   for (const [label,pence] of quote.parts) { const row = el('li'); row.append(el('span','',label),el('span','',money(pence))); parts.append(row); }
+   name.append(breakdown);
+   const amount = el('strong','review-amount',money(quote.linePence));
+   amount.append(el('small','',units(item) + ' × ' + money(quote.unitPence)));
+   line.append(name,amount); $('review').append(line);
  }
+ $('review-price').textContent = money(totalPence);
  step('details','reviewTitle');
 };
-$('request').onsubmit=async event=>{event.preventDefault();if(busy||!selected.size)return;const fields=Object.fromEntries(new FormData(event.currentTarget));const items = [...selected.values()].map(item => ({
-   id:item.id, quantity:units(item), sizes:breakdownText(item),
+$('request').onsubmit=async event=>{event.preventDefault();if(busy||!selected.size)return;const fields=Object.fromEntries(new FormData(event.currentTarget));fields.branding = [...selected.values()].some(item => item.companyLogo) ? 'Both logos' : 'NOSMO print';
+ fields.priceVersion = rateVersion;
+ const items = [...selected.values()].map(item => ({
+   id:item.id, quantity:units(item), companyLogo:item.companyLogo, sizes:breakdownText(item),
    sizeBreakdown:Object.fromEntries(Object.entries(item.sizeBreakdown).filter(([,n]) => n > 0))
  }));const body=JSON.stringify({...fields,items});if(lastBody!==body){pendingKey=crypto.randomUUID();lastBody=body}busy=true;$('send').disabled=true;$('back').disabled=true;$('send').textContent='Sending…';$('status').textContent='';
- try{const endpoint=location.hostname.endsWith('.chatgpt.site')?'/api/crew-requests':'https://nosmo-crew-quotes.mateusz-furmanski.chatgpt.site/api/crew-requests';const res=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...fields,items,id:pendingKey}),signal:AbortSignal.timeout(25000)});const result=await res.json();if(!res.ok||!result.reference)throw Error(result.error||'Please try again.');$('ref').textContent=result.reference;step('complete','done')}catch(e){$('status').textContent='We could not confirm receipt. Your selection is still here. Please try again.'}finally{busy=false;$('send').disabled=false;$('back').disabled=false;$('send').textContent='Send quote request'}};
+ try{const endpoint=location.hostname.endsWith('.chatgpt.site')?'/api/crew-requests':'https://nosmo-crew-quotes.mateusz-furmanski.chatgpt.site/api/crew-requests';const res=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...fields,items,id:pendingKey}),signal:AbortSignal.timeout(25000)});const result=await res.json();if(res.status===409 && result.error?.startsWith('Prices have changed')){ $('status').textContent=result.error; return; }if(!res.ok||!result.reference)throw Error(result.error||'Please try again.');$('ref').textContent=result.reference;step('complete','done')}catch(e){$('status').textContent='We could not confirm receipt. Your selection is still here. Please try again.'}finally{busy=false;$('send').disabled=false;$('back').disabled=false;$('send').textContent='Send quote request'}};
 $('another').onclick=()=>{for(const id of [...selected.keys()])activate(id,false);$('request').reset();pendingKey='';lastBody='';filter('All');step('selection','choose')};
 </script></body></html>
