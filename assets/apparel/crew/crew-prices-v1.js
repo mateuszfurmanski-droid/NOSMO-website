@@ -5,7 +5,6 @@ const prices = {
   symbol: ['Back brain + N', 75],
   number: ['Two-digit style number', 50],
   qr: ['Compact QR', 75],
-  largeQr: ['Large QR', 150],
   name: ['Vertical style name', 50],
   frontArt: ['Front pattern', 200],
   backArt: ['Back pattern', 200],
@@ -16,7 +15,6 @@ const patterned = [...small, 'frontArt', 'backArt'];
 const shop = 'Shop garment with NOSMO print';
 const blank = 'Unprinted garment';
 const allowance = 'NOSMO garment allowance';
-const large = patterned.map(key => key === 'qr' ? 'largeQr' : key);
 const catalogue = {
   'quantum-09': [3000, allowance, patterned],
   'dual-mesh-06': [4500, allowance, ['symbol','number','qr','name','frontArt','backArt']],
@@ -26,7 +24,7 @@ const catalogue = {
   'stonekit-84628-yellow': [2148, blank, small],
   'awdis-jc001-yellow': [610, blank, patterned],
   'awdis-jc001-black': [610, allowance, patterned],
-  'awdis-jc002-black': [956, blank, large],
+  'awdis-jc002-black': [956, blank, patterned],
   'nosmo-core-tee-black': [2335, shop, []],
   'worksuit-heavy-tee-black': [2880, shop, []],
   'nosmo-long-sleeve-black': [3114, shop, []],
@@ -34,7 +32,7 @@ const catalogue = {
   'nosmo-zip-hoodie-black': [5060, shop, []]
 };
 export const companyLogoPence = prices.company[1];
-export const rateVersion = '2026-11-28/1';
+export const rateVersion = '2026-11-28/2';
 export function priceQuote(id, quantity, companyLogo = false) {
   const [base, label, elements] = catalogue[id];
   const keys = companyLogo ? [...elements, 'company'] : elements;

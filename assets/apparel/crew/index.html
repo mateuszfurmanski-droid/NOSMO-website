@@ -76,9 +76,13 @@ main{max-width:1060px;padding:clamp(6px,1.9vw,22px);padding-bottom:65px}
  #choose{font-size:1.23rem;margin:14px 0 7px}
  .filters{gap:4px;margin:7px 0 10px}.filters button{font-size:.76rem;padding:6px 10px;min-height:32px}
 }
+.collection{margin-top:18px}.collection[hidden]{display:none}.collection h3{display:flex;align-items:baseline;gap:12px;font-size:1.3rem;margin:0 0 9px}.collection h3 small{font-size:.85rem;color:var(--mute);font-weight:500}.style-guide{margin:18px 0;color:var(--mute)}.style-guide summary{cursor:pointer;color:var(--ink)}.style-guide p{margin:.5em 0}.style-guide a{color:var(--lime)}
 </style></head><body><main>
 <header><div class="topline">NOSMO WORK APPAREL</div><h1>Outfit your crew</h1><p>Mix garments and colours in one quote. See the price per garment, add a company logo and set quantities by size.</p><p class="estimate-note">Estimates are in GBP. Delivery, one-off setup and prototype sampling are quoted separately.</p></header>
-<section id="selection" aria-labelledby="choose"><h2 id="choose" tabindex="-1">Choose garments</h2><nav class="filters" id="filters" aria-label="Filter garments"></nav><div class="grid" id="cards"></div><p id="pickerr" class="error" role="alert"></p><div class="bar"><div aria-live="polite"><strong id="total">0 garments selected</strong><strong class="total-price" id="basket-price"></strong></div><button type="button" class="cta" id="next">Review selection</button></div></section>
+<section id="selection" aria-labelledby="choose"><h2 id="choose" tabindex="-1">Choose garments</h2><nav class="filters" id="filters" aria-label="Filter garments"></nav><div id="cards">
+<section class="collection" data-tier="everyday"><h3>Everyday <small>Under £30</small></h3><div class="grid"></div></section>
+<section class="collection" data-tier="premium"><h3>Premium <small>£30 and over</small></h3><div class="grid"></div></section>
+</div><details class="style-guide"><summary>What the style numbers mean</summary><p>The two digits identify the print family. A letter identifies a design within that family. For example, 09B is Quantum in Twisted Mesh.</p><a href="https://nosmotechnology.co.uk/assets/apparel/details/t-shirt-collection.html#style-key" target="_blank" rel="noopener">View the NOSMO style guide</a></details><p id="pickerr" class="error" role="alert"></p><div class="bar"><div aria-live="polite"><strong id="total">0 garments selected</strong><strong class="total-price" id="basket-price"></strong></div><button type="button" class="cta" id="next">Review selection</button></div></section>
 <section id="details" hidden aria-labelledby="reviewTitle"><h2 id="reviewTitle" tabindex="-1">Your crew request</h2><ul class="review" id="review"></ul><p class="review-total"><strong>Estimated garment total</strong><strong id="review-price"></strong></p><p class="estimate-note">GBP per garment. Delivery, any one-off setup and prototype sampling costs will be confirmed in your quote before you order.</p><button class="ghost" type="button" id="back">Edit garments</button>
 <h2>Quote details</h2><form id="request"><div class="fields"><label>Contact name<input name="name" autocomplete="name" maxlength="120" required></label><label>Company or team<input name="company" autocomplete="organization" maxlength="140" required></label><label>Email for your quote<input type="email" name="email" autocomplete="email" maxlength="254" required></label><label>Delivery postcode <small>(optional)</small><input name="postcode" autocomplete="postal-code" maxlength="80"></label><label>When do you need it? <small>(optional)</small><input type="date" name="deadline"></label><label class="wide">Anything else we should know? <small>(optional)</small><textarea name="notes" placeholder="Logo placement, artwork preferences, delivery instructions or a question for NOSMO…" maxlength="2500"></textarea></label></div><label class="honey" aria-hidden="true">Website<input tabindex="-1" name="website" autocomplete="off"></label>
 <p class="error" id="status" role="alert"></p><div class="actions"><button class="cta" id="send">Send quote request</button><span class="sub">NOSMO will review quantities, availability and pricing.</span></div></form></section>
@@ -89,7 +93,8 @@ main{max-width:1060px;padding:clamp(6px,1.9vw,22px);padding-bottom:65px}
  <div class="viewer-tools"><div class="viewer-tabs" id="photo-tabs" role="group" aria-label="Photo views"></div><button type="button" id="photo-scale" aria-label="Double image size" aria-pressed="false">2×</button></div>
 </dialog>
 
-<script id="catalogue" type="application/json">[
+<script id="catalogue" type="application/json">
+[
   {
     "id": "quantum-09",
     "name": "Quantum 09",
@@ -224,7 +229,7 @@ main{max-width:1060px;padding:clamp(6px,1.9vw,22px);padding-bottom:65px}
     "name": "Hex Fade 06 Sport Tee",
     "group": "T-shirts",
     "hiVis": false,
-    "detail": "Electric Yellow",
+    "detail": "Electric Yellow \u00b7 Original 06 / 06A Broken Lines",
     "image": "https://nosmotechnology.co.uk/assets/apparel/details/awdis-jc001-yellow-card.webp",
     "sizes": [
       "XS",
@@ -291,7 +296,7 @@ main{max-width:1060px;padding:clamp(6px,1.9vw,22px);padding-bottom:65px}
     "name": "Quantum 09 Long Sleeve",
     "group": "Long sleeves",
     "hiVis": false,
-    "detail": "Jet Black \u00b7 Large QR edition",
+    "detail": "Jet Black \u00b7 Compact QR",
     "image": "https://nosmotechnology.co.uk/assets/apparel/details/awdis-jc002-black-card.webp",
     "sizes": [
       "S",
@@ -338,9 +343,11 @@ main{max-width:1060px;padding:clamp(6px,1.9vw,22px);padding-bottom:65px}
 ]
 </script>
 <script type="module">
-import { priceQuote, rateVersion, companyLogoPence } from "./crew-prices-v1.js?labels=2";
+import { priceQuote, rateVersion, companyLogoPence } from "./crew-prices-v1.js?rev=compact-2";
 const money = pence => new Intl.NumberFormat("en-GB",{style:"currency",currency:"GBP"}).format(pence / 100);
-const models=JSON.parse(document.getElementById('catalogue').textContent);
+const models = JSON.parse(document.getElementById('catalogue').textContent);
+const standardPrice = model => priceQuote(model.id, 1).unitPence;
+models.sort((a, b) => standardPrice(a) - standardPrice(b) || a.name.localeCompare(b.name));
 const $=id=>document.getElementById(id);
 const selected=new Map(), cards=new Map();
 let group='All',pendingKey='',lastBody='',busy=false;
@@ -353,6 +360,13 @@ const zoomIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" str
 let activePhotoButton;
 function photoViews(model) {
  const source = model.image.replace(/-card\.webp$/,'.webp');
+ if (model.id.startsWith('awdis-')) {
+   const base = source.slice(0,-5);
+   const views = [{name:'On garment',url:source + '?rev=compact-2'},{name:'Back artwork',url:base + '-back.svg'}];
+   if (model.id === 'awdis-jc001-yellow') views.unshift({name:'06A Broken Lines',url:source.replace('awdis-jc001-yellow.webp','tribal-06a/awdis-jc001-electric-yellow.webp') + '?rev=compact-2'});
+   if (model.id === 'awdis-jc001-yellow') views[1].name = 'Original 06';
+   return views;
+ }
  if (model.id === 'vector-lattice-10') {
    const base = source.slice(0,-5);
    return [
@@ -386,6 +400,7 @@ function openPhoto(model,trigger) {
    tab.onclick = () => {
      for (const button of tabs.children) button.setAttribute('aria-pressed',String(button === tab));
      $('photo-large').alt = model.name + ' · ' + model.detail + ' · ' + view.name;
+     $('photo-large').style.background = view.url.endsWith('.svg') ? (model.id.endsWith('yellow') ? '#e6f433' : '#202122') : '';
      $('photo-large').src = view.url;
      setPhotoScale(false);
    };
@@ -497,7 +512,7 @@ function openPanel(id) {
  panelId = id;
  if (!id) return;
  const c = cards.get(id);
- const visible = [...cards.values()].filter(entry => !entry.card.hidden);
+ const visible = [...cards.values()].filter(entry => entry.card.parentElement === c.card.parentElement && !entry.card.hidden);
  const index = visible.indexOf(c);
  if (index < 0) { panelId = null; return; }
  const rowEnd = Math.min(index - index % 3 + 2, visible.length - 1);
@@ -522,6 +537,7 @@ function filter(name) {
  openPanel(null); group = name;
  for (const b of $('filters').children) b.setAttribute('aria-pressed',String(b.textContent === group));
  for (const m of models) cards.get(m.id).card.hidden = !(group === 'All' || m.group === group || (group === 'Hi-vis' && m.hiVis));
+ for (const section of document.querySelectorAll('.collection')) section.hidden = !section.querySelector('.card:not([hidden])');
 }
 for (const name of ['All','Hi-vis','T-shirts','Polos','Long sleeves','Hoodies']) {
  const b = el('button','',name); b.type = 'button'; b.onclick = () => filter(name); $('filters').append(b);
@@ -538,7 +554,11 @@ for (const m of models) {
  else if (m.image.startsWith('https://imgproxy.fourthwall.dev/')) zoom.dataset.frame = 'torso';
  else if (m.id === 'quantum-09') zoom.dataset.frame = 'quantum';
  zoom.append(img,lens); zoom.onclick = () => openPhoto(m,zoom);
- img.src = m.image + (revisedPrints.has(m.id) ? galleryRevision : ''); img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
+ img.src = m.image + (m.id.startsWith('awdis-') ? '?rev=compact-2' : revisedPrints.has(m.id) ? galleryRevision : '');
+ if (m.image.endsWith('-card.webp') && !m.id.startsWith('awdis-')) {
+   img.srcset = m.image + ' 750w, ' + m.image.replace('-card.webp','.webp') + ' 1536w';
+   img.sizes = '(max-width: 1060px) 65vw, 670px';
+ } img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
  check.type = 'checkbox'; check.setAttribute('aria-label', 'Select ' + modelLabel);
  const variant = revisedPrints.has(m.id) ? 'Hex Fade 06 · Approval pending' : m.detail.replace(' · Two-layer mesh prototype',' · Prototype').replace(' · Full-garment design','');
  title.append(check,document.createTextNode(m.name)); copy.append(title,el('span','detail',variant)); pick.append(copy);
@@ -578,7 +598,9 @@ for (const m of models) {
  action.onclick = () => openPanel(panelId === m.id ? null : m.id);
  close.onclick = () => { openPanel(null); action.focus({preventScroll:true}); };
  info.append(heading,el('p','',m.detail)); head.append(info,close); panel.append(head,pricing,edit);
- card.append(zoom,pick,action); $('cards').append(card,panel);
+ card.append(zoom,pick,action);
+ const tier = standardPrice(m) < 3000 ? 'everyday' : 'premium';
+ document.querySelector('[data-tier="' + tier + '"] .grid').append(card,panel);
  cards.set(m.id, {card,check,edit,total,rows,balance,amount,parts,logo,linePrice,panel,pricing,action}); showRate(m.id,false,1); check.onchange = () => activate(m.id,check.checked);
 }
 filter('All');const initial=new URLSearchParams(location.search).get('model');if(cards.has(initial))activate(initial,true);update();
