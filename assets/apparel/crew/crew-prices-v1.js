@@ -23,6 +23,7 @@ const catalogue = {
   'hh-75113-yellow': [6590, blank, small],
   'stonekit-84628-yellow': [2148, blank, small],
   'awdis-jc001-yellow': [610, blank, patterned],
+  'awdis-jc001-yellow-06a': [610, blank, patterned],
   'awdis-jc001-black': [610, allowance, patterned],
   'awdis-jc002-black': [956, blank, patterned],
   'nosmo-core-tee-black': [2335, shop, []],

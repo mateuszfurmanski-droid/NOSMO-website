@@ -137,7 +137,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "4XL",
       "5XL"
     ],
-    "collection": "professional"
+    "collection": "professional",
+    "printCode": "09"
   },
   {
     "id": "nosmo-core-tee-black",
@@ -195,7 +196,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "4XL",
       "5XL"
     ],
-    "collection": "professional"
+    "collection": "professional",
+    "printCode": "06"
   },
   {
     "id": "leo-newport-yellow",
@@ -215,7 +217,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "5XL",
       "6XL"
     ],
-    "collection": "essentials"
+    "collection": "essentials",
+    "printCode": "06"
   },
   {
     "id": "hh-75113-yellow",
@@ -234,7 +237,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "3XL",
       "4XL"
     ],
-    "collection": "professional"
+    "collection": "professional",
+    "printCode": "06"
   },
   {
     "id": "vector-lattice-10",
@@ -253,15 +257,16 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "3XL",
       "4XL"
     ],
-    "collection": "professional"
+    "collection": "professional",
+    "printCode": "10"
   },
   {
     "id": "awdis-jc001-yellow",
-    "name": "Hex Fade 06 Sport Tee",
+    "name": "Hex Fade 06 Original Sport Tee",
     "group": "T-shirts",
     "hiVis": false,
-    "detail": "Electric Yellow \u00b7 Original 06 / 06A Broken Lines",
-    "image": "../details/awdis-jc001-yellow-card.webp",
+    "detail": "Electric Yellow",
+    "image": "photos/awdis-jc001-yellow/front.webp?rev=workshop3",
     "sizes": [
       "XS",
       "S",
@@ -270,7 +275,26 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "XL",
       "2XL"
     ],
-    "collection": "essentials"
+    "collection": "essentials",
+    "printCode": "06"
+  },
+  {
+    "id": "awdis-jc001-yellow-06a",
+    "name": "Hex Fade 06A Broken Lines Sport Tee",
+    "group": "T-shirts",
+    "hiVis": false,
+    "detail": "Electric Yellow",
+    "image": "photos/awdis-jc001-yellow-06a/front.webp?rev=workshop3",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "collection": "essentials",
+    "printCode": "06A"
   },
   {
     "id": "awdis-jc001-black",
@@ -278,7 +302,7 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
     "group": "T-shirts",
     "hiVis": false,
     "detail": "Jet Black",
-    "image": "../details/awdis-jc001-black-card.webp",
+    "image": "photos/awdis-jc001-black/front.webp?rev=workshop3",
     "sizes": [
       "XS",
       "S",
@@ -290,7 +314,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "4XL",
       "5XL"
     ],
-    "collection": "essentials"
+    "collection": "essentials",
+    "printCode": "09"
   },
   {
     "id": "stonekit-84628-yellow",
@@ -307,7 +332,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "2XL",
       "3XL"
     ],
-    "collection": "essentials"
+    "collection": "essentials",
+    "printCode": "06"
   },
   {
     "id": "nosmo-long-sleeve-black",
@@ -332,7 +358,7 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
     "group": "Long sleeves",
     "hiVis": false,
     "detail": "Jet Black \u00b7 Compact QR",
-    "image": "../details/awdis-jc002-black-card.webp",
+    "image": "photos/awdis-jc002-black/front.webp?rev=workshop3",
     "sizes": [
       "S",
       "M",
@@ -340,7 +366,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "XL",
       "2XL"
     ],
-    "collection": "essentials"
+    "collection": "essentials",
+    "printCode": "09"
   },
   {
     "id": "nosmo-system-hoodie-black",
@@ -381,7 +408,7 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
 ]
 </script>
 <script type="module">
-import { priceQuote, rateVersion, companyLogoPence } from "./crew-prices-v1.js?rev=prototype-300";
+import { priceQuote, rateVersion, companyLogoPence } from "./crew-prices-v1.js?rev=06a";
 const money = pence => new Intl.NumberFormat("en-GB",{style:"currency",currency:"GBP"}).format(pence / 100);
 const models = JSON.parse(document.getElementById('catalogue').textContent);
 const standardPrice = model => priceQuote(model.id, 1).unitPence;
@@ -390,7 +417,7 @@ const $=id=>document.getElementById(id);
 const selected=new Map(), cards=new Map();
 let group='All',pendingKey='',lastBody='',busy=false;
 const el=(tag,cls,txt)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(txt)node.textContent=txt;return node};
-import { productViews } from './product-views.js?rev=studio2';
+import { productViews } from './product-views.js?rev=workshop3';
 import { attachPhotoZoom } from './photo-zoom.js';
 const photoViewer = $('photo-viewer'), photoStage = $('photo-stage'), large = $('photo-large');
 const resetZoom = attachPhotoZoom(photoStage, large, $('photo-scale'));
@@ -407,7 +434,6 @@ function displayView(index) {
  resetZoom();
  $('photo-error').hidden = true;
  large.alt = activeModel.name + ' · ' + view.label;
- large.style.background = view.src.endsWith('-back.svg') ? (activeModel.id.endsWith('yellow') ? '#e6f433' : '#202122') : '';
  large.src = new URL(view.src, galleryMediaURL).href;
  $('photo-position').textContent = (viewIndex + 1) + ' / ' + views.length + ' · ' + view.label;
  $('photo-caption').textContent = view.note;

@@ -2,6 +2,7 @@
 import json
 import mimetypes
 import os
+import re
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -87,6 +88,45 @@ def check_layout(page):
         assert box["width"] >= 44 and box["height"] >= 44, control
 
 
+def check_print_codes(page):
+    guide = (ROOT / "assets/apparel/details/t-shirt-collection.html").read_text()
+    entries = re.findall(r'<dt data-family="(\d{2})">\1 · ([^<]+)</dt>', guide)
+    families = dict(entries)
+    assert len(entries) == len(families) == len(set(families.values()))
+    assert families["07"] == "Flow Channels"
+    products = json.loads(page.locator("#catalogue").text_content())
+    for product in products:
+        text = product["name"] + " " + product["detail"]
+        codes = re.findall(r"\b[0-9]{2}[A-Z]?\b", text)
+        if not codes:
+            assert "printCode" not in product
+            continue
+        code = product["printCode"]
+        assert set(codes) == {code} and families[code[:2]] in text
+        if len(code) > 2:
+            assert code + " · " in guide
+    for title in ("Hex Fade 06 Original Sport Tee", "Hex Fade 06A Broken Lines Sport Tee"):
+        assert sum(product["name"] == title for product in products) == 1
+
+
+def check_separate_designs(page):
+    page.goto(GALLERY + "?model=awdis-jc001-yellow")
+    assert page.locator("#photo-title").inner_text() == "Hex Fade 06 Original Sport Tee"
+    page.locator("#photo-details input[type=number]").nth(1).fill("2")
+    page.locator("#photo-close").click()
+    page.get_by_role("button", name="Hex Fade 06A Broken Lines Sport Tee ·", exact=False).click()
+    assert not page.get_by_label("Include in crew quote").is_checked()
+    page.get_by_label("Include in crew quote").check()
+    page.locator("#photo-details input[type=number]").nth(2).fill("3")
+    page.locator("#photo-close").click()
+    page.locator("#next").click()
+    rows = page.locator("#review li").all_text_contents()
+    assert len(rows) == 2
+    assert any("06 Original" in row and "XS × 2" in row for row in rows)
+    assert any("06A Broken Lines" in row and "S × 3" in row for row in rows)
+    assert page.locator("#review-price").inner_text() == "£70.50"
+
+
 def run(browser):
     ctx = browser.new_context(viewport={"width": 360, "height": 800}, has_touch=True,
                               is_mobile=True, device_scale_factor=2, service_workers="block")
@@ -96,14 +136,15 @@ def run(browser):
     page.on("pageerror", lambda error: errors.append(str(error)))
     cdp = ctx.new_cdp_session(page)
     page.goto(GALLERY)
+    check_print_codes(page)
     cards = page.locator(".photo-zoom")
-    assert cards.count() == 14
+    assert cards.count() == 15
     assert page.locator(".collection h3").all_text_contents() == ["Essentials", "Professional"]
     for grid in page.locator(".grid").all():
         assert grid.evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').length") == 3
     essentials = page.locator('[data-tier="essentials"] button.photo-zoom')
     pro = page.locator('[data-tier="professional"] button.photo-zoom')
-    assert essentials.count() == 10 and pro.count() == 4
+    assert essentials.count() == 11 and pro.count() == 4
     essential_labels = [button.get_attribute("aria-label") for button in essentials.all()]
     for name in ("NOSMO Long Sleeve", "NOSMO System Hoodie", "NOSMO Zip Hoodie"):
         assert any(label.startswith(name + " ·") for label in essential_labels)
@@ -129,7 +170,7 @@ def run(browser):
             assert src not in seen and not page.locator("#photo-error").is_visible()
             seen.add(src)
             page.locator("#photo-next").click()
-        assert n >= 3 and pos.inner_text().startswith("1 /")
+        assert n >= 5 and pos.inner_text().startswith("1 /")
         page.locator("#photo-prev").click()
         assert pos.inner_text().startswith(f"{n} /")
         page.locator("#photo-close").click()
@@ -174,6 +215,7 @@ def run(browser):
     page.locator("#photo-close").click()
     page.locator("#next").click()
     assert page.locator("#review-price").inner_text() == "£300.00"
+    check_separate_designs(page)
     assert not errors, json.dumps(errors)
     ctx.close()
 
