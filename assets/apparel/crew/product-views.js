@@ -169,7 +169,7 @@ export const productViews = {
     },
     {
       "label": "Back",
-      "src": "photos/stonekit-84628-yellow/back.webp?rev=numeric1",
+      "src": "photos/stonekit-84628-yellow/back.webp?rev=collar1",
       "note": "Proposed print placement on the back of the same garment."
     },
     {
@@ -179,7 +179,7 @@ export const productViews = {
     },
     {
       "label": "Upper-back print",
-      "src": "photos/stonekit-84628-yellow/rear-mark.webp?rev=numeric1",
+      "src": "photos/stonekit-84628-yellow/rear-mark.webp?rev=collar1",
       "note": "The compact upper-back identity on the garment."
     },
     {
@@ -196,7 +196,7 @@ export const productViews = {
     },
     {
       "label": "Back",
-      "src": "photos/leo-newport-yellow/back.webp?rev=numeric1",
+      "src": "photos/leo-newport-yellow/back.webp?rev=collar1",
       "note": "Proposed print placement on the back of the same garment."
     },
     {
@@ -206,7 +206,7 @@ export const productViews = {
     },
     {
       "label": "Upper-back print",
-      "src": "photos/leo-newport-yellow/rear-mark.webp?rev=numeric1",
+      "src": "photos/leo-newport-yellow/rear-mark.webp?rev=collar1",
       "note": "The compact upper-back identity on the garment."
     },
     {
@@ -223,7 +223,7 @@ export const productViews = {
     },
     {
       "label": "Back",
-      "src": "photos/awdis-jc001-yellow/back.webp?rev=numeric1",
+      "src": "photos/awdis-jc001-yellow/back.webp?rev=collar1",
       "note": "Back print on the same garment."
     },
     {
@@ -233,12 +233,12 @@ export const productViews = {
     },
     {
       "label": "Upper-back print",
-      "src": "photos/awdis-jc001-yellow/rear-mark.webp?rev=numeric1",
+      "src": "photos/awdis-jc001-yellow/rear-mark.webp?rev=collar1",
       "note": "Detail of the upper-back identity on the garment."
     },
     {
       "label": "Back pattern",
-      "src": "photos/awdis-jc001-yellow/rear-pattern.webp?rev=numeric1",
+      "src": "photos/awdis-jc001-yellow/rear-pattern.webp?rev=collar1",
       "note": "The print on the back of the garment."
     }
   ],
@@ -250,7 +250,7 @@ export const productViews = {
     },
     {
       "label": "Back",
-      "src": "photos/awdis-jc001-yellow-06a/back.webp?rev=numeric1",
+      "src": "photos/awdis-jc001-yellow-06a/back.webp?rev=collar1",
       "note": "Back print on the same garment."
     },
     {
@@ -260,12 +260,12 @@ export const productViews = {
     },
     {
       "label": "Upper-back print",
-      "src": "photos/awdis-jc001-yellow-06a/rear-mark.webp?rev=numeric1",
+      "src": "photos/awdis-jc001-yellow-06a/rear-mark.webp?rev=collar1",
       "note": "Detail of the upper-back identity on the garment."
     },
     {
       "label": "Back pattern",
-      "src": "photos/awdis-jc001-yellow-06a/rear-pattern.webp?rev=numeric1",
+      "src": "photos/awdis-jc001-yellow-06a/rear-pattern.webp?rev=collar1",
       "note": "The print on the back of the garment."
     }
   ],
@@ -277,7 +277,7 @@ export const productViews = {
     },
     {
       "label": "Back",
-      "src": "photos/awdis-jc001-black/back.webp?rev=workshop3",
+      "src": "photos/awdis-jc001-black/back.webp?rev=collar1",
       "note": "Back print on the same garment."
     },
     {
@@ -287,12 +287,12 @@ export const productViews = {
     },
     {
       "label": "Upper-back print",
-      "src": "photos/awdis-jc001-black/rear-mark.webp?rev=workshop3",
+      "src": "photos/awdis-jc001-black/rear-mark.webp?rev=collar1",
       "note": "Detail of the upper-back identity on the garment."
     },
     {
       "label": "Back pattern",
-      "src": "photos/awdis-jc001-black/rear-pattern.webp?rev=workshop3",
+      "src": "photos/awdis-jc001-black/rear-pattern.webp?rev=collar1",
       "note": "The print on the back of the garment."
     }
   ],
@@ -304,7 +304,7 @@ export const productViews = {
     },
     {
       "label": "Back",
-      "src": "photos/awdis-jc002-black/back.webp?rev=workshop3",
+      "src": "photos/awdis-jc002-black/back.webp?rev=collar1",
       "note": "Back print on the same garment."
     },
     {
@@ -314,12 +314,12 @@ export const productViews = {
     },
     {
       "label": "Upper-back print",
-      "src": "photos/awdis-jc002-black/rear-mark.webp?rev=workshop3",
+      "src": "photos/awdis-jc002-black/rear-mark.webp?rev=collar1",
       "note": "Detail of the upper-back identity on the garment."
     },
     {
       "label": "Back pattern",
-      "src": "photos/awdis-jc002-black/rear-pattern.webp?rev=workshop3",
+      "src": "photos/awdis-jc002-black/rear-pattern.webp?rev=collar1",
       "note": "The print on the back of the garment."
     }
   ],
@@ -402,6 +402,107 @@ export const productViews = {
       "label": "Lower-back pattern",
       "src": "photos/quantum-09/lower.webp?rev=workshop3",
       "note": "Detail of the linework on the lower back."
+    }
+  ],
+  "mascot-19184": [
+    {
+      "label": "01 Original · front proposal",
+      "src": "photos/mascot-19184/front-placement.webp",
+      "note": "Proposed 6 cm NOSMO chest wordmark. Supplier placement approval pending."
+    },
+    {
+      "label": "01 Original · back proposal",
+      "src": "photos/mascot-19184/back-placement.webp",
+      "note": "Proposed 5 × 10.6 cm mark in the mid-back area. Final placement depends on the garment size."
+    },
+    {
+      "label": "Front",
+      "src": "photos/mascot-19184/front.webp",
+      "note": "Full zip and angled reflective bands."
+    },
+    {
+      "label": "Back",
+      "src": "photos/mascot-19184/back.webp",
+      "note": "Rear panel and bands on the unprinted sweatshirt."
+    },
+    {
+      "label": "Three-quarter view",
+      "src": "photos/mascot-19184/three-quarter.webp",
+      "note": "The standing collar and lower pocket from an angle."
+    },
+    {
+      "label": "Side view",
+      "src": "photos/mascot-19184/side.webp",
+      "note": "The sleeve and body bands seen side-on."
+    },
+    {
+      "label": "Opposite side",
+      "src": "photos/mascot-19184/other-side.webp",
+      "note": "Side profile, cuff and hem."
+    }
+  ],
+  "portwest-pw370": [
+    {
+      "label": "Front",
+      "src": "photos/portwest-pw370/front.webp",
+      "note": "Full zip and segmented reflective tape."
+    },
+    {
+      "label": "Back",
+      "src": "photos/portwest-pw370/back.webp",
+      "note": "The contrasting yoke and two body bands."
+    },
+    {
+      "label": "Collar and zip",
+      "src": "photos/portwest-pw370/neck-zip.webp",
+      "note": "Detail from the front photograph."
+    },
+    {
+      "label": "Back yoke",
+      "src": "photos/portwest-pw370/back-yoke.webp",
+      "note": "Detail from the back photograph."
+    },
+    {
+      "label": "Reflective bands",
+      "src": "photos/portwest-pw370/tape.webp",
+      "note": "Detail from the front photograph."
+    }
+  ],
+  "hh-79274": [
+    {
+      "label": "Front on model",
+      "src": "photos/hh-79274/front.webp",
+      "note": "Yellow/Ebony in the manufacturer’s studio."
+    },
+    {
+      "label": "Back on model",
+      "src": "photos/hh-79274/back.webp",
+      "note": "The same model and colour, from the back."
+    },
+    {
+      "label": "Front construction",
+      "src": "photos/hh-79274/product-front.webp",
+      "note": "The zip, shoulder stripes and collar."
+    },
+    {
+      "label": "Back construction",
+      "src": "photos/hh-79274/product-back.webp",
+      "note": "The back panel between the reflective stripes."
+    },
+    {
+      "label": "Shoulder detail",
+      "src": "photos/hh-79274/shoulder.webp",
+      "note": "Sleeve badge and shoulder tape."
+    },
+    {
+      "label": "Pocket detail",
+      "src": "photos/hh-79274/pocket.webp",
+      "note": "Side pocket and zip pull."
+    },
+    {
+      "label": "Hem detail",
+      "src": "photos/hh-79274/hem.webp",
+      "note": "The adjustable hem and ribbed cuff."
     }
   ]
 };

@@ -16,6 +16,9 @@ const shop = 'Shop garment with NOSMO print';
 const blank = 'Unprinted garment';
 const allowance = 'NOSMO garment allowance';
 const catalogue = {
+  'mascot-19184': [null, 'Supplier quote required', []],
+  'portwest-pw370': [null, 'Supplier quote required', []],
+  'hh-79274': [null, 'Supplier quote required', []],
   'quantum-09': [3000, allowance, patterned],
   'dual-mesh-06': [30000, 'Dual Mesh · 01 Original prototype with NOSMO print', []],
   'vector-lattice-10': [6590, 'Technical hi-vis tee allowance', ['sleeve','symbol','number','qr','name','frontArt','backArt']],
@@ -36,6 +39,7 @@ export const companyLogoPence = prices.company[1];
 export const rateVersion = '2026-11-29/1';
 export function priceQuote(id, quantity, companyLogo = false) {
   const [base, label, elements] = catalogue[id];
+  if (base === null) return {currency:'GBP', rateVersion, parts:[], unitPence:null, linePence:null, status:'quote_required'};
   const keys = companyLogo ? [...elements, 'company'] : elements;
   const parts = [[label, base], ...keys.map(key => prices[key])];
   const unitPence = parts.reduce((sum, [, pence]) => sum + pence, 0);

@@ -71,7 +71,7 @@ main{max-width:1060px;padding:clamp(6px,1.9vw,22px);padding-bottom:65px}
  #choose{font-size:1.23rem;margin:14px 0 7px}
  .filters{gap:4px;margin:7px 0 10px}.filters button{font-size:.76rem;padding:6px 10px;min-height:32px}
 }
-.collection{margin-top:18px}.collection[hidden]{display:none}.collection h3{display:flex;align-items:baseline;gap:12px;font-size:1.3rem;margin:0 0 9px}.collection h3 small{font-size:.85rem;color:var(--mute);font-weight:500}.style-guide{margin:18px 0;color:var(--mute)}.style-guide summary{cursor:pointer;color:var(--ink)}.style-guide p{margin:.5em 0}.style-guide a{color:var(--lime)}
+.collection{margin-top:18px}.collection[hidden]{display:none}.collection h3{display:flex;align-items:baseline;gap:12px;font-size:1.3rem;margin:0 0 9px}.collection h3 small{font-size:.85rem;color:var(--mute);font-weight:500}
 main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 #selection{position:relative}
@@ -83,8 +83,24 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
 .browse-menu>summary:focus-visible,summary:focus-visible{outline:2px solid var(--lime);outline-offset:-2px}
 .browse-menu[open]{background:#20231e;border:1px solid var(--line);border-radius:6px;padding:0 10px 10px;max-width:min(320px,95vw)}
 .browse-menu .filters{margin:0 0 12px}
-.style-guide{font-size:.9rem;color:var(--mute)}.style-guide summary{cursor:pointer;color:var(--ink)}.style-guide p{margin:8px 0}.style-guide a{color:var(--lime)}
+
 #pickerr:empty{display:none}.collection{margin-top:0}.collection h3{margin:0}
+
+#open-guide{display:block;width:100%;min-height:44px;padding:8px 0;text-align:left;border:0;background:none;color:var(--lime);text-decoration:underline;text-underline-offset:.2em}
+#pattern-guide{width:min(760px,95vw);max-height:min(88dvh,880px);padding:0;color:var(--ink);background:#151813;border:1px solid #626b58;border-radius:10px}
+#pattern-guide[open]{display:flex;flex-direction:column}
+#pattern-guide::backdrop{background:#060805db}
+body:has(#pattern-guide[open]){overflow:hidden}
+#pattern-guide h2{font-size:clamp(1.2rem,3.5vw,1.7rem);margin:0}
+#guide-close{width:44px;height:44px;background:transparent;border:1px solid var(--line);border-radius:6px;color:var(--ink);font-size:1.5rem}
+.guide-content{padding:clamp(12px,3vw,24px);overflow:auto;overscroll-behavior:contain}
+.guide-content>p{font-size:.95rem;color:var(--mute);margin-bottom:16px;line-height:1.45}
+.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(140px,45%),1fr));gap:16px 10px;list-style:none;padding:0;margin:0}
+.swatches figure{margin:0}.swatches img{display:block;width:100%;aspect-ratio:3/2;object-fit:contain;background:#171a16;border-radius:4px}
+.swatches figcaption{padding-top:6px;font-size:.94rem;line-height:1.3}.swatches b{margin-right:.45em;color:var(--lime);font-variant-numeric:tabular-nums}
+.print-fields{border-top:1px solid var(--line);padding-top:12px;margin:14px 0 0;font-size:.93rem}
+.print-positions{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin:9px 0 12px}.print-positions dd{margin:0;font-variant-numeric:tabular-nums}.print-fields h3{font-size:1rem;margin:0 0 6px}.print-fields p{margin:0 0 8px;line-height:1.4}.print-fields a{color:var(--lime);text-underline-offset:3px}
+.photo-zoom[data-frame="sweatshirt"]{background:#fff}.photo-zoom[data-frame="sweatshirt"] img{object-fit:contain}
 </style></head><body><main>
 <h1 class="sr-only">NOSMO Work Apparel</h1>
 <section id="selection" aria-labelledby="choose">
@@ -92,16 +108,35 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
 <details class="browse-menu" id="browse-menu">
  <summary aria-label="Filter garments and view style guide"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h9m4 0h5M3 17h3m4 0h11"/><circle cx="14" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></summary>
  <nav class="filters" id="filters" aria-label="Filter garments"></nav>
- <details class="style-guide"><summary>What the style numbers mean</summary><p>Each design keeps its two-digit number on every garment. For example, 05 always means Broken Lines.</p><a href="https://nosmotechnology.co.uk/assets/apparel/details/t-shirt-collection.html#style-key" target="_blank" rel="noopener">View the NOSMO style guide</a></details>
+ <button type="button" id="open-guide" aria-haspopup="dialog" aria-controls="pattern-guide">View the NOSMO pattern guide</button>
 </details>
 <div id="cards">
  <section class="collection" data-tier="essentials"><h3>Essentials</h3><div class="grid"></div></section>
  <section class="collection" data-tier="professional"><h3>Professional</h3><div class="grid"></div></section>
+ <section class="collection" data-tier="sweatshirts"><h3>Hi-vis zip sweatshirts</h3><div class="grid"></div></section>
 </div><p id="pickerr" class="error" role="alert"></p><div class="bar" id="quote-bar" hidden><div aria-live="polite"><strong id="total">0 garments selected</strong><strong class="total-price" id="basket-price"></strong></div><button type="button" class="cta" id="next">Review selection</button></div></section>
 <section id="details" hidden aria-labelledby="reviewTitle"><h2 id="reviewTitle" tabindex="-1">Your crew request</h2><ul class="review" id="review"></ul><p class="review-total"><strong>Estimated garment total</strong><strong id="review-price"></strong></p><p class="estimate-note">GBP per garment. Delivery and any additional services are confirmed in your quote before you order.</p><button class="ghost" type="button" id="back">Edit garments</button>
 <h2>Quote details</h2><form id="request"><div class="fields"><label>Contact name<input name="name" autocomplete="name" maxlength="120" required></label><label>Company or team<input name="company" autocomplete="organization" maxlength="140" required></label><label>Email for your quote<input type="email" name="email" autocomplete="email" maxlength="254" required></label><label>Delivery postcode <small>(optional)</small><input name="postcode" autocomplete="postal-code" maxlength="80"></label><label>When do you need it? <small>(optional)</small><input type="date" name="deadline"></label><label class="wide">Anything else we should know? <small>(optional)</small><textarea name="notes" placeholder="Logo placement, artwork preferences, delivery instructions or a question for NOSMO…" maxlength="2500"></textarea></label></div><label class="honey" aria-hidden="true">Website<input tabindex="-1" name="website" autocomplete="off"></label>
 <p class="error" id="status" role="alert"></p><div class="actions"><button class="cta" id="send">Send quote request</button><span class="sub">NOSMO will review quantities, availability and pricing.</span></div></form></section>
 <section id="complete" hidden><h2 id="done" tabindex="-1">Quote request received</h2><p>Your reference is</p><p class="ref" id="ref"></p><p class="sub">NOSMO will use the contact details you supplied to follow up.</p><div class="actions"><button class="ghost" type="button" id="another">Start another request</button></div></section><noscript>Enable JavaScript to select garments and submit your quote.</noscript></main>
+<dialog id="pattern-guide" aria-labelledby="guide-title">
+ <header class="viewer-head"><h2 id="guide-title">NOSMO pattern guide</h2><button id="guide-close" type="button" aria-label="Close pattern guide" autofocus>×</button></header>
+ <div class="guide-content"><p>The same number identifies a print on every NOSMO garment.</p><ul class="swatches">
+  <li><figure><img data-swatch="01" width="360" height="240" alt="Honeycomb fading into fine curved lines on electric yellow."><figcaption><b>01</b>Original</figcaption></figure></li>
+  <li><figure><img data-swatch="05" width="360" height="240" alt="Black broken chevrons converging across electric yellow."><figcaption><b>05</b>Broken Lines</figcaption></figure></li>
+  <li><figure><img data-swatch="06" width="360" height="240" alt="Pointed black lines sweeping into a triangular mesh."><figcaption><b>06</b>Triangular Mesh</figcaption></figure></li>
+  <li><figure><img data-swatch="07" width="360" height="240" alt="Silver serpentine channels over black triangular mesh on yellow."><figcaption><b>07</b>Flow Channels</figcaption></figure></li>
+  <li><figure><img data-swatch="08" width="360" height="240" alt="Silver hexagonal facets with diagonal trails of black pixels."><figcaption><b>08</b>Pixel Field</figcaption></figure></li>
+  <li><figure><img data-swatch="09" width="360" height="240" alt="Fine silver lines following a lime-edged wave on black."><figcaption><b>09</b>Quantum</figcaption></figure></li>
+  <li><figure><img data-swatch="10" width="360" height="240" alt="Angular outline tracery on the yellow panel."><figcaption><b>10</b>Vector Lattice</figcaption></figure></li>
+  <li><figure><img data-swatch="11" width="360" height="240" alt="A dark architectural elevation printed on yellow."><figcaption><b>11</b>Concrete Estate</figcaption></figure></li>
+  <li><figure><img data-swatch="12" width="360" height="240" alt="Large brushed-silver N on black."><figcaption><b>12</b>Brushed N</figcaption></figure></li>
+  <li><figure><img data-swatch="18" width="360" height="240" alt="Silver mesh sliced by parallel diagonal marks."><figcaption><b>18</b>Diagonal Cuts</figcaption></figure></li>
+  <li><figure><img data-swatch="19" width="360" height="240" alt="Silver and lime mesh strands crossing in a twist."><figcaption><b>19</b>Twisted Mesh</figcaption></figure></li>
+  <li><figure><img data-swatch="20" width="360" height="240" alt="Parallel silver curved lines bounded by a lime loop."><figcaption><b>20</b>Contour Wave</figcaption></figure></li>
+  <li><figure><img data-swatch="21" width="360" height="240" alt="A curved concrete ramp with structural columns on black."><figcaption><b>21</b>Concrete Ramp</figcaption></figure></li>
+ </ul></div>
+</dialog>
 <dialog id="photo-viewer" aria-labelledby="photo-title">
  <div class="viewer-head"><h2 id="photo-title"></h2><button id="photo-close" type="button" aria-label="Close garment details" autofocus>×</button></div>
  <div class="viewer-body"><div class="viewer-media">
@@ -406,29 +441,145 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "5XL"
     ],
     "collection": "essentials"
+  },
+  {
+    "id": "mascot-19184",
+    "name": "ACCELERATE SAFE Zip Sweatshirt",
+    "group": "Sweatshirts",
+    "hiVis": true,
+    "detail": "Fluorescent yellow / dark navy \u00b7 01 Original proposal",
+    "image": "photos/mascot-19184/front-placement.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "collection": "sweatshirts",
+    "supplierModel": "MASCOT 19184-781",
+    "certification": "Class 2 in XS\u2013S. Class 3 in M\u20135XL.",
+    "printFields": "Logo limits for both sides together are 200 cm\u00b2 in M\u20135XL and 2,300 cm\u00b2 in XS\u2013S. The front and back may each use up to half that total. The position limits below also apply.",
+    "proposal": "01 Original proposal: 6 cm wordmark on the left chest and a 5 \u00d7 10.6 cm back mark (53 cm\u00b2) in the mid-back field, clear of the tapes. Stretch transfer up to 145 \u00b0C. The supplier must approve the placement on the selected size.",
+    "source": "https://www.mascotworkwear.com/en/mascot-accelerate-safe-19184-781/",
+    "fields": [
+      [
+        "Left chest",
+        "10 \u00d7 6 cm"
+      ],
+      [
+        "Right chest",
+        "10 \u00d7 5 cm"
+      ],
+      [
+        "Nape",
+        "12 \u00d7 3 cm"
+      ],
+      [
+        "Mid-back",
+        "25 \u00d7 18 cm"
+      ],
+      [
+        "Either sleeve",
+        "10 \u00d7 5 cm"
+      ]
+    ],
+    "printCode": "01"
+  },
+  {
+    "id": "portwest-pw370",
+    "name": "PW3 Zip Sweatshirt",
+    "group": "Sweatshirts",
+    "hiVis": true,
+    "detail": "Yellow / black",
+    "image": "photos/portwest-pw370/front.webp",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "collection": "sweatshirts",
+    "supplierModel": "Portwest PW370",
+    "certification": "Class 2 in S\u2013M. Class 3 in L\u20135XL.",
+    "printFields": "Left chest is available for a single printed garment through Kingston Branding. Its other listed positions include the opposite chest and the back, on fluorescent fabric clear of the reflective bands.",
+    "proposal": "Proposed chest wordmark and compact back mark. Portwest\u2019s printable-area table lists XS only. Confirm the usable back area and final class for your ordered size.",
+    "source": "https://www.portwest.co.uk/products/view/PW370/YBR",
+    "decorationSource": "https://kingstonbranding.co.uk/product/portwest-pw3-hi-vis-zip-sweatshirt-pw370/"
+  },
+  {
+    "id": "hh-79274",
+    "name": "ICU Zip Sweatshirt",
+    "group": "Sweatshirts",
+    "hiVis": true,
+    "detail": "Yellow / ebony",
+    "image": "photos/hh-79274/front.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL"
+    ],
+    "collection": "sweatshirts",
+    "supplierModel": "Helly Hansen 79274",
+    "certification": "Class 1 in XS\u20134XL when worn on its own.",
+    "printFields": "MI Supplies offers left or right chest, nape, sleeve and back positions for print or embroidery. Helly Hansen gives no printable field dimensions for this garment.",
+    "proposal": "Proposed small wordmark on the chest and a compact nape mark. The decorator must confirm the positions, dimensions and retained class for the selected size.",
+    "source": "https://www.hhworkwear.com/en_gb_ww/icu-zip-sweatshirt-79274",
+    "decorationSource": "https://www.misupplies.co.uk/products/79274-icu-hi-vis-zip-sweatshirt79274?variant=52864405373271"
   }
 ]
 </script>
 <script type="module">
-import { priceQuote, rateVersion, companyLogoPence } from "./crew-prices-v1.js?rev=numeric1";
+import { priceQuote, rateVersion, companyLogoPence } from "./crew-prices-v1.js?rev=collar1";
 const money = pence => new Intl.NumberFormat("en-GB",{style:"currency",currency:"GBP"}).format(pence / 100);
 const models = JSON.parse(document.getElementById('catalogue').textContent);
-const standardPrice = model => priceQuote(model.id, 1).unitPence;
+const standardPrice = model => priceQuote(model.id, 1).unitPence ?? Infinity;
 models.sort((a, b) => standardPrice(a) - standardPrice(b) || a.name.localeCompare(b.name));
 const $=id=>document.getElementById(id);
 const selected=new Map(), cards=new Map();
 let group='All',pendingKey='',lastBody='',busy=false;
 const el=(tag,cls,txt)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(txt)node.textContent=txt;return node};
-import { productViews } from './product-views.js?rev=numeric1';
+import { productViews } from './product-views.js?rev=collar1';
 import { attachPhotoZoom } from './photo-zoom.js';
 const photoViewer = $('photo-viewer'), photoStage = $('photo-stage'), large = $('photo-large');
 const resetZoom = attachPhotoZoom(photoStage, large, $('photo-scale'));
 let activePhotoButton, activeModel, viewIndex = 0;
 
-// The quote service also serves this page. Its images live on the NOSMO gallery.
-const galleryMediaURL = location.hostname.endsWith('.chatgpt.site')
- ? new URL('https://nosmotechnology.co.uk/assets/apparel/crew/')
- : new URL('./', location.href);
+// Both storefronts serve the same product photographs and pattern swatches.
+const galleryMediaURL = new URL('/assets/apparel/crew/', location.href);
+const guide = $('pattern-guide');
+const guideTrigger = $('open-guide');
+function openGuide() {
+ for (const swatch of guide.querySelectorAll('img:not([src])')) {
+   swatch.src = new URL('../details/pattern-swatches/' + swatch.dataset.swatch + '.webp', galleryMediaURL).href;
+ }
+ guide.showModal();
+ guide.querySelector('.guide-content').scrollTop = 0;
+}
+guideTrigger.onclick = openGuide;
+$('guide-close').onclick = () => guide.close();
+guide.addEventListener('click', event => {
+ if (event.target !== guide) return;
+ const box = guide.getBoundingClientRect();
+ if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) guide.close();
+});
+guide.addEventListener('close', () => {
+ const trigger = $('browse-menu').open ? guideTrigger : $('browse-menu').querySelector('summary');
+ trigger.focus({preventScroll:true});
+});
 function displayView(index) {
  const views = productViews[activeModel.id];
  viewIndex = (index + views.length) % views.length;
@@ -475,12 +626,20 @@ function breakdownText(item) {
  if (unknown) sizes.push('Size to confirm × ' + unknown);
  return sizes.join(' · ');
 }
+function basketEstimate() {
+ let priced = 0, needsQuote = false;
+ for (const item of selected.values()) {
+   const line = priceQuote(item.id, units(item), item.companyLogo).linePence;
+   if (line === null) needsQuote = true;
+   else priced += line;
+ }
+ if (!needsQuote) return money(priced);
+ return priced ? money(priced) + ' + items to quote' : 'Price on request';
+}
 function update() {
  const n = [...selected.values()].reduce((sum, item) => sum + units(item), 0);
  $('total').textContent = n + (n === 1 ? ' garment' : ' garments') + ' · ' + selected.size + (selected.size === 1 ? ' model' : ' models');
- let amount = 0;
- for (const item of selected.values()) amount += priceQuote(item.id, units(item), item.companyLogo).linePence;
- $('basket-price').textContent = 'Estimate ' + money(amount);
+ $('basket-price').textContent = basketEstimate();
  $('next').disabled = !selected.size;
  $('quote-bar').hidden = !selected.size;
  $('pickerr').textContent = '';
@@ -524,11 +683,12 @@ function makeCounter(label, accessibleName, onChange) {
 }
 function showRate(id, companyLogo, quantity) {
  const c = cards.get(id), quote = priceQuote(id, quantity, companyLogo);
- const unitPrice = money(quote.unitPence);
- c.amount.textContent = unitPrice;
- c.unitPrice.textContent = unitPrice + (id === 'dual-mesh-06' ? ' per prototype' : ' estimated per garment');
+ const byRequest = quote.unitPence === null;
+ const unitPrice = byRequest ? 'Price on request' : money(quote.unitPence);
+ c.amount.textContent = byRequest ? 'Quote' : unitPrice;
+ c.unitPrice.textContent = byRequest ? unitPrice : unitPrice + (id === 'dual-mesh-06' ? ' per prototype' : ' estimated per garment');
  c.trigger.setAttribute('aria-label',c.modelLabel + ', ' + c.unitPrice.textContent + '. View garment details');
- c.linePrice.textContent = quantity + ' × ' + money(quote.unitPence) + ' = ' + money(quote.linePence);
+ c.linePrice.textContent = byRequest ? 'Price confirmed with your artwork.' : quantity + ' × ' + unitPrice + ' = ' + money(quote.linePence);
 }
 function renderItem(id) {
  const item = selected.get(id), c = cards.get(id);
@@ -562,7 +722,7 @@ function filter(name) {
  for (const m of models) cards.get(m.id).card.hidden = !(group === 'All' || m.group === group || (group === 'Hi-vis' && m.hiVis));
  for (const section of document.querySelectorAll('.collection')) section.hidden = !section.querySelector('.card:not([hidden])');
 }
-for (const name of ['All','Hi-vis','T-shirts','Polos','Long sleeves','Hoodies']) {
+for (const name of ['All','Hi-vis','T-shirts','Polos','Long sleeves','Hoodies','Sweatshirts']) {
  const b = el('button','',name); b.type = 'button'; b.onclick = () => filter(name); $('filters').append(b);
 }
 for (const m of models) {
@@ -575,6 +735,7 @@ for (const m of models) {
  // Paired photographs put the garment front in the left half of the original.
  if (m.image.split('?')[0].endsWith('-card.webp')) zoom.dataset.frame = 'front';
  else if (m.image.endsWith('/tile.webp')) zoom.dataset.frame = 'torso';
+ else if (m.collection === 'sweatshirts') zoom.dataset.frame = 'sweatshirt';
  else if (m.id === 'quantum-09') zoom.dataset.frame = 'quantum';
  zoom.append(img,amount); zoom.onclick = () => openPhoto(m,zoom);
  img.src = new URL(m.image, galleryMediaURL).href; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
@@ -585,7 +746,7 @@ for (const m of models) {
  const unitPrice = el('p','unit-estimate');
  const logoLabel = el('label','extra-logo'), logo = el('input'), linePrice = el('p','unit-estimate');
  logo.type = 'checkbox'; logo.setAttribute('aria-label','Add a company logo to ' + modelLabel);
- logoLabel.append(logo,document.createTextNode('Add a company logo +' + money(companyLogoPence) + ' each'));
+ logoLabel.append(logo,document.createTextNode(m.supplierModel ? 'Quote for a company logo' : 'Add a company logo +' + money(companyLogoPence) + ' each'));
  logo.onchange = () => { const item = selected.get(m.id); if (item) { item.companyLogo = logo.checked; renderItem(m.id); } };
  const total = makeCounter('Quantity', 'total quantity for ' + modelLabel, n => {
    const item = selected.get(m.id); if (!item) return;
@@ -604,7 +765,25 @@ for (const m of models) {
  edit.append(balance,linePrice); edit.hidden = true;
  const panel = el('div');
  panel.append(el('p','',m.detail),unitPrice,sizes,pick,edit);
- if (m.id === 'dual-mesh-06') {
+ if (m.supplierModel) {
+   const fields = el('section','print-fields');
+   const source = el('a','','Manufacturer specification');
+   source.href = m.source;
+   fields.append(el('h3','',m.supplierModel),el('p','','Base garment · EN ISO 20471 · ' + m.certification),el('h3','','Print placement'),
+     el('p','',m.printFields));
+   if (m.fields) {
+     const positions = el('dl','print-positions');
+     for (const [area, size] of m.fields) positions.append(el('dt','',area),el('dd','',size));
+     fields.append(positions);
+   }
+   fields.append(el('p','',m.proposal),source);
+   if (m.decorationSource) {
+     const decoration = el('a','','Decoration options');
+     decoration.href = m.decorationSource;
+     fields.append(document.createTextNode(' · '),decoration);
+   }
+   panel.append(fields);
+ } else if (m.id === 'dual-mesh-06') {
    panel.append(el('p','estimate-note','Includes one prototype with the NOSMO print. Delivery is confirmed in your quote.'));
  } else {
    const note = {
@@ -620,10 +799,16 @@ for (const m of models) {
  showRate(m.id,false,1);
  check.onchange = () => activate(m.id,check.checked);
 }
-filter('All');
+const query = new URLSearchParams(location.search);
+filter(query.get('collection') === 'sweatshirts' ? 'Sweatshirts' : 'All');
+function openLinkedGuide() {
+ if (location.hash === '#pattern-guide' && !guide.open) openGuide();
+}
+window.addEventListener('hashchange', openLinkedGuide);
+openLinkedGuide();
 const requestedModel = new URLSearchParams(location.search).get('model');
 const initial = models.find(model => model.id === requestedModel || model.slug === requestedModel)?.id;
-if (cards.has(initial)) {
+if (cards.has(initial) && !guide.open) {
  activate(initial,true);
  cards.get(initial).trigger.click();
 }
@@ -633,18 +818,18 @@ $('back').onclick=()=>{if(!busy)step('selection','choose')};
 $('next').onclick = () => {
  if (!selected.size) return;
  $('review').replaceChildren();
- let totalPence = 0;
+
  for (const model of models.filter(m => selected.has(m.id))) {
    const item = selected.get(model.id), line = el('li'), name = el('span','',model.name);
    name.append(el('small','',model.detail), el('small','',breakdownText(item)));
    const quote = priceQuote(item.id,units(item),item.companyLogo);
-   totalPence += quote.linePence;
-   if (item.companyLogo) name.append(el('small','','Company logo +' + money(companyLogoPence) + ' per garment'));
-   const amount = el('strong','review-amount',money(quote.linePence));
-   amount.append(el('small','',units(item) + ' × ' + money(quote.unitPence)));
+   const byRequest = quote.unitPence === null;
+   if (item.companyLogo) name.append(el('small','',byRequest ? 'Company logo requested' : 'Company logo +' + money(companyLogoPence) + ' per garment'));
+   const amount = el('strong','review-amount',byRequest ? 'Price on request' : money(quote.linePence));
+   amount.append(el('small','',byRequest ? units(item) + ' to quote' : units(item) + ' × ' + money(quote.unitPence)));
    line.append(name,amount); $('review').append(line);
  }
- $('review-price').textContent = money(totalPence);
+ $('review-price').textContent = basketEstimate();
  step('details','reviewTitle');
 };
 $('request').onsubmit=async event=>{event.preventDefault();if(busy||!selected.size)return;const fields=Object.fromEntries(new FormData(event.currentTarget));fields.branding = [...selected.values()].some(item => item.companyLogo) ? 'Both logos' : 'NOSMO print';

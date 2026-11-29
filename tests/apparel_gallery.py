@@ -132,6 +132,45 @@ def check_separate_designs(page):
     assert page.locator("#review-price").inner_text() == "£70.50"
 
 
+def check_guide_and_sweatshirts(page):
+    page.goto(GALLERY)
+    page.locator("#browse-menu > summary").click()
+    page.locator("#open-guide").click()
+    assert page.locator("#pattern-guide").is_visible()
+    swatches = page.locator("#pattern-guide img")
+    assert swatches.count() == 13
+    assert swatches.evaluate_all("""async imgs => {
+        await Promise.all(imgs.map(img => img.decode()));
+        return imgs.every(img => img.alt && img.naturalWidth >= img.clientWidth);
+    }""")
+    assert page.locator(".guide-content").evaluate("el => el.scrollWidth <= el.clientWidth + 1")
+    page.keyboard.press("Escape")
+    assert page.locator("#open-guide").evaluate("el => el === document.activeElement")
+    page.get_by_role("button", name="Sweatshirts", exact=True).click()
+    assert page.locator(".card:visible").count() == 3
+    page.get_by_role("button", name="ACCELERATE SAFE Zip Sweatshirt", exact=False).click()
+    assert "12 × 3 cm" in page.locator("#photo-details").inner_text()
+    page.get_by_label("Include in crew quote").check()
+    page.locator("#photo-details input[type=number]").nth(1).fill("2")
+    page.locator("#photo-close").click()
+    page.locator("#next").click()
+    assert page.locator("#review-price").inner_text() == "Price on request"
+    assert "XS × 2" in page.locator("#review").inner_text()
+    page.locator("#back").click()
+    page.locator("#browse-menu > summary").click()
+    page.get_by_role("button", name="All", exact=True).click()
+    page.get_by_role("button", name="01 Original Sport Tee", exact=False).click()
+    page.get_by_label("Include in crew quote").check()
+    page.locator("#photo-close").click()
+    page.locator("#next").click()
+    assert page.locator("#review-price").inner_text() == "£14.10 + items to quote"
+    page.goto(GALLERY + "#pattern-guide")
+    assert page.locator("#pattern-guide").is_visible()
+    page.locator("#guide-close").click()
+    page.goto(GALLERY + "?collection=sweatshirts")
+    assert page.locator(".card:visible").count() == 3
+
+
 def run(browser):
     ctx = browser.new_context(viewport={"width": 360, "height": 800}, has_touch=True,
                               is_mobile=True, device_scale_factor=2, service_workers="block")
@@ -143,8 +182,8 @@ def run(browser):
     page.goto(GALLERY)
     check_print_codes(page)
     cards = page.locator(".photo-zoom")
-    assert cards.count() == 15
-    assert page.locator(".collection h3").all_text_contents() == ["Essentials", "Professional"]
+    assert cards.count() == 18
+    assert page.locator(".collection h3").all_text_contents() == ["Essentials", "Professional", "Hi-vis zip sweatshirts"]
     for grid in page.locator(".grid").all():
         assert grid.evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').length") == 3
     essentials = page.locator('[data-tier="essentials"] button.photo-zoom')
@@ -226,6 +265,7 @@ def run(browser):
     page.goto(GALLERY + "?model=dual-mesh-original")
     assert page.locator("#photo-title").inner_text() == "Dual Mesh · 01 Original"
     check_separate_designs(page)
+    check_guide_and_sweatshirts(page)
     assert not errors, json.dumps(errors)
     ctx.close()
 
