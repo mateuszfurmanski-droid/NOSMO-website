@@ -111,11 +111,12 @@ body:has(#pattern-guide[open]){overflow:hidden}
 .tr-photo-missing{color:#454a43}
 .photo-zoom,.tr-photo{border-radius:4px}
 .outfit-offer{display:grid;gap:10px;border-top:1px solid var(--line);margin-top:18px;padding-top:15px}.outfit-offer a{color:var(--lime)}.outfit-offer .ghost{justify-self:start}
+ .tile-magnifier{position:absolute;bottom:6px;right:6px;display:grid;place-items:center;width:29px;height:29px;border-radius:4px;background:#10130ee8;color:#fff;pointer-events:none}.range-switch{flex-wrap:wrap}.outfit-offer .ghost{max-width:100%;text-align:left}.ppe-note{font-size:.87rem;color:var(--mute);line-height:1.4;margin:8px 0}
 </style></head><body><main>
 <h1 class="sr-only">NOSMO Work Apparel</h1>
 <section id="selection" aria-labelledby="choose">
 <h2 id="choose" class="sr-only" tabindex="-1">Garment gallery</h2>
-<nav class="range-switch" aria-label="Browse collections"><button type="button" id="browse-clothing" aria-pressed="true">Clothing gallery</button><button type="button" id="browse-trousers" aria-pressed="false">Work trousers</button></nav>
+<nav class="range-switch" aria-label="Browse collections"><button type="button" id="browse-clothing" aria-pressed="true">Clothing gallery</button><button type="button" id="browse-trousers" aria-pressed="false">Work trousers</button><button type="button" id="browse-sweatshirts" aria-pressed="false">Hi-vis zip sweatshirts</button></nav>
 <section id="trouser-range" hidden aria-labelledby="tr-title">
 <header class="range-hero"><img src="./joiner-trousers.webp" alt="Joiner in charcoal holster trousers fitting a timber door frame" decoding="async"><div><h2 id="tr-title">Work trousers</h2><p>Choose a colour and fit for your UK quote. Guide prices include VAT.</p></div></header>
 <div class="range-filters"><label>Colour<select id="tr-tone"><option value="">All colours</option></select></label><label>Work style<select id="tr-use"><option value="">All styles</option></select></label><button type="button" class="range-reset">Reset filters</button></div>
@@ -582,7 +583,10 @@ const outfitMatches = {
  'hh-75113-yellow':['TRADE-FLEX','Scruffs Trade Flex'],
  'mascot-19184':['TRADE-FLEX','Scruffs Trade Flex'],
  'portwest-pw370':['TRADE-FLEX','Scruffs Trade Flex'],
- 'hh-79274':['6241','Snickers AllroundWork 6241']
+ 'hh-79274':['6241','Snickers AllroundWork 6241'],
+ 'dual-mesh-06':['T501','Portwest PW3 Hi-Vis Holster'],
+ 'awdis-jc001-yellow':['711','TuffStuff Pro Work'],
+ 'awdis-jc001-yellow-06a':['711','TuffStuff Pro Work']
 };
 const standardPrice = model => priceQuote(model.id, 1).unitPence ?? Infinity;
 models.sort((a, b) => standardPrice(a) - standardPrice(b) || a.name.localeCompare(b.name));
@@ -760,7 +764,8 @@ function filter(name) {
  $('cards').hidden = trousers;
  $('browse-menu').hidden = trousers;
  $('browse-trousers').setAttribute('aria-pressed',String(trousers));
- $('browse-clothing').setAttribute('aria-pressed',String(!trousers));
+ $('browse-clothing').setAttribute('aria-pressed',String(!trousers && name !== 'Sweatshirts'));
+ $('browse-sweatshirts').setAttribute('aria-pressed',String(name === 'Sweatshirts'));
  $('browse-menu').open = false;
  for (const b of $('filters').children) b.setAttribute('aria-pressed',String(b.textContent === group));
  for (const m of models) cards.get(m.id).card.hidden = !(group === 'All' || m.group === group || (group === 'Hi-vis' && m.hiVis));
@@ -781,7 +786,8 @@ for (const m of models) {
  else if (m.image.endsWith('/tile.webp')) zoom.dataset.frame = 'torso';
  else if (m.collection === 'sweatshirts') zoom.dataset.frame = 'sweatshirt';
  else if (m.id === 'quantum-09') zoom.dataset.frame = 'quantum';
- zoom.append(img,amount); zoom.onclick = () => openPhoto(m,zoom);
+ const magnifier=el('span','tile-magnifier'); magnifier.setAttribute('aria-hidden','true'); magnifier.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>';
+ zoom.append(img,amount,magnifier); zoom.onclick = () => openPhoto(m,zoom);
  img.src = new URL(m.image, galleryMediaURL).href; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
  const pick = el('label','pick'), check = el('input');
  check.type = 'checkbox';
@@ -820,7 +826,7 @@ for (const m of models) {
      for (const [area, size] of m.fields) positions.append(el('dt','',area),el('dd','',size));
      fields.append(positions);
    }
-   fields.append(el('p','',m.proposal),source);
+   fields.append(el('p','',m.proposal),el('p','ppe-note','Certification applies to the unmodified base garment. NOSMO artwork and any company logo require approval for the chosen size and placement before a certified personalised garment can be offered.'),source);
    if (m.decorationSource) {
      const decoration = el('a','','Decoration options');
      decoration.href = m.decorationSource;
@@ -848,7 +854,7 @@ for (const m of models) {
    action.onclick = () => {
      if (!selected.has(m.id)) activate(m.id,true);
      const notes = $('request').elements.notes;
-     const request = 'Outfit offer requested: '+m.name+' + '+match[1]+' (black).';
+     const request = 'Outfit offer requested: '+m.name+' + '+match[1]+' (colour to confirm).';
      if (!notes.value.includes(request) && notes.value.length + request.length + 1 <= 2500) notes.value += (notes.value ? '\n' : '')+request;
      photoViewer.close();
      chooseRange(true);
@@ -856,7 +862,10 @@ for (const m of models) {
      trousersUI.openStyle?.(match[0]);
    };
    outfit.append(title,link,el('p','estimate-note','Suggested matching trousers, not the exact garment shown in a concept image. Ask for a combined price; savings and availability will be confirmed in your quote.'),action);
-   if (m.hiVis) outfit.append(el('p','estimate-note','The suggested black trousers do not add hi-vis certification.'));
+   if (m.hiVis) outfit.append(el('p','estimate-note','A suggested outfit is not a certified combined PPE ensemble. Check the required class and garment combination.'));
+   const relatedId = ({'mascot-19184':'leo-newport-yellow','portwest-pw370':'stonekit-84628-yellow','hh-79274':'hh-75113-yellow','leo-newport-yellow':'mascot-19184','stonekit-84628-yellow':'portwest-pw370','hh-75113-yellow':'hh-79274','dual-mesh-06':'portwest-pw370'})[m.id];
+   const related = models.find(x=>x.id===relatedId);
+   if(related){const jump=el('button','ghost','View matching '+related.name);jump.type='button';jump.onclick=()=>{photoViewer.close();chooseRange(false);if(related.collection==='sweatshirts') $('browse-sweatshirts').click();requestAnimationFrame(()=>cards.get(related.id).trigger.click());};outfit.append(jump);const add=el('button','ghost','Request 3-piece outfit offer');add.type='button';add.onclick=()=>{if(!selected.has(m.id))activate(m.id,true);if(!selected.has(related.id))activate(related.id,true);const notes=$('request').elements.notes;const entry='3-piece outfit offer: '+m.name+' + '+related.name+' + '+match[1]+'. Please quote combined price.';if(!notes.value.includes(entry)&&notes.value.length+entry.length+1<=2500)notes.value+=(notes.value?'\n':'')+entry;photoViewer.close();chooseRange(true);trousersUI.openStyle?.(match[0]);};outfit.append(add);}
    panel.append(outfit);
  }
  card.append(zoom);
@@ -877,6 +886,7 @@ function chooseRange(trousers) {
 }
 $('browse-trousers').onclick = () => chooseRange(true);
 $('browse-clothing').onclick = () => chooseRange(false);
+$('browse-sweatshirts').onclick = () => { const url = new URL(location.href); url.searchParams.set('collection','sweatshirts'); url.searchParams.delete('model'); url.searchParams.delete('trouser'); history.replaceState(null,'',url); filter('Sweatshirts'); };
 const query = new URLSearchParams(location.search);
 filter(({trousers:'Work trousers', sweatshirts:'Sweatshirts'})[query.get('collection')] || 'All');
 function openLinkedGuide() {
