@@ -117,7 +117,7 @@ body:has(#pattern-guide[open]){overflow:hidden}
 <h1 class="sr-only">NOSMO Work Apparel</h1>
 <section id="selection" aria-labelledby="choose">
 <h2 id="choose" class="sr-only" tabindex="-1">Garment gallery</h2>
-<nav class="range-switch" aria-label="Browse collections"><button type="button" id="browse-clothing" data-range="All" aria-pressed="true">All</button><button type="button" data-range="T-shirts" aria-pressed="false">T-shirts</button><button type="button" data-range="Polos" aria-pressed="false">Polos</button><button type="button" data-range="Hoodies" aria-pressed="false">Hoodies</button><button type="button" id="browse-sweatshirts" data-range="Sweatshirts" aria-pressed="false">Sweatshirts</button><button type="button" id="browse-trousers" data-range="Work trousers" aria-pressed="false">Trousers</button><button type="button" data-range="Jackets" aria-pressed="false">Jackets</button><button type="button" data-range="Vests" aria-pressed="false">Vests</button><button type="button" data-range="Boots" aria-pressed="false">Safety boots</button><button type="button" data-range="Trainers" aria-pressed="false">Safety trainers</button><button type="button" data-range="Hi-vis" aria-pressed="false">Hi-Vis</button></nav>
+<nav class="range-switch" aria-label="Browse collections"><button type="button" id="browse-clothing" data-range="All" aria-pressed="true">All</button><button type="button" data-range="T-shirts" aria-pressed="false">T-shirts</button><button type="button" data-range="Polos" aria-pressed="false">Polos</button><button type="button" data-range="Hoodies" aria-pressed="false">Hoodies</button><button type="button" id="browse-sweatshirts" data-range="Sweatshirts" aria-pressed="false">Sweatshirts</button><button type="button" id="browse-trousers" data-range="Work trousers" aria-pressed="false">Trousers</button><button type="button" data-range="Jackets" aria-pressed="false">Jackets</button><button type="button" data-range="Vests" aria-pressed="false">Vests</button><button type="button" data-range="Footwear" aria-pressed="false">Shoes &amp; boots</button><button type="button" data-range="PPE" aria-pressed="false">PPE &amp; accessories</button><button type="button" data-range="Hi-vis" aria-pressed="false">Hi-Vis</button></nav>
 <section id="trouser-range" hidden aria-labelledby="tr-title">
 <header class="range-hero"><img src="./joiner-trousers.webp" alt="Joiner in charcoal holster trousers fitting a timber door frame" decoding="async"><div><h2 id="tr-title">Work trousers</h2><p>Choose a colour and fit for your UK quote. Guide prices include VAT.</p></div></header>
 <div class="range-filters"><label>Colour<select id="tr-tone"><option value="">All colours</option></select></label><label>Work style<select id="tr-use"><option value="">All styles</option></select></label><button type="button" class="range-reset">Reset filters</button></div>
@@ -131,7 +131,7 @@ body:has(#pattern-guide[open]){overflow:hidden}
  <section class="collection" data-tier="essentials"><h3>Essentials</h3><div class="grid"></div></section>
  <section class="collection" data-tier="professional"><h3>Professional</h3><div class="grid"></div></section>
  <section class="collection" data-tier="sweatshirts"><h3>Hi-vis zip sweatshirts</h3><div class="grid"></div></section>
-</div><section id="supplier-preview" hidden aria-labelledby="supplier-preview-title"><h3 id="supplier-preview-title">Supplier range in review</h3><p class="estimate-note">These manufacturer models are being assessed for NOSMO supply. Not yet available to order; pricing, photo rights and supply terms are pending.</p><div id="supplier-preview-items"></div></section><p id="pickerr" class="error" role="alert"></p><div class="bar" id="quote-bar" hidden><div aria-live="polite"><strong id="total">0 garments selected</strong><strong class="total-price" id="basket-price"></strong></div><button type="button" class="cta" id="next">Review selection</button></div></section>
+</div><section id="supplier-preview" hidden aria-labelledby="supplier-preview-title"><h3 id="supplier-preview-title">Supplier range in review</h3><p class="estimate-note">These manufacturer models are being assessed for NOSMO supply. Not yet available to order; pricing, photo rights and supply terms are pending.</p><nav id="supplier-subfilters" class="filters" aria-label="Filter supplier range" hidden></nav><div id="supplier-preview-items"></div></section><p id="pickerr" class="error" role="alert"></p><div class="bar" id="quote-bar" hidden><div aria-live="polite"><strong id="total">0 garments selected</strong><strong class="total-price" id="basket-price"></strong></div><button type="button" class="cta" id="next">Review selection</button></div></section>
 <section id="details" hidden aria-labelledby="reviewTitle"><h2 id="reviewTitle" tabindex="-1">Your crew request</h2><ul class="review" id="review"></ul><p class="review-total"><strong>Estimated garment total</strong><strong id="review-price"></strong></p><p class="estimate-note">GBP per garment. Delivery and any additional services are confirmed in your quote before you order.</p><button class="ghost" type="button" id="back">Edit garments</button>
 <h2>Quote details</h2><form id="request"><div class="fields"><label>Contact name<input name="name" autocomplete="name" maxlength="120" required></label><label>Company or team<input name="company" autocomplete="organization" maxlength="140" required></label><label>Email for your quote<input type="email" name="email" autocomplete="email" maxlength="254" required></label><label>Delivery postcode <small>(optional)</small><input name="postcode" autocomplete="postal-code" maxlength="80"></label><label>When do you need it? <small>(optional)</small><input type="date" name="deadline"></label><label class="wide">Anything else we should know? <small>(optional)</small><textarea name="notes" placeholder="Logo placement, artwork preferences, delivery instructions or a question for NOSMO…" maxlength="2500"></textarea></label></div><label class="honey" aria-hidden="true">Website<input tabindex="-1" name="website" autocomplete="off"></label>
 <p class="error" id="status" role="alert"></p><div class="actions"><button class="cta" id="send">Send quote request</button><span class="sub">NOSMO will review quantities, availability and pricing.</span></div></form></section>
@@ -764,18 +764,35 @@ const supplierPreview=[
  {group:'Jackets',hi:true,name:'Portwest UH440 Rain Traffic Jacket',spec:'Waterproof hi-vis outerwear · check UK conformity for selected variant',url:'https://portwest.co.uk/products/view/UH440/YER'},
  {group:'Vests',hi:true,name:'Portwest C470 Band and Brace Vest',spec:'EN ISO 20471 Class 2',url:'https://portwest.co.uk/products/view/C470'},
  {group:'Boots',hi:false,name:'Portwest FW10 Steelite Mid Boot',spec:'EN ISO 20345 safety footwear · check current UK variant specification',url:'https://portwest.co.uk/declarations'},
- {group:'Trainers',hi:false,name:'Portwest FC08 Eco Safety Sneaker',spec:'S1P safety footwear · check current UK variant specification',url:'https://portwest.co.uk/declarations'}
+ {group:'Trainers',hi:false,name:'Portwest FC08 Eco Safety Sneaker',spec:'Safety footwear · check current UK variant specification',url:'https://portwest.co.uk/declarations'},
+ {group:'Boots',hi:false,name:'Rock Fall RF4500 Titanium',spec:'Waterproof side-zip boot · UK 3–14 · EN ISO 20345:2022 S7S',url:'https://www.rockfall.com/products/titanium/'},
+ {group:'Boots',hi:false,name:'Rock Fall RF910 Surge',spec:'Safety boot · UK 3–16 · EN ISO 20345:2022+A1:2024 SB with additional markings',url:'https://www.rockfall.com/products/surge/'},
+ {group:'Boots',hi:false,name:'Apache AP300',spec:'Lace-up safety boot · Sterling Safetywear',url:'https://www.sterlingsafetywear.co.uk/products/apache'},
+ {group:'Trainers',hi:false,name:'Apache AP318SM',spec:'Safety trainer · Sterling Safetywear',url:'https://www.sterlingsafetywear.co.uk/products/apache/trainers-shoes'},
+ {group:'Trainers',hi:false,name:'Apache MOTION',spec:'Safety trainer · Sterling Safetywear',url:'https://www.sterlingsafetywear.co.uk/products/apache/trainers-shoes'},
+ {group:'Shoes',hi:false,name:'Amblers FS214',spec:'Vegan safety shoe · Footsure trade range',url:'https://azb2b-footsure.gardinerbros.co.uk/group/SafetyFootwear/'},
+ {group:'Shoes',hi:false,name:'Apache AP306',spec:'Safety shoe · Sterling Safetywear',url:'https://www.sterlingsafetywear.co.uk/products/apache/trainers-shoes'},
+ {group:'Boots',hi:false,name:'CAT Holton',spec:'Safety boot · black, brown and honey options in Footsure catalogue',url:'https://azb2b-footsure.gardinerbros.co.uk/group/SafetyFootwear/'},
+ {group:'Boots',hi:false,name:'Amblers FS161',spec:'Waterproof safety hiker · Footsure trade range',url:'https://azb2b-footsure.gardinerbros.co.uk/group/SafetyFootwear/'},
+ {group:'Gloves',hi:false,name:'Work gloves',spec:'Supertouch distributor range · model-specific protection to be verified',url:'https://www.supertouch.com/'},
+ {group:'Head protection',hi:false,name:'Safety helmets',spec:'Wholesale PPE range · Stax',url:'https://www.staxtradecentres.co.uk/categories/tools/workwear'},
+ {group:'Eye protection',hi:false,name:'Safety glasses',spec:'Wholesale PPE range · Stax',url:'https://www.staxtradecentres.co.uk/categories/tools/workwear'},
+ {group:'Hearing protection',hi:false,name:'Hearing protectors',spec:'Wholesale PPE range · Stax',url:'https://www.staxtradecentres.co.uk/categories/tools/workwear'},
+ {group:'Knee protection',hi:false,name:'Knee pads',spec:'Wholesale workwear accessories · Stax',url:'https://www.staxtradecentres.co.uk/categories/tools/workwear'}
 ];
-function renderSupplierPreview(name){
- const items=supplierPreview.filter(x=>name==='All'||(name==='Hi-vis'&&x.hi)||x.group===name);
+function renderSupplierPreview(name, sub='All'){
+ const footwear=['Boots','Trainers','Shoes'], ppe=['Gloves','Head protection','Eye protection','Hearing protection','Knee protection'];
+ const categories=name==='Footwear'?footwear:name==='PPE'?ppe:null;
+ const items=supplierPreview.filter(x=>(name==='All'||(name==='Hi-vis'&&x.hi)||x.group===name||categories?.includes(x.group))&&(sub==='All'||x.group===sub));
  const root=$('supplier-preview');root.hidden=!items.length;
+ const nav=$('supplier-subfilters');nav.hidden=!categories;nav.replaceChildren();if(categories)for(const label of ['All',...categories]){const b=el('button','',label==='All'?'All '+(name==='Footwear'?'footwear':'PPE'):label);b.type='button';b.setAttribute('aria-pressed',String(sub===label));b.onclick=()=>renderSupplierPreview(name,label);nav.append(b);}
  $('supplier-preview-items').replaceChildren(...items.map(x=>{const card=el('article','supplier-preview-card');const link=el('a','','Supplier specification');link.href=x.url;link.target='_blank';link.rel='noopener noreferrer';card.append(el('strong','',x.name),el('p','',x.spec),link);return card;}));
 }
 function filter(name) {
  group = name;
  const trousers = name === 'Work trousers', hi = name === 'Hi-vis';
  $('trouser-range').hidden = !(trousers || hi);
- $('cards').hidden = trousers;
+ $('cards').hidden = trousers || ['Footwear','PPE','Boots','Trainers','Shoes','Jackets','Vests'].includes(name);
  $('browse-menu').hidden = trousers;
  for (const b of document.querySelectorAll('[data-range]')) b.setAttribute('aria-pressed',String(b.dataset.range===name));
  const use=$('tr-use');$('trouser-range').dataset.hiVisOnly=String(hi);use.disabled=hi;if(hi){use.value='Hi-vis';use.dispatchEvent(new Event('change'));}else if(trousers&&use.value==='Hi-vis'){use.value='';use.dispatchEvent(new Event('change'));}
@@ -785,7 +802,7 @@ function filter(name) {
  for (const m of models) cards.get(m.id).card.hidden = !(group === 'All' || m.group === group || (group === 'Hi-vis' && m.hiVis));
  for (const section of document.querySelectorAll('.collection')) section.hidden = !section.querySelector('.card:not([hidden])');
 }
-for (const name of ['All','Hi-vis','T-shirts','Polos','Long sleeves','Hoodies','Sweatshirts','Work trousers','Jackets','Vests','Boots','Trainers']) {
+for (const name of ['All','Hi-vis','T-shirts','Polos','Long sleeves','Hoodies','Sweatshirts','Work trousers','Jackets','Vests','Footwear','PPE']) {
  const b = el('button','',name); b.type = 'button'; b.onclick = () => filter(name); $('filters').append(b);
 }
 for (const m of models) {
@@ -900,7 +917,7 @@ function chooseRange(trousers) {
 }
 $('browse-trousers').onclick = () => chooseRange(true);
 $('browse-clothing').onclick = () => chooseRange(false);
-const rangeKeys={'T-shirts':'t-shirts','Polos':'polos','Long sleeves':'long-sleeves','Hoodies':'hoodies','Sweatshirts':'sweatshirts','Jackets':'jackets','Vests':'vests','Boots':'boots','Trainers':'trainers','Hi-vis':'hi-vis'};
+const rangeKeys={'T-shirts':'t-shirts','Polos':'polos','Long sleeves':'long-sleeves','Hoodies':'hoodies','Sweatshirts':'sweatshirts','Jackets':'jackets','Vests':'vests','Footwear':'footwear','PPE':'ppe','Boots':'boots','Trainers':'trainers','Shoes':'shoes','Hi-vis':'hi-vis'};
 for(const b of document.querySelectorAll('[data-range]')) {if(['All','Work trousers'].includes(b.dataset.range))continue;b.onclick=()=>{const url=new URL(location.href);url.searchParams.set('collection',rangeKeys[b.dataset.range]);url.searchParams.delete('model');url.searchParams.delete('trouser');history.replaceState(null,'',url);filter(b.dataset.range);};}
 const query = new URLSearchParams(location.search);
 filter(query.get('collection')==='trousers'?'Work trousers':Object.keys(rangeKeys).find(k=>rangeKeys[k]===query.get('collection'))||'All');
