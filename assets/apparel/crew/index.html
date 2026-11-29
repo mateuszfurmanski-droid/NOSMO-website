@@ -24,7 +24,7 @@
 .photo-zoom img{position:absolute;inset:0;z-index:-1;display:block;width:100%;height:100%;object-fit:cover}
 .photo-zoom[data-frame="front"] img{width:200%;max-width:none;object-position:left center}
 .photo-zoom[data-frame="torso"] img{inset:auto;top:0;left:50%;width:205%;height:auto;max-width:none;transform:translate(-50%,-6.5%)}
-.photo-zoom[data-frame="quantum"] img{object-position:center 40%}
+.photo-zoom[data-frame="quantum"] img{object-position:center top}
 .tile-price{position:absolute;right:4px;bottom:4px;padding:2px 5px;border-radius:3px;background:#10130ee8;color:#fff;font-size:.75rem;font-weight:650;line-height:1.25;font-variant-numeric:tabular-nums}
 #photo-viewer{width:min(96vw,960px);max-width:100%;max-height:94vh;max-height:94dvh;padding:0;background:#151813;color:var(--ink);border:1px solid #65705c;border-radius:10px;box-shadow:0 14px 70px #0009}
 #photo-viewer[open]{display:flex;flex-direction:column}
@@ -98,8 +98,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
  <details class="style-guide"><summary>What the style numbers mean</summary><p>The two digits identify the print family. A letter identifies a design within that family. For example, 09B is Quantum in Twisted Mesh.</p><a href="https://nosmotechnology.co.uk/assets/apparel/details/t-shirt-collection.html#style-key" target="_blank" rel="noopener">View the NOSMO style guide</a></details>
 </details>
 <div id="cards">
- <section class="collection" data-tier="essential"><h3>Essential</h3><div class="grid"></div></section>
- <section class="collection" data-tier="pro"><h3>Pro</h3><div class="grid"></div></section>
+ <section class="collection" data-tier="essentials"><h3>Essentials</h3><div class="grid"></div></section>
+ <section class="collection" data-tier="professional"><h3>Professional</h3><div class="grid"></div></section>
 </div><p id="pickerr" class="error" role="alert"></p><div class="bar" id="quote-bar" hidden><div aria-live="polite"><strong id="total">0 garments selected</strong><strong class="total-price" id="basket-price"></strong></div><button type="button" class="cta" id="next">Review selection</button></div></section>
 <section id="details" hidden aria-labelledby="reviewTitle"><h2 id="reviewTitle" tabindex="-1">Your crew request</h2><ul class="review" id="review"></ul><p class="review-total"><strong>Estimated garment total</strong><strong id="review-price"></strong></p><p class="estimate-note">GBP per garment. Delivery and any additional services are confirmed in your quote before you order.</p><button class="ghost" type="button" id="back">Edit garments</button>
 <h2>Quote details</h2><form id="request"><div class="fields"><label>Contact name<input name="name" autocomplete="name" maxlength="120" required></label><label>Company or team<input name="company" autocomplete="organization" maxlength="140" required></label><label>Email for your quote<input type="email" name="email" autocomplete="email" maxlength="254" required></label><label>Delivery postcode <small>(optional)</small><input name="postcode" autocomplete="postal-code" maxlength="80"></label><label>When do you need it? <small>(optional)</small><input type="date" name="deadline"></label><label class="wide">Anything else we should know? <small>(optional)</small><textarea name="notes" placeholder="Logo placement, artwork preferences, delivery instructions or a question for NOSMO…" maxlength="2500"></textarea></label></div><label class="honey" aria-hidden="true">Website<input tabindex="-1" name="website" autocomplete="off"></label>
@@ -128,7 +128,7 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
     "group": "T-shirts",
     "hiVis": false,
     "detail": "Carbon & Lime \u00b7 Sample enquiry",
-    "image": "../quantum-09-front.webp",
+    "image": "../quantum-09-front.webp?rev=studio2",
     "sizes": [
       "XS",
       "S",
@@ -139,7 +139,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "3XL",
       "4XL",
       "5XL"
-    ]
+    ],
+    "collection": "professional"
   },
   {
     "id": "nosmo-core-tee-black",
@@ -158,7 +159,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "3XL",
       "4XL",
       "5XL"
-    ]
+    ],
+    "collection": "essentials"
   },
   {
     "id": "worksuit-heavy-tee-black",
@@ -175,7 +177,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "2XL",
       "3XL",
       "4XL"
-    ]
+    ],
+    "collection": "essentials"
   },
   {
     "id": "dual-mesh-06",
@@ -194,7 +197,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "3XL",
       "4XL",
       "5XL"
-    ]
+    ],
+    "collection": "professional"
   },
   {
     "id": "leo-newport-yellow",
@@ -213,7 +217,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "4XL",
       "5XL",
       "6XL"
-    ]
+    ],
+    "collection": "essentials"
   },
   {
     "id": "hh-75113-yellow",
@@ -231,7 +236,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "2XL",
       "3XL",
       "4XL"
-    ]
+    ],
+    "collection": "professional"
   },
   {
     "id": "vector-lattice-10",
@@ -249,7 +255,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "2XL",
       "3XL",
       "4XL"
-    ]
+    ],
+    "collection": "professional"
   },
   {
     "id": "awdis-jc001-yellow",
@@ -265,7 +272,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "L",
       "XL",
       "2XL"
-    ]
+    ],
+    "collection": "essentials"
   },
   {
     "id": "awdis-jc001-black",
@@ -284,7 +292,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "3XL",
       "4XL",
       "5XL"
-    ]
+    ],
+    "collection": "essentials"
   },
   {
     "id": "stonekit-84628-yellow",
@@ -300,7 +309,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "XL",
       "2XL",
       "3XL"
-    ]
+    ],
+    "collection": "essentials"
   },
   {
     "id": "nosmo-long-sleeve-black",
@@ -316,7 +326,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "L",
       "XL",
       "2XL"
-    ]
+    ],
+    "collection": "essentials"
   },
   {
     "id": "awdis-jc002-black",
@@ -331,7 +342,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "L",
       "XL",
       "2XL"
-    ]
+    ],
+    "collection": "essentials"
   },
   {
     "id": "nosmo-system-hoodie-black",
@@ -347,7 +359,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "XL",
       "2XL",
       "3XL"
-    ]
+    ],
+    "collection": "essentials"
   },
   {
     "id": "nosmo-zip-hoodie-black",
@@ -365,7 +378,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
       "3XL",
       "4XL",
       "5XL"
-    ]
+    ],
+    "collection": "essentials"
   }
 ]
 </script>
@@ -379,7 +393,7 @@ const $=id=>document.getElementById(id);
 const selected=new Map(), cards=new Map();
 let group='All',pendingKey='',lastBody='',busy=false;
 const el=(tag,cls,txt)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(txt)node.textContent=txt;return node};
-import { productViews } from './product-views.js';
+import { productViews } from './product-views.js?rev=studio2';
 import { attachPhotoZoom } from './photo-zoom.js';
 const photoViewer = $('photo-viewer'), photoStage = $('photo-stage'), large = $('photo-large');
 const resetZoom = attachPhotoZoom(photoStage, large, $('photo-scale'));
@@ -583,8 +597,7 @@ for (const m of models) {
    panel.append(pricing,el('p','estimate-note','Delivery and any setup costs are confirmed in your quote.'));
  }
  card.append(zoom);
- const tier = standardPrice(m) < 3000 ? 'essential' : 'pro';
- document.querySelector('[data-tier="' + tier + '"] .grid').append(card);
+ document.querySelector('[data-tier="' + m.collection + '"] .grid').append(card);
  cards.set(m.id, {card,check,edit,total,rows,balance,amount,parts,logo,linePrice,panel,unitPrice,sizes,modelLabel,trigger:zoom});
  showRate(m.id,false,1);
  check.onchange = () => activate(m.id,check.checked);

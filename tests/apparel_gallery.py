@@ -98,9 +98,24 @@ def run(browser):
     page.goto(GALLERY)
     cards = page.locator(".photo-zoom")
     assert cards.count() == 14
-    assert page.locator(".collection h3").all_text_contents() == ["Essential", "Pro"]
+    assert page.locator(".collection h3").all_text_contents() == ["Essentials", "Professional"]
     for grid in page.locator(".grid").all():
         assert grid.evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').length") == 3
+    essentials = page.locator('[data-tier="essentials"] button.photo-zoom')
+    pro = page.locator('[data-tier="professional"] button.photo-zoom')
+    assert essentials.count() == 10 and pro.count() == 4
+    essential_labels = [button.get_attribute("aria-label") for button in essentials.all()]
+    for name in ("NOSMO Long Sleeve", "NOSMO System Hoodie", "NOSMO Zip Hoodie"):
+        assert any(label.startswith(name + " ·") for label in essential_labels)
+    quantum = page.get_by_role("button", name="Quantum 09 · Carbon & Lime", exact=False)
+    quantum.click()
+    for expected in ("1 / 5 · Front", "2 / 5 · Back"):
+        assert page.locator("#photo-position").inner_text() == expected
+        assert page.locator("#photo-large").evaluate(
+            "async img => { await img.decode(); return [img.naturalWidth, img.naturalHeight]; }"
+        ) == [1024, 1536]
+        page.locator("#photo-next").click()
+    page.locator("#photo-close").click()
     total = 0
     for trigger in cards.all():
         trigger.click()

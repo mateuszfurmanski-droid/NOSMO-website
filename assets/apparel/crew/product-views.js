@@ -403,17 +403,22 @@ export const productViews = {
   "quantum-09": [
     {
       "label": "Front",
-      "src": "../quantum-09-front.webp",
-      "note": "NOSMO garment concept · front view."
+      "src": "../quantum-09-front.webp?rev=studio2",
+      "note": "Carbon & Lime · front view."
+    },
+    {
+      "label": "Back",
+      "src": "photos/quantum-09/back.webp",
+      "note": "Carbon & Lime · rear panel and wraparound pattern."
     },
     {
       "label": "Back print",
       "src": "../quantum-09-display.svg",
-      "note": "Upper-back artwork with the compact QR. Full back view of the finished sample pending."
+      "note": "Upper-back print artwork with the compact QR."
     },
     {
       "label": "Front pattern",
-      "src": "photos/quantum-09/pattern.webp",
+      "src": "photos/quantum-09/pattern.webp?rev=studio2",
       "note": "Detail from the original Carbon & Lime front concept."
     },
     {
