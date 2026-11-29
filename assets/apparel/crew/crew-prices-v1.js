@@ -1,4 +1,5 @@
 // All amounts are in GBP pence per garment. Prototype allowances are NOSMO estimates.
+import { trouserById } from './trousers.js';
 const prices = {
   front: ['Front NOSMO wordmark', 150],
   sleeve: ['Sleeve NOSMO wordmark', 150],
@@ -38,6 +39,8 @@ const catalogue = {
 export const companyLogoPence = prices.company[1];
 export const rateVersion = '2026-11-29/1';
 export function priceQuote(id, quantity, companyLogo = false) {
+  const trouser = trouserById.get(id);
+  if (trouser) return { currency: 'GBP', rateVersion, parts: [['Unprinted trousers', trouser.price]], unitPence: trouser.price, linePence: trouser.price * quantity };
   const [base, label, elements] = catalogue[id];
   if (base === null) return {currency:'GBP', rateVersion, parts:[], unitPence:null, linePence:null, status:'quote_required'};
   const keys = companyLogo ? [...elements, 'company'] : elements;

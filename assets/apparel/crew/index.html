@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Outfit your crew | NOSMO Work Apparel</title>
+<link rel="stylesheet" href="./trouser-gallery.css">
 <style>
 :root{color-scheme:dark;--ink:#f2f4ed;--mute:#b2b6ac;--lime:#deff22;--line:#44483e;background:#11130f;color:var(--ink);font-family:Inter,Arial,sans-serif}*{box-sizing:border-box}body{margin:0}main{max-width:1120px;margin:auto;padding:clamp(16px,4vw,48px);padding-bottom:70px}h1,h2,h3,p{margin:0}h1,h2{font-weight:850;letter-spacing:-.048em}h1{font-size:clamp(36px,6vw,70px);line-height:.98}h2{font-size:clamp(28px,4vw,44px);margin:24px 0 14px}header p,.sub{color:var(--mute);line-height:1.5}header p{margin-top:12px}.filters,.actions{display:flex;gap:7px;flex-wrap:wrap;margin:20px 0}.filters button,.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:25px;padding:9px 15px}button,input,textarea,select{font:inherit}button,a,input[type=checkbox]{cursor:pointer}button{font-weight:700}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--lime);outline-offset:3px}.filters [aria-pressed=true]{background:var(--ink);color:#171914}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
 .card{min-width:0}.card.active .photo-zoom{box-shadow:inset 0 0 0 2px var(--lime)}
@@ -105,6 +106,11 @@ body:has(#pattern-guide[open]){overflow:hidden}
 <h1 class="sr-only">NOSMO Work Apparel</h1>
 <section id="selection" aria-labelledby="choose">
 <h2 id="choose" class="sr-only" tabindex="-1">Garment gallery</h2>
+<nav class="range-switch" aria-label="Browse collections"><button type="button" id="browse-clothing" aria-pressed="true">Clothing gallery</button><button type="button" id="browse-trousers" aria-pressed="false">Work trousers</button></nav>
+<section id="trouser-range" hidden aria-labelledby="tr-title">
+<header class="range-hero"><img src="./joiner-trousers.webp" alt="Joiner in charcoal holster trousers fitting a timber door frame" decoding="async"><div><h2 id="tr-title">Work trousers</h2><p>Choose a colour and fit for your UK quote. Guide prices include VAT.</p></div></header>
+<div class="range-filters"><label>Colour<select id="tr-tone"><option value="">All colours</option></select></label><label>Work style<select id="tr-use"><option value="">All styles</option></select></label><button type="button" class="range-reset">Reset filters</button></div>
+<p class="range-count" aria-live="polite"></p><div class="range-grid"></div></section>
 <details class="browse-menu" id="browse-menu">
  <summary aria-label="Filter garments and view style guide"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h9m4 0h5M3 17h3m4 0h11"/><circle cx="14" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></summary>
  <nav class="filters" id="filters" aria-label="Filter garments"></nav>
@@ -152,6 +158,11 @@ body:has(#pattern-guide[open]){overflow:hidden}
  </div><div id="photo-details"></div></div>
 </dialog>
 
+<dialog id="tr-fit" aria-labelledby="fit-title"><button type="button" class="fit-close" aria-label="Close">×</button><p class="fit-brand"></p>
+<h2 id="fit-title"></h2><p class="fit-description"></p><strong class="fit-price"></strong><br><a class="brand-gallery" target="_blank" rel="noopener"></a>
+<p class="fit-note">Colour swatches are illustrative. NOSMO confirms your exact sizes, availability, delivery and final price before you order.</p>
+<form><div class="fit-fields"><label>Colour<select name="colour"></select></label><label><span class="size-label">Size</span><input name="fit" maxlength="20" autocomplete="off"></label><label>Pairs<input name="amount" type="number" min="1" max="9999" step="1" value="1" required inputmode="numeric"></label></div>
+<div class="fit-actions"><button type="submit" class="cta">Add to quote</button><button type="button" class="fit-done">Done</button></div></form><p class="tr-status" aria-live="polite"></p><div class="fit-lines" hidden></div></dialog>
 <script id="catalogue" type="application/json">
 [
   {
@@ -543,9 +554,11 @@ body:has(#pattern-guide[open]){overflow:hidden}
 ]
 </script>
 <script type="module">
-import { priceQuote, rateVersion, companyLogoPence } from "./crew-prices-v1.js?rev=collar1";
+import { priceQuote, rateVersion, companyLogoPence } from "./crew-prices-v1.js?rev=trousers1";
 const money = pence => new Intl.NumberFormat("en-GB",{style:"currency",currency:"GBP"}).format(pence / 100);
 const models = JSON.parse(document.getElementById('catalogue').textContent);
+import { trouserVariants, trouserById } from './trousers.js';
+import { mountTrousers } from './trouser-gallery.js';
 const standardPrice = model => priceQuote(model.id, 1).unitPence ?? Infinity;
 models.sort((a, b) => standardPrice(a) - standardPrice(b) || a.name.localeCompare(b.name));
 const $=id=>document.getElementById(id);
@@ -717,6 +730,12 @@ function activate(id, on) {
 }
 function filter(name) {
  group = name;
+ const trousers = name === 'Work trousers';
+ $('trouser-range').hidden = !trousers;
+ $('cards').hidden = trousers;
+ $('browse-menu').hidden = trousers;
+ $('browse-trousers').setAttribute('aria-pressed',String(trousers));
+ $('browse-clothing').setAttribute('aria-pressed',String(!trousers));
  $('browse-menu').open = false;
  for (const b of $('filters').children) b.setAttribute('aria-pressed',String(b.textContent === group));
  for (const m of models) cards.get(m.id).card.hidden = !(group === 'All' || m.group === group || (group === 'Hi-vis' && m.hiVis));
@@ -799,8 +818,19 @@ for (const m of models) {
  showRate(m.id,false,1);
  check.onchange = () => activate(m.id,check.checked);
 }
+const trousersUI = mountTrousers(selected, update);
+function chooseRange(trousers) {
+ const url = new URL(location.href);
+ if (trousers) url.searchParams.set('collection','trousers');
+ else url.searchParams.delete('collection');
+ url.searchParams.delete('model');
+ history.replaceState(null,'',url);
+ filter(trousers ? 'Work trousers' : 'All');
+}
+$('browse-trousers').onclick = () => chooseRange(true);
+$('browse-clothing').onclick = () => chooseRange(false);
 const query = new URLSearchParams(location.search);
-filter(query.get('collection') === 'sweatshirts' ? 'Sweatshirts' : 'All');
+filter(({trousers:'Work trousers', sweatshirts:'Sweatshirts'})[query.get('collection')] || 'All');
 function openLinkedGuide() {
  if (location.hash === '#pattern-guide' && !guide.open) openGuide();
 }
@@ -819,7 +849,7 @@ $('next').onclick = () => {
  if (!selected.size) return;
  $('review').replaceChildren();
 
- for (const model of models.filter(m => selected.has(m.id))) {
+ for (const model of [...models, ...trouserVariants].filter(m => selected.has(m.id))) {
    const item = selected.get(model.id), line = el('li'), name = el('span','',model.name);
    name.append(el('small','',model.detail), el('small','',breakdownText(item)));
    const quote = priceQuote(item.id,units(item),item.companyLogo);
@@ -832,12 +862,12 @@ $('next').onclick = () => {
  $('review-price').textContent = basketEstimate();
  step('details','reviewTitle');
 };
-$('request').onsubmit=async event=>{event.preventDefault();if(busy||!selected.size)return;const fields=Object.fromEntries(new FormData(event.currentTarget));fields.branding = [...selected.values()].some(item => item.companyLogo) ? 'Both logos' : 'NOSMO print';
+$('request').onsubmit=async event=>{event.preventDefault();if(busy||!selected.size)return;const fields=Object.fromEntries(new FormData(event.currentTarget));fields.branding = [...selected.values()].some(item => item.companyLogo) ? 'Both logos' : [...selected.keys()].every(id => trouserById.has(id)) ? 'Unprinted' : 'NOSMO print';
  fields.priceVersion = rateVersion;
  const items = [...selected.values()].map(item => ({
    id:item.id, quantity:units(item), companyLogo:item.companyLogo, sizes:breakdownText(item),
-   sizeBreakdown:Object.fromEntries(Object.entries(item.sizeBreakdown).filter(([,n]) => n > 0))
+   ...(trouserById.has(item.id) ? {} : {sizeBreakdown:Object.fromEntries(Object.entries(item.sizeBreakdown).filter(([,n]) => n > 0))})
  }));const body=JSON.stringify({...fields,items});if(lastBody!==body){pendingKey=crypto.randomUUID();lastBody=body}busy=true;$('send').disabled=true;$('back').disabled=true;$('send').textContent='Sending…';$('status').textContent='';
- try{const endpoint=location.hostname.endsWith('.chatgpt.site')?'/api/crew-requests':'https://nosmo-crew-quotes.mateusz-furmanski.chatgpt.site/api/crew-requests';const res=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...fields,items,id:pendingKey}),signal:AbortSignal.timeout(25000)});const result=await res.json();if(res.status===409 && result.error?.startsWith('Prices have changed')){ $('status').textContent=result.error; return; }if(!res.ok||!result.reference)throw Error(result.error||'Please try again.');$('ref').textContent=result.reference;step('complete','done')}catch(e){$('status').textContent='We could not confirm receipt. Your selection is still here. Please try again.'}finally{busy=false;$('send').disabled=false;$('back').disabled=false;$('send').textContent='Send quote request'}};
-$('another').onclick=()=>{for(const id of [...selected.keys()])activate(id,false);$('request').reset();pendingKey='';lastBody='';filter('All');step('selection','choose')};
+ try{const endpoint=['nosmotechnology.co.uk','www.nosmotechnology.co.uk','nosmo.tech','nosmo-technology-limited-shop.fourthwall.com'].includes(location.hostname)?'https://nosmo-crew-quotes.mateusz-furmanski.chatgpt.site/api/crew-requests':'/api/crew-requests';const res=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...fields,items,id:pendingKey}),signal:AbortSignal.timeout(25000)});const result=await res.json();if(res.status===409 && result.error?.startsWith('Prices have changed')){ $('status').textContent=result.error; return; }if(!res.ok||!result.reference)throw Error(result.error||'Please try again.');$('ref').textContent=result.reference;step('complete','done')}catch(e){$('status').textContent='We could not confirm receipt. Your selection is still here. Please try again.'}finally{busy=false;$('send').disabled=false;$('back').disabled=false;$('send').textContent='Send quote request'}};
+$('another').onclick=()=>{for(const id of [...selected.keys()]){if(trouserById.has(id))selected.delete(id);else activate(id,false)}trousersUI.updateCards();update();$('request').reset();pendingKey='';lastBody='';chooseRange(false);step('selection','choose')};
 </script></body></html>
