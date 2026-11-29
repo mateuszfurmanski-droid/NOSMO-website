@@ -30,7 +30,7 @@ function picture(style,variant) {
 }
 function photoElement(style,variant) {
  const stage=node('span','tr-photo');
- const missing=node('span','tr-photo-missing','Photo available on source catalogue');
+ const missing=node('span','tr-photo-missing','Photo unavailable here — see source catalogue');
  stage.append(missing);
  const src=picture(style,variant);
  if(src) {
@@ -45,7 +45,10 @@ function photoElement(style,variant) {
    }[style.key+':'+variant.tone+(style.key==='T501'?'-'+variant.trim:'')] || (src.includes('files.plytix.com')?src.replace('/file/public_files/','/thumb/public_files/'):'');
    let retried=false;
    img.onerror=()=>{if(!retried&&fallback&&fallback!==src){retried=true;img.src=fallback;return}img.hidden=true;missing.hidden=false};
-   missing.hidden=true; img.src=src; stage.prepend(img);
+   img.hidden=true; missing.textContent='Loading product photo…';
+   const onLoad=img.onload; img.onload=()=>{onLoad();missing.textContent='Photo unavailable here — see source catalogue'};
+   const onError=img.onerror; img.onerror=()=>{missing.textContent='Photo unavailable here — see source catalogue';onError()};
+   stage.prepend(img); img.src=src;
  }
  return stage;
 }
@@ -135,7 +138,7 @@ export function mountTrousers(selected, updateBasket) {
       main.setAttribute('aria-haspopup','dialog');
       const dots = node('div','mini-swatches');
       dots.setAttribute('role','group'); dots.setAttribute('aria-label',style.brand+' '+style.name+' colours');
-      for (const variant of variants) {
+      for (const variant of matched) {
         const dot = node('button','colour-dot');
         dot.type = 'button'; dot.dataset.variant = variant.id;
         dot.title = variant.detail; dot.setAttribute('aria-label',variant.detail);
@@ -144,8 +147,14 @@ export function mountTrousers(selected, updateBasket) {
         dots.append(dot);
       }
       top.append(caption);
-      let product=photoElement(style,v);
-      product.append(node('span','swatch-price',money(style.price)));
+      function makeCardPhoto(variant) {
+        const photo = photoElement(style,variant);
+        photo.append(node('span','swatch-price',money(style.price)));
+        const zoom = node('span','tr-magnifier'); zoom.setAttribute('aria-hidden','true');
+        zoom.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>';
+        photo.append(zoom); return photo;
+      }
+      let product=makeCardPhoto(v);
       const label = node('span','tr-card-info');
       label.append(node('span','tr-brand',style.brand),node('strong','tr-name',style.name));
       main.append(product,top,label); card.append(main,dots);
@@ -153,8 +162,7 @@ export function mountTrousers(selected, updateBasket) {
       function selectColour(variant) {
         if (variant.id !== v.id) {
           v = variant;
-          const next = photoElement(style,v);
-          next.append(node('span','swatch-price',money(style.price)));
+          const next = makeCardPhoto(v);
           product.replaceWith(next); product = next;
         }
         chosenColours.set(style.key,v.id);
@@ -184,7 +192,7 @@ export function mountTrousers(selected, updateBasket) {
   variantField.onchange = () => {
     activeVariant = byStyle(currentStyle.key).find(v => v.id === variantField.value);
     const card = trigger?.closest('.tr-card');
-    if (card) cardControls.get(card)?.selectColour(activeVariant);
+    if (card && (!tone.value || tone.value === activeVariant.tone)) cardControls.get(card)?.selectColour(activeVariant);
     const oldPhoto=dialog.querySelector('.fit-product-photo');
     const preview=photoElement(currentStyle,activeVariant); preview.classList.add('fit-product-photo');
     if(oldPhoto) oldPhoto.replaceWith(preview);
