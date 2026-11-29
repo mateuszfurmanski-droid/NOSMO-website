@@ -28,28 +28,27 @@ function picture(style,variant) {
  const k=style.key==='T501'?variant.tone+'-'+variant.trim:variant.tone;
  return productPhotos[style.key]?.[k] || '';
 }
-function photoElement(style,variant) {
+function photoElement(style,variant,eager=false) {
  const stage=node('span','tr-photo');
- const missing=node('span','tr-photo-missing','Photo unavailable here — see source catalogue');
- stage.append(missing);
+ const missing=node('span','tr-photo-missing','Photo temporarily unavailable');
  const src=picture(style,variant);
- if(src) {
-   const img=node('img'); img.alt=style.brand+' '+style.name+' — '+variant.detail;
-   img.loading='lazy'; img.decoding='async'; img.referrerPolicy='no-referrer';
-   img.onload=()=>{missing.hidden=true;img.hidden=false};
-   // Prefer full-resolution catalogue assets. Fall back to the verified smaller source if unavailable.
-   const fallback = {
-     'TRJ334:black':reg('2c/17/1d/61/611d172cb8571d59b1710e9c/TRJ334_800_mqn_front_1.png').replace('/file/public_files/','/thumb/public_files/'),
-     'TRJ500:black':reg('d6/16/1d/61/611d16d6b8571d59b1710df7/TRJ500_800_mqn_front_1.png').replace('/file/public_files/','/thumb/public_files/'),
-     'T501:orange-navy':'https://d11ak7fd9ypfb7.cloudfront.net/styles400px/T501ONR.jpg'
-   }[style.key+':'+variant.tone+(style.key==='T501'?'-'+variant.trim:'')] || (src.includes('files.plytix.com')?src.replace('/file/public_files/','/thumb/public_files/'):'');
-   let retried=false;
-   img.onerror=()=>{if(!retried&&fallback&&fallback!==src){retried=true;img.src=fallback;return}img.hidden=true;missing.hidden=false};
-   img.hidden=true; missing.textContent='Loading product photo…';
-   const onLoad=img.onload; img.onload=()=>{onLoad();missing.textContent='Photo unavailable here — see source catalogue'};
-   const onError=img.onerror; img.onerror=()=>{missing.textContent='Photo unavailable here — see source catalogue';onError()};
-   stage.prepend(img); img.src=src;
- }
+ stage.append(missing);
+ if(!src)return stage;
+ const img=node('img');img.alt=style.brand+' '+style.name+' — '+variant.detail;
+ // Never hide a lazy image with display:none: the browser may defer it forever.
+ img.loading=eager?'eager':'lazy';img.decoding='async';img.referrerPolicy='no-referrer';img.style.opacity='0';
+ const key=style.key+':'+variant.tone+(style.key==='T501'?'-'+variant.trim:'');
+ const codes={'yellow-black':'YBR','yellow-navy':'YNR','orange-black':'OBR','orange-navy':'ONR'};
+ const code=style.key==='T501'?codes[variant.tone+'-'+variant.trim]:null;
+ const candidates=[src, ...(code?['https://d11ak7fd9ypfb7.cloudfront.net/styles1100px/T501'+code+'.jpg','https://d11ak7fd9ypfb7.cloudfront.net/styles400px/T501'+code+'.jpg']:[]), ...({
+ 'TRJ334:black':[reg('2c/17/1d/61/611d172cb8571d59b1710e9c/TRJ334_800_mqn_front_1.png').replace('/file/public_files/','/thumb/public_files/')],
+ 'TRJ500:black':[reg('d6/16/1d/61/611d16d6b8571d59b1710df7/TRJ500_800_mqn_front_1.png').replace('/file/public_files/','/thumb/public_files/')]
+ }[key]||[]), ...(src.includes('files.plytix.com')?[src.replace('/file/public_files/','/thumb/public_files/')]:[])];
+ let index=0,timer;
+ const next=()=>{clearTimeout(timer);if(index>=candidates.length){img.style.opacity='0';missing.hidden=false;missing.textContent='Photo temporarily unavailable';return;}img.src=candidates[index++];if(eager)timer=setTimeout(next,6500);};
+ img.onload=()=>{clearTimeout(timer);if(img.naturalWidth){img.style.opacity='1';missing.hidden=true;}};
+ img.onerror=next;
+ missing.textContent='Loading product photo…';stage.prepend(img);next();
  return stage;
 }
 
@@ -106,14 +105,10 @@ export function mountTrousers(selected, updateBasket) {
     dialog.querySelector('.fit-price').textContent = money(style.price) + ' estimated per pair, incl. VAT';
     const photo = dialog.querySelector('.brand-gallery');
     const oldPhoto=dialog.querySelector('.fit-product-photo'); if(oldPhoto) oldPhoto.remove();
-    const preview=photoElement(style,variant); preview.classList.add('fit-product-photo');
+    const preview=photoElement(style,variant,true); preview.classList.add('fit-product-photo');
     dialog.querySelector('h2').after(preview);
-    photo.href = style.url;
-    photo.textContent = style.sheet ? 'View manufacturer photo & data sheet' : 'View manufacturer photos & sizing';
+    photo.hidden=true;
     const oldSource=dialog.querySelector('.fit-photo-source'); if(oldSource) oldSource.remove();
-    const src=picture(style,variant); const source=node('p','fit-photo-source');
-    source.textContent=src.includes('bigcommerce.com')?'Photo source: ITS (authorised retailer). Stock to be confirmed.':src.includes('iomaclothing.co.uk')?'Photo source: Ioma Workwear (retailer).':'Photo source: brand catalogue. Image-use permission requested.';
-    preview.after(source);
     variantField.replaceChildren(...list.map(v => option(v.id,v.detail)));
     variantField.value = variant.id;
     dialog.querySelector('.size-label').textContent = style.fit || 'Waist and inside leg (inches)';
@@ -195,11 +190,9 @@ export function mountTrousers(selected, updateBasket) {
     const card = trigger?.closest('.tr-card');
     if (card && (!tone.value || tone.value === activeVariant.tone)) cardControls.get(card)?.selectColour(activeVariant);
     const oldPhoto=dialog.querySelector('.fit-product-photo');
-    const preview=photoElement(currentStyle,activeVariant); preview.classList.add('fit-product-photo');
+    const preview=photoElement(currentStyle,activeVariant,true); preview.classList.add('fit-product-photo');
     if(oldPhoto) oldPhoto.replaceWith(preview);
-    const source=dialog.querySelector('.fit-photo-source');const src=picture(currentStyle,activeVariant);
-    if(source) source.textContent=src.includes('bigcommerce.com')?'Photo source: ITS (authorised retailer). Stock to be confirmed.':src.includes('iomaclothing.co.uk')?'Photo source: Ioma Workwear (retailer).':'Photo source: brand catalogue. Image-use permission requested.';
-    sizeField.value = ''; status.textContent = ''; showQuantities();
+        sizeField.value = ''; status.textContent = ''; showQuantities();
   };
   form.onsubmit = e => {
     e.preventDefault();
