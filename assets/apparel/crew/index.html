@@ -569,7 +569,7 @@ import { priceQuote, rateVersion, companyLogoPence } from "./crew-prices-v1.js?r
 const money = pence => new Intl.NumberFormat("en-GB",{style:"currency",currency:"GBP"}).format(pence / 100);
 const models = JSON.parse(document.getElementById('catalogue').textContent);
 import { trouserVariants, trouserById } from './trousers.js';
-import { mountTrousers } from './trouser-gallery.js?rev=quality4';
+import { mountTrousers } from './trouser-gallery.js?rev=quality5';
 const outfitMatches = {
  'quantum-09':['6241','Snickers AllroundWork 6241'],
  'awdis-jc001-black':['6241','Snickers AllroundWork 6241'],
@@ -778,7 +778,7 @@ function filter(name) {
  $('cards').hidden = trousers;
  $('browse-menu').hidden = trousers;
  for (const b of document.querySelectorAll('[data-range]')) b.setAttribute('aria-pressed',String(b.dataset.range===name));
- const use=$('tr-use');if(hi){use.value='Hi-vis';use.dispatchEvent(new Event('change'));}else if(trousers&&use.value==='Hi-vis'){use.value='';use.dispatchEvent(new Event('change'));}
+ const use=$('tr-use');$('trouser-range').dataset.hiVisOnly=String(hi);use.disabled=hi;if(hi){use.value='Hi-vis';use.dispatchEvent(new Event('change'));}else if(trousers&&use.value==='Hi-vis'){use.value='';use.dispatchEvent(new Event('change'));}
  renderSupplierPreview(name);
  $('browse-menu').open = false;
  for (const b of $('filters').children) b.setAttribute('aria-pressed',String(b.textContent === group));
