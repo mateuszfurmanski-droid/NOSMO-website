@@ -55,6 +55,7 @@ export function mountTrousers(selected, updateBasket) {
   const sizeField = form.elements.fit, amountField = form.elements.amount;
   const status = dialog.querySelector('.tr-status'), lines = dialog.querySelector('.fit-lines');
   let currentStyle, trigger, activeVariant;
+  const chosenColours = new Map(), cardControls = new WeakMap();
 
   for (const [id,[label]] of Object.entries(colours)) tone.add(option(id,label));
   for (const category of new Set(styles.map(s => s.purpose))) use.add(option(category,category));
@@ -83,7 +84,7 @@ export function mountTrousers(selected, updateBasket) {
     card.style.setProperty('--fabric', colours[variant.tone][1]);
     card.style.setProperty('--trim', colours[variant.trim || variant.tone][1]);
     card.querySelector('.swatch-name').textContent = variant.detail;
-    card.querySelector('.mini-swatches').setAttribute('aria-hidden','true');
+    for (const dot of card.querySelectorAll('.mini-swatches button')) dot.setAttribute('aria-pressed', String(dot.dataset.variant === variant.id));
   }
 
   function open(style, variant, card) {
@@ -121,27 +122,41 @@ export function mountTrousers(selected, updateBasket) {
       const matched = variants.filter(v => !tone.value || v.tone === tone.value);
       if (!matched.length) continue;
       n++;
-      const v = matched[0];
-      const card = node('button','tr-card'), top = node('span','swatch-sample'), caption = node('span','swatch-name');
-      card.type = 'button';
-      card.setAttribute('aria-haspopup','dialog');
-      card.setAttribute('aria-label',style.brand + ' ' + style.name + ', ' + v.detail + ', estimate ' + money(style.price));
-      const dots = node('span','mini-swatches');
+      let v = matched.find(variant => variant.id === chosenColours.get(style.key)) || matched[0];
+      const card = node('article','tr-card'), main = node('button','tr-card-open'), top = node('span','swatch-sample'), caption = node('span','swatch-name');
+      main.type = 'button';
+      main.setAttribute('aria-haspopup','dialog');
+      const dots = node('div','mini-swatches');
+      dots.setAttribute('role','group'); dots.setAttribute('aria-label',style.brand+' '+style.name+' colours');
       for (const variant of variants) {
-        const dot = node('i');
-        dot.style.background = colours[variant.tone][1];
-        if (variant.trim) dot.style.background = 'linear-gradient(135deg,'+colours[variant.tone][1]+' 64%,'+colours[variant.trim][1]+' 65%)';
+        const dot = node('button','colour-dot');
+        dot.type = 'button'; dot.dataset.variant = variant.id;
+        dot.title = variant.detail; dot.setAttribute('aria-label',variant.detail);
+        dot.style.setProperty('--dot-fill', variant.trim ? 'linear-gradient(135deg,'+colours[variant.tone][1]+' 64%,'+colours[variant.trim][1]+' 65%)' : colours[variant.tone][1]);
+        dot.onclick = () => selectColour(variant);
         dots.append(dot);
       }
       top.append(caption);
-      const product=photoElement(style,v);
+      let product=photoElement(style,v);
       product.append(node('span','swatch-price',money(style.price)));
       const label = node('span','tr-card-info');
-      label.append(node('span','tr-brand',style.brand),node('strong','tr-name',style.name),dots);
-      card.append(product,top,label);
+      label.append(node('span','tr-brand',style.brand),node('strong','tr-name',style.name));
+      main.append(product,top,label); card.append(main,dots);
       card.dataset.style = style.key;
-      paintCard(card,v);
-      card.onclick = () => open(style,v,card);
+      function selectColour(variant) {
+        if (variant.id !== v.id) {
+          v = variant;
+          const next = photoElement(style,v);
+          next.append(node('span','swatch-price',money(style.price)));
+          product.replaceWith(next); product = next;
+        }
+        chosenColours.set(style.key,v.id);
+        paintCard(card,v);
+        main.setAttribute('aria-label',style.brand+' '+style.name+', '+v.detail+', estimate '+money(style.price));
+      }
+      selectColour(v);
+      cardControls.set(card,{selectColour,main});
+      main.onclick = () => open(style,v,main);
       grid.append(card);
     }
     count.textContent = n ? n + (n === 1 ? ' model' : ' models') : 'No matching trousers. Change or reset the filters.';
@@ -161,6 +176,8 @@ export function mountTrousers(selected, updateBasket) {
   function refresh() { showQuantities(); updateCards(); updateBasket(); }
   variantField.onchange = () => {
     activeVariant = byStyle(currentStyle.key).find(v => v.id === variantField.value);
+    const card = trigger?.closest('.tr-card');
+    if (card) cardControls.get(card)?.selectColour(activeVariant);
     const oldPhoto=dialog.querySelector('.fit-product-photo');
     const preview=photoElement(currentStyle,activeVariant); preview.classList.add('fit-product-photo');
     if(oldPhoto) oldPhoto.replaceWith(preview);
@@ -197,7 +214,9 @@ export function mountTrousers(selected, updateBasket) {
     const variants = byStyle(key);
     const variant = variants.find(v => v.tone === preferredTone) || variants[0];
     if (!card || !variant) return false;
-    open(style, variant, card);
+    const controls = cardControls.get(card);
+    controls.selectColour(variant);
+    open(style, variant, controls.main);
     return true;
   }
   return { updateCards, openStyle };
