@@ -51,7 +51,6 @@ body:has(#photo-viewer[open]){overflow:hidden}
 #photo-details{min-width:0;padding:14px 16px}
 #photo-details .pick{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:650;cursor:pointer}
 #photo-details .pick input{width:20px;height:20px;margin:0;accent-color:var(--lime)}
-#photo-details .pricing{padding:0}
 #photo-details .edit{padding:12px 0 0}
 #photo-details .extra-logo{display:flex;align-items:center}
 #photo-details .extra-logo input{margin:0}
@@ -59,8 +58,6 @@ body:has(#photo-viewer[open]){overflow:hidden}
  .viewer-body{display:block}.photo-stage{height:clamp(175px,52dvh,550px)}
 }
 .unit-estimate{display:block;color:var(--lime);font-weight:750;margin-top:.55rem;font-variant-numeric:tabular-nums}
-.pricing{padding:0 14px 12px}.pricing summary{color:var(--ink);width:fit-content;cursor:pointer;padding:6px 0;font-size:.9rem;text-decoration:underline;text-underline-offset:3px}
-.parts{list-style:none;margin:.25rem 0 0;padding:0}.parts li{display:flex;justify-content:space-between;gap:.75rem;padding:.3rem 0;font-size:.9rem;color:var(--mute)}.parts li span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink)}
 .extra-logo{display:flex;gap:.55rem;align-items:center;min-height:44px;margin:0 0 .6rem;font-size:.95rem}.edit .extra-logo input{width:20px;height:20px;min-height:0;accent-color:var(--lime);flex:none}.estimate-note{color:var(--mute);font-size:.9rem;line-height:1.45;margin:.45rem 0}
 .review-amount{text-align:right;white-space:nowrap}.review-amount small{font-weight:400}.total-price{display:block;color:var(--lime);font-size:1.1rem;margin-top:.15rem}.review-total{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:14px;margin:12px 0 8px}
 
@@ -503,10 +500,6 @@ function showRate(id, companyLogo, quantity) {
  c.amount.textContent = unitPrice;
  c.unitPrice.textContent = unitPrice + (id === 'dual-mesh-06' ? ' per prototype' : ' estimated per garment');
  c.trigger.setAttribute('aria-label',c.modelLabel + ', ' + c.unitPrice.textContent + '. View garment details');
- c.parts.replaceChildren();
- for (const [label, price] of quote.parts) {
-   const li = el('li'); li.append(el('span','',label),el('span','',money(price))); c.parts.append(li);
- }
  c.linePrice.textContent = quantity + ' × ' + money(quote.unitPence) + ' = ' + money(quote.linePence);
 }
 function renderItem(id) {
@@ -562,14 +555,6 @@ for (const m of models) {
  pick.append(check,document.createTextNode('Include in crew quote'));
  const sizes = el('p','estimate-note','Sizes: ' + m.sizes.join(' · '));
  const unitPrice = el('p','unit-estimate');
- const pricing = el('details','pricing'), parts = el('ul','parts');
- pricing.append(el('summary','','Price breakdown'),parts);
- pricing.open = false;
- if (['quantum-09','vector-lattice-10'].includes(m.id)) {
-   pricing.append(el('p','estimate-note','Prototype budget per garment. Sample development and setup will be quoted separately.'));
- } else if (m.id === 'awdis-jc001-black') {
-   pricing.append(el('p','estimate-note','The estimate uses the yellow sport tee’s base price. The black tee price still needs confirmation.'));
- }
  const logoLabel = el('label','extra-logo'), logo = el('input'), linePrice = el('p','unit-estimate');
  logo.type = 'checkbox'; logo.setAttribute('aria-label','Add a company logo to ' + modelLabel);
  logoLabel.append(logo,document.createTextNode('Add a company logo +' + money(companyLogoPence) + ' each'));
@@ -594,11 +579,16 @@ for (const m of models) {
  if (m.id === 'dual-mesh-06') {
    panel.append(el('p','estimate-note','Includes one prototype with the NOSMO print. Delivery is confirmed in your quote.'));
  } else {
-   panel.append(pricing,el('p','estimate-note','Delivery and any setup costs are confirmed in your quote.'));
+   const note = {
+     'quantum-09': 'Delivery, prototype development and setup are confirmed in your quote.',
+     'vector-lattice-10': 'Delivery, prototype development and setup are confirmed in your quote.',
+     'awdis-jc001-black': 'The black tee price is provisional. We will confirm it with delivery and any setup costs in your quote.'
+   }[m.id] || 'Delivery and any setup costs are confirmed in your quote.';
+   panel.append(el('p','estimate-note',note));
  }
  card.append(zoom);
  document.querySelector('[data-tier="' + m.collection + '"] .grid').append(card);
- cards.set(m.id, {card,check,edit,total,rows,balance,amount,parts,logo,linePrice,panel,unitPrice,sizes,modelLabel,trigger:zoom});
+ cards.set(m.id, {card,check,edit,total,rows,balance,amount,logo,linePrice,panel,unitPrice,sizes,modelLabel,trigger:zoom});
  showRate(m.id,false,1);
  check.onchange = () => activate(m.id,check.checked);
 }
@@ -621,10 +611,6 @@ $('next').onclick = () => {
    const quote = priceQuote(item.id,units(item),item.companyLogo);
    totalPence += quote.linePence;
    if (item.companyLogo) name.append(el('small','','Company logo +' + money(companyLogoPence) + ' per garment'));
-   const breakdown = el('details','pricing'), parts = el('ul','parts');
-   breakdown.append(el('summary','','Unit price breakdown'),parts);
-   for (const [label,pence] of quote.parts) { const row = el('li'); row.append(el('span','',label),el('span','',money(pence))); parts.append(row); }
-   if (model.id !== 'dual-mesh-06') name.append(breakdown);
    const amount = el('strong','review-amount',money(quote.linePence));
    amount.append(el('small','',units(item) + ' × ' + money(quote.unitPence)));
    line.append(name,amount); $('review').append(line);

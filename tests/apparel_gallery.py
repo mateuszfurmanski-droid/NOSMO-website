@@ -119,6 +119,7 @@ def run(browser):
     total = 0
     for trigger in cards.all():
         trigger.click()
+        assert page.locator("#photo-details details, #photo-details .parts").count() == 0
         pos = page.locator("#photo-position")
         n = int(pos.inner_text().split("/")[1].split("·")[0])
         seen = set()
@@ -164,6 +165,7 @@ def run(browser):
     assert not page.locator("#photo-viewer").is_visible()
     page.locator("#next").click()
     assert "× 2" in page.locator("#review").inner_text()
+    assert page.locator("#review details, #review .parts").count() == 0
     page.goto(GALLERY + "?model=dual-mesh-06")
     assert page.locator("#photo-title").inner_text() == "Dual Mesh 06"
     assert page.get_by_label("Include in crew quote").is_checked()
