@@ -127,6 +127,7 @@ export function mountTrousers(selected, updateBasket) {
     grid.replaceChildren();
     let n = 0;
     for (const style of styles) {
+      if (root.dataset.hiVisOnly === 'true' && style.purpose !== 'Hi-vis') continue;
       if (use.value && use.value !== style.purpose) continue;
       const variants = byStyle(style.key);
       const matched = variants.filter(v => !tone.value || v.tone === tone.value);
@@ -219,7 +220,7 @@ export function mountTrousers(selected, updateBasket) {
   dialog.querySelector('.fit-close').onclick = () => dialog.close();
   dialog.addEventListener('close', () => trigger?.focus({preventScroll:true}));
   tone.onchange = use.onchange = draw;
-  root.querySelector('.range-reset').onclick = () => { tone.value=''; use.value=''; draw(); };
+  root.querySelector('.range-reset').onclick = () => { tone.value=''; use.value=root.dataset.hiVisOnly==='true'?'Hi-vis':''; draw(); };
   draw();
   function openStyle(key, preferredTone = 'black') {
     const style = styles.find(s => s.key === key);
