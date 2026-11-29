@@ -28,7 +28,7 @@ function picture(style,variant) {
  const k=style.key==='T501'?variant.tone+'-'+variant.trim:variant.tone;
  return productPhotos[style.key]?.[k] || '';
 }
-function photoElement(style,variant,eager=false) {
+export function photoElement(style,variant,eager=false) {
  const stage=node('span','tr-photo');
  const missing=node('span','tr-photo-missing','Photo temporarily unavailable');
  const src=picture(style,variant);
