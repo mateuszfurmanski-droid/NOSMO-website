@@ -102,6 +102,14 @@ body:has(#pattern-guide[open]){overflow:hidden}
 .print-fields{border-top:1px solid var(--line);padding-top:12px;margin:14px 0 0;font-size:.93rem}
 .print-positions{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin:9px 0 12px}.print-positions dd{margin:0;font-variant-numeric:tabular-nums}.print-fields h3{font-size:1rem;margin:0 0 6px}.print-fields p{margin:0 0 8px;line-height:1.4}.print-fields a{color:var(--lime);text-underline-offset:3px}
 .photo-zoom[data-frame="sweatshirt"]{background:#fff}.photo-zoom[data-frame="sweatshirt"] img{object-fit:contain}
+
+/* Shared studio canvas for all product cards, colour variants and zoom views.
+   No filters or blending: garment colours and reflective markings remain unchanged. */
+:root{--product-canvas:#ffffff}
+.photo-zoom,.photo-zoom[data-frame="sweatshirt"],.tr-photo,.fit-product-photo,.photo-stage{background:var(--product-canvas)}
+.tr-photo{isolation:isolate}
+.tr-photo-missing{color:#454a43}
+.photo-zoom,.tr-photo{border-radius:4px}
 </style></head><body><main>
 <h1 class="sr-only">NOSMO Work Apparel</h1>
 <section id="selection" aria-labelledby="choose">
