@@ -113,12 +113,13 @@ body:has(#pattern-guide[open]){overflow:hidden}
 .outfit-offer{display:grid;gap:10px;border-top:1px solid var(--line);margin-top:18px;padding-top:15px}.outfit-offer a{color:var(--lime)}.outfit-offer .ghost{justify-self:start}
  .tile-magnifier{position:absolute;bottom:6px;right:6px;display:grid;place-items:center;width:29px;height:29px;border-radius:4px;background:#10130ee8;color:#fff;pointer-events:none}.range-switch{flex-wrap:wrap}.outfit-offer .ghost{max-width:100%;text-align:left}.ppe-note{font-size:.87rem;color:var(--mute);line-height:1.4;margin:8px 0}
 .range-switch{padding-right:48px;gap:5px}.range-switch button{font-size:.84rem;min-height:36px;padding:7px 10px}#supplier-preview{padding:14px 4px}#supplier-preview h3{font-size:1.2rem}#supplier-preview-items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:8px;margin-top:12px}.supplier-preview-card{border:1px solid var(--line);padding:12px;border-radius:5px}.supplier-preview-card a{color:var(--lime);display:inline-block;margin-top:8px}.supplier-preview-card p{font-size:.85rem;margin-top:6px;color:var(--mute)}
+.shop-hero{position:relative;isolation:isolate;min-height:clamp(220px,40vw,370px);display:flex;align-items:end;padding:clamp(18px,4vw,42px);overflow:hidden;border-radius:5px;background:#20241f}.shop-hero img,.shop-hero:after{position:absolute;inset:0;width:100%;height:100%;z-index:-1;object-fit:cover;object-position:center 60%}.shop-hero:after{content:'';background:linear-gradient(90deg,#0e100eea,#1115)}.shop-hero h2{margin:0 0 8px;font-size:clamp(2rem,6vw,4rem)}.shop-hero .cta{margin-top:16px}.home-categories,#outfit-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:10px 0}.home-tile,.outfit-card{background:#191c18;color:var(--ink);border:1px solid var(--line);border-radius:5px;overflow:hidden;text-align:left;padding:0}.home-tile img,.outfit-card img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;display:block}.home-tile strong,.outfit-card h3{display:block;padding:10px;font-size:1rem}.outfit-card p{font-size:.85rem;line-height:1.45;padding:0 10px 10px;color:var(--mute)}.outfit-card .cta{margin:0 10px 10px;max-width:calc(100% - 20px);font-size:.85rem}.outfit-card .outfit-pair{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:#fff}.outfit-card .outfit-pair img{aspect-ratio:3/4}.home-tile:focus-visible{outline-offset:-3px}@media(min-width:720px){.home-categories{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style></head><body><main>
 <h1 class="sr-only">NOSMO Work Apparel</h1>
 <section id="selection" aria-labelledby="choose">
 <h2 id="choose" class="sr-only" tabindex="-1">Garment gallery</h2>
-<nav class="range-switch" aria-label="Browse collections"><button type="button" id="browse-clothing" data-range="All" aria-pressed="true">All</button><button type="button" data-range="T-shirts" aria-pressed="false">T-shirts</button><button type="button" data-range="Polos" aria-pressed="false">Polos</button><button type="button" data-range="Hoodies" aria-pressed="false">Hoodies</button><button type="button" id="browse-sweatshirts" data-range="Sweatshirts" aria-pressed="false">Sweatshirts</button><button type="button" id="browse-trousers" data-range="Work trousers" aria-pressed="false">Trousers</button><button type="button" data-range="Jackets" aria-pressed="false">Jackets</button><button type="button" data-range="Vests" aria-pressed="false">Vests</button><button type="button" data-range="Footwear" aria-pressed="false">Shoes &amp; boots</button><button type="button" data-range="PPE" aria-pressed="false">PPE &amp; accessories</button><button type="button" data-range="Hi-vis" aria-pressed="false">Hi-Vis</button></nav>
-<section id="trouser-range" hidden aria-labelledby="tr-title">
+<nav class="range-switch" aria-label="Browse collections"><button type="button" data-range="Home" aria-pressed="false">Home</button><button type="button" id="browse-clothing" data-range="All" aria-pressed="true">All</button><button type="button" data-range="Outfits" aria-pressed="false">Outfits</button><button type="button" data-range="T-shirts" aria-pressed="false">T-shirts</button><button type="button" data-range="Polos" aria-pressed="false">Polos</button><button type="button" data-range="Hoodies" aria-pressed="false">Hoodies</button><button type="button" id="browse-sweatshirts" data-range="Sweatshirts" aria-pressed="false">Sweatshirts</button><button type="button" id="browse-trousers" data-range="Work trousers" aria-pressed="false">Trousers</button><button type="button" data-range="Jackets" aria-pressed="false">Jackets</button><button type="button" data-range="Vests" aria-pressed="false">Vests</button><button type="button" data-range="Footwear" aria-pressed="false">Shoes &amp; boots</button><button type="button" data-range="PPE" aria-pressed="false">PPE &amp; accessories</button><button type="button" data-range="Hi-vis" aria-pressed="false">Hi-Vis</button></nav>
+<section id="shop-home" hidden aria-labelledby="shop-home-title"><div class="shop-hero"><img src="./joiner-trousers.webp" alt="Joiner wearing work trousers on site"><div><p class="topline">NOSMO WORK APPAREL</p><h2 id="shop-home-title">Built for the job.</h2><p>Workwear, safety footwear and crew essentials.</p><button class="cta" type="button" data-shop-jump="All">Browse workwear</button></div></div><div class="home-categories" id="home-categories"></div></section><section id="outfit-range" hidden aria-labelledby="outfit-title"><h2 id="outfit-title">Complete the outfit</h2><p class="estimate-note">Select an outfit and request a combined quote. Footwear and additional PPE are subject to supplier confirmation. No fixed discounts are advertised yet.</p><div id="outfit-cards"></div></section><section id="trouser-range" hidden aria-labelledby="tr-title">
 <header class="range-hero"><img src="./joiner-trousers.webp" alt="Joiner in charcoal holster trousers fitting a timber door frame" decoding="async"><div><h2 id="tr-title">Work trousers</h2><p>Choose a colour and fit for your UK quote. Guide prices include VAT.</p></div></header>
 <div class="range-filters"><label>Colour<select id="tr-tone"><option value="">All colours</option></select></label><label>Work style<select id="tr-use"><option value="">All styles</option></select></label><button type="button" class="range-reset">Reset filters</button></div>
 <p class="range-count" aria-live="polite"></p><div class="range-grid"></div></section>
@@ -790,10 +791,11 @@ function renderSupplierPreview(name, sub='All'){
 }
 function filter(name) {
  group = name;
- const trousers = name === 'Work trousers', hi = name === 'Hi-vis';
+ const trousers = name === 'Work trousers', hi = name === 'Hi-vis', home=name==='Home', outfits=name==='Outfits';
+ $('shop-home').hidden=!home;$('outfit-range').hidden=!(home||outfits);
  $('trouser-range').hidden = !(trousers || hi);
- $('cards').hidden = trousers || ['Footwear','PPE','Boots','Trainers','Shoes','Jackets','Vests'].includes(name);
- $('browse-menu').hidden = trousers;
+ $('cards').hidden = home || outfits || trousers || ['Footwear','PPE','Boots','Trainers','Shoes','Jackets','Vests'].includes(name);
+ $('browse-menu').hidden = trousers || home || outfits;
  for (const b of document.querySelectorAll('[data-range]')) b.setAttribute('aria-pressed',String(b.dataset.range===name));
  const use=$('tr-use');$('trouser-range').dataset.hiVisOnly=String(hi);use.disabled=hi;if(hi){use.value='Hi-vis';use.dispatchEvent(new Event('change'));}else if(trousers&&use.value==='Hi-vis'){use.value='';use.dispatchEvent(new Event('change'));}
  renderSupplierPreview(name);
@@ -802,7 +804,7 @@ function filter(name) {
  for (const m of models) cards.get(m.id).card.hidden = !(group === 'All' || m.group === group || (group === 'Hi-vis' && m.hiVis));
  for (const section of document.querySelectorAll('.collection')) section.hidden = !section.querySelector('.card:not([hidden])');
 }
-for (const name of ['All','Hi-vis','T-shirts','Polos','Long sleeves','Hoodies','Sweatshirts','Work trousers','Jackets','Vests','Footwear','PPE']) {
+for (const name of ['All','Outfits','Hi-vis','T-shirts','Polos','Long sleeves','Hoodies','Sweatshirts','Work trousers','Jackets','Vests','Footwear','PPE']) {
  const b = el('button','',name); b.type = 'button'; b.onclick = () => filter(name); $('filters').append(b);
 }
 for (const m of models) {
@@ -909,7 +911,7 @@ const trousersUI = mountTrousers(selected, update);
 function chooseRange(trousers) {
  const url = new URL(location.href);
  if (trousers) url.searchParams.set('collection','trousers');
- else url.searchParams.delete('collection');
+ else url.searchParams.set('collection','all');
  url.searchParams.delete('model');
  url.searchParams.delete('trouser');
  history.replaceState(null,'',url);
@@ -917,10 +919,21 @@ function chooseRange(trousers) {
 }
 $('browse-trousers').onclick = () => chooseRange(true);
 $('browse-clothing').onclick = () => chooseRange(false);
-const rangeKeys={'T-shirts':'t-shirts','Polos':'polos','Long sleeves':'long-sleeves','Hoodies':'hoodies','Sweatshirts':'sweatshirts','Jackets':'jackets','Vests':'vests','Footwear':'footwear','PPE':'ppe','Boots':'boots','Trainers':'trainers','Shoes':'shoes','Hi-vis':'hi-vis'};
+const rangeKeys={'All':'all','Home':'home','Outfits':'outfits','T-shirts':'t-shirts','Polos':'polos','Long sleeves':'long-sleeves','Hoodies':'hoodies','Sweatshirts':'sweatshirts','Jackets':'jackets','Vests':'vests','Footwear':'footwear','PPE':'ppe','Boots':'boots','Trainers':'trainers','Shoes':'shoes','Hi-vis':'hi-vis'};
 for(const b of document.querySelectorAll('[data-range]')) {if(['All','Work trousers'].includes(b.dataset.range))continue;b.onclick=()=>{const url=new URL(location.href);url.searchParams.set('collection',rangeKeys[b.dataset.range]);url.searchParams.delete('model');url.searchParams.delete('trouser');history.replaceState(null,'',url);filter(b.dataset.range);};}
+const packs=[
+ {name:'Joiner Pack',ids:['nosmo-core-tee-black'],trouser:'711',tone:'black',description:'NOSMO Core Tee · TuffStuff Pro Work trousers · safety boots on request.'},
+ {name:'Hi-Vis Site Pack',ids:['leo-newport-yellow'],trouser:'T501',tone:'yellow',description:'Hi-vis V-neck tee · PW3 hi-vis trousers · footwear and helmet on request.'},
+ {name:'Professional Pack',ids:['awdis-jc001-black','nosmo-zip-hoodie-black'],trouser:'6241',tone:'black',description:'Quantum 09 tee · NOSMO zip hoodie · Snickers stretch trousers · safety trainers on request.'},
+ {name:'Winter Pack',ids:['portwest-pw370'],trouser:'T501',tone:'yellow',description:'Hi-vis zip sweatshirt · PW3 hi-vis trousers · waterproof jacket, boots and gloves on request.'}
+];
+function jumpTo(name){const b=[...document.querySelectorAll('[data-range]')].find(x=>x.dataset.range===name);b?.click();}
+const homeTiles=[['T-shirts','nosmo-core-tee-black'],['Hoodies','nosmo-system-hoodie-black'],['Sweatshirts','mascot-19184'],['Work trousers',null],['Hi-vis','leo-newport-yellow'],['Footwear',null],['PPE',null],['Jackets',null],['Vests',null]];
+for(const [name,id] of homeTiles){const b=el('button','home-tile');b.type='button';const model=models.find(m=>m.id===id);if(model||name==='Work trousers'){const img=el('img');img.src=model?new URL(model.image,galleryMediaURL).href:'./joiner-trousers.webp';img.alt='';img.loading='lazy';b.append(img);}b.append(el('strong','',name==='Footwear'?'Shoes & boots':name==='PPE'?'PPE & accessories':name));b.onclick=()=>jumpTo(name);$('home-categories').append(b);}
+for(const pack of packs){const card=el('article','outfit-card'),pair=el('div','outfit-pair');for(const id of pack.ids.slice(0,2)){const m=models.find(x=>x.id===id);if(m){const img=el('img');img.src=new URL(m.image,galleryMediaURL).href;img.alt=m.name;img.loading='lazy';pair.append(img);}}if(pair.children.length===1){const img=el('img');img.src='./joiner-trousers.webp';img.alt='Illustrative work trouser photo, not the exact pack model';img.loading='lazy';pair.append(img);}const btn=el('button','cta','Build this outfit');btn.type='button';btn.onclick=()=>{for(const id of pack.ids)if(cards.has(id)&&!selected.has(id))activate(id,true);const notes=$('request').elements.notes;const line='Combined quote requested: '+pack.name+' — '+pack.description;if(!notes.value.includes(line)&&notes.value.length+line.length+1<=2500)notes.value+=(notes.value?'\n':'')+line;chooseRange(true);trousersUI.openStyle?.(pack.trouser,pack.tone);};card.append(pair,el('h3','',pack.name),el('p','',pack.description),btn);$('outfit-cards').append(card);}
+for(const b of document.querySelectorAll('[data-shop-jump]'))b.onclick=()=>jumpTo(b.dataset.shopJump);
 const query = new URLSearchParams(location.search);
-filter(query.get('collection')==='trousers'?'Work trousers':Object.keys(rangeKeys).find(k=>rangeKeys[k]===query.get('collection'))||'All');
+filter(query.get('collection')==='trousers'?'Work trousers':Object.keys(rangeKeys).find(k=>rangeKeys[k]===query.get('collection'))||(query.has('model')||location.hash?'All':'Home'));
 function openLinkedGuide() {
  if (location.hash === '#pattern-guide' && !guide.open) openGuide();
 }
