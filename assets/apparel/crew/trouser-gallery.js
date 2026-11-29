@@ -11,18 +11,18 @@ const node = (tag, name, value) => {
 /* Product photography is linked to the original catalogue, not generated.
    Commercial reuse permission has been requested from the relevant suppliers. */
 const tuff = (file,v) => 'https://www.tuffstuffworkwear.co.uk/cdn/shop/files/'+file+'.jpg?v='+v+'&width=1500';
-const reg = (id) => 'https://www.regattaprofessional.com/image.php?id=https://files.plytix.com/api/v1.1/thumb/public_files/pim/assets/62/58/4e/5e/5e4e586293bb188dca413790/images/'+id;
+const reg = (id) => 'https://www.regattaprofessional.com/image.php?id=https://files.plytix.com/api/v1.1/file/public_files/pim/assets/62/58/4e/5e/5e4e586293bb188dca413790/images/'+id;
 const productPhotos = {
  '717': {grey:tuff('tuffstuff-comfort-work-trouser-grey_3',1717141946),navy:tuff('tuffstuff-comfort-work-trouser-navy',1717141946),black:tuff('tuffstuff-comfort-work-trouser-black',1717141946)},
  '711': {stone:tuff('castle-tuffstuff-pro-work-trousers-stone',1717141972),black:tuff('castle-tuffstuff-pro-work-trousers-black',1717141972),grey:tuff('castle-tuffstuff-pro-work-trousers-grey',1717141972),navy:tuff('castle-tuffstuff-pro-work-trousers-navy',1717141972)},
- 'TRJ334': {black:reg('2c/17/1d/61/611d172cb8571d59b1710e9c/TRJ334_800_mqn_front_1.png'),navy:reg('2a/17/1d/61/611d172ab8571d59b1710e98/TRJ334_540_mqn_front_1.png')},
- 'TRJ500': {black:reg('d6/16/1d/61/611d16d6b8571d59b1710df7/TRJ500_800_mqn_front_1.png'),navy:reg('60/18/34/63/6334186093b96b6173f7f26a/TRJ500_540_mqn_front_1_u02kuk.png')},
+ 'TRJ334': {black:reg('6a/ac/77/68/6877ac6a7827ea48f8d496c9/TRJ334_800_single_2026.jpg'),navy:reg('2a/17/1d/61/611d172ab8571d59b1710e98/TRJ334_540_mqn_front_1.png')},
+ 'TRJ500': {black:reg('83/ae/77/68/6877ae834ff282aa1744f04e/TRJ500_800_single_2026.jpg'),navy:reg('60/18/34/63/6334186093b96b6173f7f26a/TRJ500_540_mqn_front_1_u02kuk.png')},
  'S817': {white:'https://d11ak7fd9ypfb7.cloudfront.net/styles1100px/S817WHT.jpg'},
  'TRADE-FLEX': {black:'https://scruffs.com/cdn/shop/files/T54496_EN_1.jpg?v=1746689636'},
  'PRO-TRADESMAN': {black:'https://www.dewaltworkwear.co.uk/cdn/shop/products/DWC26-001-01.jpg?v=1647439333'},
  '6241': {black:'https://hultaforsgroup.bynder.com/transform/PIM_Asset/a8c2d537-f32c-4086-b924-efbd87bdd691/6241-0404-U6241-0404',grey:'https://hultaforsgroup.bynder.com/transform/PIM_Asset/adf79d1f-e51a-490b-9007-1411d037a662/6241-1804',green:'https://hultaforsgroup.bynder.com/transform/PIM_Asset/13674c2e-8374-43db-af2c-0df0ebdb2b20/6241-3904'},
  'ATS-FLEX': {black:'https://cdn11.bigcommerce.com/s-jgbxwr3554/images/stencil/608x608/products/121390/116862/APAATSFLEX__80869.1657533818.jpg?c=1'},
- 'T501': {'yellow-black':'https://www.iomaclothing.co.uk/cdn/shop/files/hi-vis-holster-pocket-work-trouser-yl-bl.jpg?v=1741351879&width=1080','yellow-navy':'https://www.iomaclothing.co.uk/cdn/shop/files/hi-vis-holster-pocket-work-trouser-yl-ny.jpg?v=1741351879&width=1080','orange-navy':'https://d11ak7fd9ypfb7.cloudfront.net/styles400px/T501ONR.jpg','orange-black':'https://www.iomaclothing.co.uk/cdn/shop/files/hi-vis-holster-pocket-work-trouser-or-bl.jpg?v=1741351879&width=1080'}
+ 'T501': {'yellow-black':'https://www.iomaclothing.co.uk/cdn/shop/files/hi-vis-holster-pocket-work-trouser-yl-bl.jpg?v=1741351879&width=1080','yellow-navy':'https://www.iomaclothing.co.uk/cdn/shop/files/hi-vis-holster-pocket-work-trouser-yl-ny.jpg?v=1741351879&width=1080','orange-navy':'https://www.iomaclothing.co.uk/cdn/shop/files/hi-vis-holster-pocket-work-trouser-or-ny.jpg?v=1741351879&width=1080','orange-black':'https://www.iomaclothing.co.uk/cdn/shop/files/hi-vis-holster-pocket-work-trouser-or-bl.jpg?v=1741351879&width=1080'}
 };
 function picture(style,variant) {
  const k=style.key==='T501'?variant.tone+'-'+variant.trim:variant.tone;
@@ -37,7 +37,14 @@ function photoElement(style,variant) {
    const img=node('img'); img.alt=style.brand+' '+style.name+' — '+variant.detail;
    img.loading='lazy'; img.decoding='async'; img.referrerPolicy='no-referrer';
    img.onload=()=>{missing.hidden=true;img.hidden=false};
-   img.onerror=()=>{img.hidden=true;missing.hidden=false};
+   // Prefer full-resolution catalogue assets. Fall back to the verified smaller source if unavailable.
+   const fallback = {
+     'TRJ334:black':reg('2c/17/1d/61/611d172cb8571d59b1710e9c/TRJ334_800_mqn_front_1.png').replace('/file/public_files/','/thumb/public_files/'),
+     'TRJ500:black':reg('d6/16/1d/61/611d16d6b8571d59b1710df7/TRJ500_800_mqn_front_1.png').replace('/file/public_files/','/thumb/public_files/'),
+     'T501:orange-navy':'https://d11ak7fd9ypfb7.cloudfront.net/styles400px/T501ONR.jpg'
+   }[style.key+':'+variant.tone+(style.key==='T501'?'-'+variant.trim:'')] || (src.includes('files.plytix.com')?src.replace('/file/public_files/','/thumb/public_files/'):'');
+   let retried=false;
+   img.onerror=()=>{if(!retried&&fallback&&fallback!==src){retried=true;img.src=fallback;return}img.hidden=true;missing.hidden=false};
    missing.hidden=true; img.src=src; stage.prepend(img);
  }
  return stage;
