@@ -7,6 +7,41 @@ const node = (tag, name, value) => {
   if (value) el.textContent = value;
   return el;
 };
+
+/* Product photography is linked to the original catalogue, not generated.
+   Commercial reuse permission has been requested from the relevant suppliers. */
+const tuff = (file,v) => 'https://www.tuffstuffworkwear.co.uk/cdn/shop/files/'+file+'.jpg?v='+v+'&width=1500';
+const reg = (id) => 'https://www.regattaprofessional.com/image.php?id=https://files.plytix.com/api/v1.1/thumb/public_files/pim/assets/62/58/4e/5e/5e4e586293bb188dca413790/images/'+id;
+const productPhotos = {
+ '717': {grey:tuff('tuffstuff-comfort-work-trouser-grey_3',1717141946),navy:tuff('tuffstuff-comfort-work-trouser-navy',1717141946),black:tuff('tuffstuff-comfort-work-trouser-black',1717141946)},
+ '711': {stone:tuff('castle-tuffstuff-pro-work-trousers-stone',1717141972),black:tuff('castle-tuffstuff-pro-work-trousers-black',1717141972),grey:tuff('castle-tuffstuff-pro-work-trousers-grey',1717141972),navy:tuff('castle-tuffstuff-pro-work-trousers-navy',1717141972)},
+ 'TRJ334': {black:reg('2c/17/1d/61/611d172cb8571d59b1710e9c/TRJ334_800_mqn_front_1.png'),navy:reg('2a/17/1d/61/611d172ab8571d59b1710e98/TRJ334_540_mqn_front_1.png')},
+ 'TRJ500': {black:reg('d6/16/1d/61/611d16d6b8571d59b1710df7/TRJ500_800_mqn_front_1.png'),navy:reg('60/18/34/63/6334186093b96b6173f7f26a/TRJ500_540_mqn_front_1_u02kuk.png')},
+ 'S817': {white:'https://d11ak7fd9ypfb7.cloudfront.net/styles1100px/S817WHT.jpg'},
+ 'TRADE-FLEX': {black:'https://scruffs.com/cdn/shop/files/T54496_EN_1.jpg?v=1746689636'},
+ 'PRO-TRADESMAN': {black:'https://www.dewaltworkwear.co.uk/cdn/shop/products/DWC26-001-01.jpg?v=1647439333'},
+ '6241': {black:'https://hultaforsgroup.bynder.com/transform/PIM_Asset/a8c2d537-f32c-4086-b924-efbd87bdd691/6241-0404-U6241-0404',grey:'https://hultaforsgroup.bynder.com/transform/PIM_Asset/adf79d1f-e51a-490b-9007-1411d037a662/6241-1804',green:'https://hultaforsgroup.bynder.com/transform/PIM_Asset/13674c2e-8374-43db-af2c-0df0ebdb2b20/6241-3904'},
+ 'T501': {'orange-navy':'https://d11ak7fd9ypfb7.cloudfront.net/styles400px/T501ONR.jpg','orange-black':'https://www.iomaclothing.co.uk/cdn/shop/files/hi-vis-holster-pocket-work-trouser-or-bl.jpg?v=1741351879&width=1080'}
+};
+function picture(style,variant) {
+ const k=style.key==='T501'?variant.tone+'-'+variant.trim:variant.tone;
+ return productPhotos[style.key]?.[k] || '';
+}
+function photoElement(style,variant) {
+ const stage=node('span','tr-photo');
+ const missing=node('span','tr-photo-missing','Photo available on source catalogue');
+ stage.append(missing);
+ const src=picture(style,variant);
+ if(src) {
+   const img=node('img'); img.alt=style.brand+' '+style.name+' — '+variant.detail;
+   img.loading='lazy'; img.decoding='async'; img.referrerPolicy='no-referrer';
+   img.onload=()=>{missing.hidden=true;img.hidden=false};
+   img.onerror=()=>{img.hidden=true;missing.hidden=false};
+   img.hidden=true; img.src=src; stage.prepend(img);
+ }
+ return stage;
+}
+
 const byStyle = key => trouserVariants.filter(v => v.styleKey === key);
 function option(value, label) { return new Option(label, value); }
 
@@ -58,6 +93,9 @@ export function mountTrousers(selected, updateBasket) {
     dialog.querySelector('.fit-description').textContent = style.description;
     dialog.querySelector('.fit-price').textContent = money(style.price) + ' estimated per pair, incl. VAT';
     const photo = dialog.querySelector('.brand-gallery');
+    const oldPhoto=dialog.querySelector('.fit-product-photo'); if(oldPhoto) oldPhoto.remove();
+    const preview=photoElement(style,variant); preview.classList.add('fit-product-photo');
+    dialog.querySelector('h2').after(preview);
     photo.href = style.url;
     photo.textContent = style.sheet ? 'View manufacturer photo & data sheet' : 'View manufacturer photos & sizing';
     variantField.replaceChildren(...list.map(v => option(v.id,v.detail)));
@@ -90,10 +128,12 @@ export function mountTrousers(selected, updateBasket) {
         if (variant.trim) dot.style.background = 'linear-gradient(135deg,'+colours[variant.tone][1]+' 64%,'+colours[variant.trim][1]+' 65%)';
         dots.append(dot);
       }
-      top.append(caption,node('span','swatch-price',money(style.price)));
+      top.append(caption);
+      const product=photoElement(style,v);
+      product.append(node('span','swatch-price',money(style.price)));
       const label = node('span','tr-card-info');
       label.append(node('span','tr-brand',style.brand),node('strong','tr-name',style.name),dots);
-      card.append(top,label);
+      card.append(product,top,label);
       card.dataset.style = style.key;
       paintCard(card,v);
       card.onclick = () => open(style,v,card);
@@ -116,6 +156,9 @@ export function mountTrousers(selected, updateBasket) {
   function refresh() { showQuantities(); updateCards(); updateBasket(); }
   variantField.onchange = () => {
     activeVariant = byStyle(currentStyle.key).find(v => v.id === variantField.value);
+    const oldPhoto=dialog.querySelector('.fit-product-photo');
+    const preview=photoElement(currentStyle,activeVariant); preview.classList.add('fit-product-photo');
+    if(oldPhoto) oldPhoto.replaceWith(preview);
     sizeField.value = ''; status.textContent = ''; showQuantities();
   };
   form.onsubmit = e => {
