@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Outfit your crew | NOSMO Work Apparel</title>
-<link rel="stylesheet" href="./trouser-gallery.css?rev=colour2">
+<link rel="stylesheet" href="./trouser-gallery.css?rev=colour3">
 <style>
 :root{color-scheme:dark;--ink:#f2f4ed;--mute:#b2b6ac;--lime:#deff22;--line:#44483e;background:#11130f;color:var(--ink);font-family:Inter,Arial,sans-serif}*{box-sizing:border-box}body{margin:0}main{max-width:1120px;margin:auto;padding:clamp(16px,4vw,48px);padding-bottom:70px}h1,h2,h3,p{margin:0}h1,h2{font-weight:850;letter-spacing:-.048em}h1{font-size:clamp(36px,6vw,70px);line-height:.98}h2{font-size:clamp(28px,4vw,44px);margin:24px 0 14px}header p,.sub{color:var(--mute);line-height:1.5}header p{margin-top:12px}.filters,.actions{display:flex;gap:7px;flex-wrap:wrap;margin:20px 0}.filters button,.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:25px;padding:9px 15px}button,input,textarea,select{font:inherit}button,a,input[type=checkbox]{cursor:pointer}button{font-weight:700}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--lime);outline-offset:3px}.filters [aria-pressed=true]{background:var(--ink);color:#171914}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
 .card{min-width:0}.card.active .photo-zoom{box-shadow:inset 0 0 0 2px var(--lime)}
@@ -567,7 +567,7 @@ import { priceQuote, rateVersion, companyLogoPence } from "./crew-prices-v1.js?r
 const money = pence => new Intl.NumberFormat("en-GB",{style:"currency",currency:"GBP"}).format(pence / 100);
 const models = JSON.parse(document.getElementById('catalogue').textContent);
 import { trouserVariants, trouserById } from './trousers.js';
-import { mountTrousers } from './trouser-gallery.js?rev=quality3';
+import { mountTrousers } from './trouser-gallery.js?rev=quality4';
 const outfitMatches = {
  'quantum-09':['6241','Snickers AllroundWork 6241'],
  'awdis-jc001-black':['6241','Snickers AllroundWork 6241'],
