@@ -35,13 +35,19 @@ body:has(#photo-viewer[open]){overflow:hidden}
 #photo-title{font-size:clamp(17px,3vw,24px);line-height:1.15;margin:0}
 .viewer-body{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);min-height:0;overflow:auto;overscroll-behavior:contain}
 .viewer-media{min-width:0}
-.viewer-tools,.viewer-tabs{display:flex;flex-wrap:wrap;gap:4px}
+.viewer-tools{display:grid;grid-template-columns:44px minmax(0,1fr) 44px 44px;gap:6px}
+#photo-position{text-align:center;font-size:.93rem;font-weight:650}
+#photo-prev,#photo-next{font-size:1.5rem;line-height:1}
+#photo-scale svg{display:block;margin:auto}#photo-scale[aria-pressed=true] .zoom-plus{display:none}
+#photo-caption,#photo-error{font-size:.83rem;line-height:1.4;color:var(--mute);padding:0 12px 10px}
+#photo-retry{color:var(--ink);background:transparent;border:0;text-decoration:underline}
 .viewer-tools button,#photo-close{background:transparent;color:var(--ink);border:1px solid var(--line);min-height:44px;border-radius:7px;padding:0 10px}
 .viewer-tools button[aria-pressed=true]{background:var(--lime);color:#141811}
 #photo-close{min-width:44px;font-size:24px}
-.photo-stage{height:clamp(220px,55dvh,540px);overflow:auto;overscroll-behavior:contain;background:#090b09}
-.photo-stage img{display:block;width:100%;height:100%;max-width:none;object-fit:contain}
-.photo-stage.enlarged img{width:200%;height:200%}
+.photo-stage{position:relative;height:clamp(200px,57dvh,580px);overflow:hidden;overscroll-behavior:contain;background:#090b09;touch-action:none;user-select:none;-webkit-user-select:none;cursor:zoom-in}
+.photo-stage.zoomed{cursor:grab}.photo-stage.zoomed:active{cursor:grabbing}
+.photo-stage:focus-visible{outline:2px solid var(--lime);outline-offset:-2px}
+.photo-stage img{display:block;width:100%;height:100%;max-width:none;object-fit:contain;pointer-events:none;transform-origin:center;will-change:transform}
 #photo-details{min-width:0;padding:14px 16px}
 #photo-details .pick{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:650;cursor:pointer}
 #photo-details .pick input{width:20px;height:20px;margin:0;accent-color:var(--lime)}
@@ -50,7 +56,7 @@ body:has(#photo-viewer[open]){overflow:hidden}
 #photo-details .extra-logo{display:flex;align-items:center}
 #photo-details .extra-logo input{margin:0}
 @media(max-width:640px){
- .viewer-body{display:block}.photo-stage{height:clamp(150px,34dvh,320px)}
+ .viewer-body{display:block}.photo-stage{height:clamp(175px,52dvh,550px)}
 }
 .unit-estimate{display:block;color:var(--lime);font-weight:750;margin-top:.55rem;font-variant-numeric:tabular-nums}
 .pricing{padding:0 14px 12px}.pricing summary{color:var(--ink);width:fit-content;cursor:pointer;padding:6px 0;font-size:.9rem;text-decoration:underline;text-underline-offset:3px}
@@ -95,15 +101,22 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
  <section class="collection" data-tier="essential"><h3>Essential</h3><div class="grid"></div></section>
  <section class="collection" data-tier="pro"><h3>Pro</h3><div class="grid"></div></section>
 </div><p id="pickerr" class="error" role="alert"></p><div class="bar" id="quote-bar" hidden><div aria-live="polite"><strong id="total">0 garments selected</strong><strong class="total-price" id="basket-price"></strong></div><button type="button" class="cta" id="next">Review selection</button></div></section>
-<section id="details" hidden aria-labelledby="reviewTitle"><h2 id="reviewTitle" tabindex="-1">Your crew request</h2><ul class="review" id="review"></ul><p class="review-total"><strong>Estimated garment total</strong><strong id="review-price"></strong></p><p class="estimate-note">GBP per garment. Delivery, any one-off setup and prototype sampling costs will be confirmed in your quote before you order.</p><button class="ghost" type="button" id="back">Edit garments</button>
+<section id="details" hidden aria-labelledby="reviewTitle"><h2 id="reviewTitle" tabindex="-1">Your crew request</h2><ul class="review" id="review"></ul><p class="review-total"><strong>Estimated garment total</strong><strong id="review-price"></strong></p><p class="estimate-note">GBP per garment. Delivery and any additional services are confirmed in your quote before you order.</p><button class="ghost" type="button" id="back">Edit garments</button>
 <h2>Quote details</h2><form id="request"><div class="fields"><label>Contact name<input name="name" autocomplete="name" maxlength="120" required></label><label>Company or team<input name="company" autocomplete="organization" maxlength="140" required></label><label>Email for your quote<input type="email" name="email" autocomplete="email" maxlength="254" required></label><label>Delivery postcode <small>(optional)</small><input name="postcode" autocomplete="postal-code" maxlength="80"></label><label>When do you need it? <small>(optional)</small><input type="date" name="deadline"></label><label class="wide">Anything else we should know? <small>(optional)</small><textarea name="notes" placeholder="Logo placement, artwork preferences, delivery instructions or a question for NOSMO…" maxlength="2500"></textarea></label></div><label class="honey" aria-hidden="true">Website<input tabindex="-1" name="website" autocomplete="off"></label>
 <p class="error" id="status" role="alert"></p><div class="actions"><button class="cta" id="send">Send quote request</button><span class="sub">NOSMO will review quantities, availability and pricing.</span></div></form></section>
 <section id="complete" hidden><h2 id="done" tabindex="-1">Quote request received</h2><p>Your reference is</p><p class="ref" id="ref"></p><p class="sub">NOSMO will use the contact details you supplied to follow up.</p><div class="actions"><button class="ghost" type="button" id="another">Start another request</button></div></section><noscript>Enable JavaScript to select garments and submit your quote.</noscript></main>
 <dialog id="photo-viewer" aria-labelledby="photo-title">
  <div class="viewer-head"><h2 id="photo-title"></h2><button id="photo-close" type="button" aria-label="Close garment details" autofocus>×</button></div>
  <div class="viewer-body"><div class="viewer-media">
- <div class="photo-stage" id="photo-stage" role="region" aria-label="Product photo" tabindex="0"><img id="photo-large" alt=""></div>
- <div class="viewer-tools"><div class="viewer-tabs" id="photo-tabs" role="group" aria-label="Photo views"></div><button type="button" id="photo-scale" aria-label="Double image size" aria-pressed="false">2×</button></div>
+ <div class="photo-stage" id="photo-stage" role="region" aria-label="Product image" aria-describedby="photo-help" tabindex="0"><img id="photo-large" alt="" draggable="false"></div>
+ <span id="photo-help" class="sr-only">Pinch or double-tap to zoom. Drag to pan. Use plus and minus to zoom, arrow keys to pan and zero to reset.</span>
+ <div class="viewer-tools">
+  <button type="button" id="photo-prev" aria-label="Previous view">‹</button>
+  <span id="photo-position" aria-live="polite" aria-atomic="true"></span>
+  <button type="button" id="photo-next" aria-label="Next view">›</button>
+  <button type="button" id="photo-scale" aria-label="Zoom in" aria-pressed="false"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6M7 10h6" /><path class="zoom-plus" d="M10 7v6"/></svg></button>
+ </div>
+ <p id="photo-caption"></p><p role="status" id="photo-error" hidden>Image unavailable. Choose another view or <button type="button" id="photo-retry">retry</button>.</p>
  </div><div id="photo-details"></div></div>
 </dialog>
 
@@ -115,7 +128,7 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
     "group": "T-shirts",
     "hiVis": false,
     "detail": "Carbon & Lime \u00b7 Sample enquiry",
-    "image": "https://nosmotechnology.co.uk/assets/apparel/quantum-09-front.webp",
+    "image": "../quantum-09-front.webp",
     "sizes": [
       "XS",
       "S",
@@ -134,7 +147,7 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
     "group": "T-shirts",
     "hiVis": false,
     "detail": "Black",
-    "image": "https://imgproxy.fourthwall.dev/NIMquVu36iOlqlpSYMp_URCA9mLTw0DOZHLcvALfsPg/w:720/sm:1/enc/V8ZCYNV1JXgE7aGo/ge_gwl3fvdXrHZmO/pO86vbmCVsYu5jBa/SRf0W7AfRLwXwPLX/iLNF_BZ8cMBxK5ji/FRfiJVcF62nd36yn/JCiUf5fjREeTu3Z1/UvhbBfFbN43Pfkgp/kTXgDz3OQRmhfPT4/uyG8DFV1YGIeusFI/0ge0a7LZT4QMj0IF/Lt27gjtnAPyXWJN9/3fPQuuj0lEIkoWnX/FvCSqQ.webp",
+    "image": "photos/nosmo-core-tee-black/tile.webp",
     "sizes": [
       "XS",
       "S",
@@ -153,7 +166,7 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
     "group": "T-shirts",
     "hiVis": false,
     "detail": "Black",
-    "image": "https://imgproxy.fourthwall.dev/P38V6ZY6lofXUmDrDwf0RSjG2_ME_bgmHoO29uNLjl8/w:720/sm:1/enc/Co-PbCPR0XdemcuK/nCOHLk0plOvIGFhP/dLXx42y03gNAw6x7/7ffdX2ct50VcUrv1/uf1urjZhan-XcDem/FE3Eru-p2NiprRQS/h7j6GEfLPLgkKA5p/c5n1Oth8X4bRt0I-/qOhOmi_qUOjHFiCD/OyVZI5M3QFajmiXi/d4a561guS0nK_UeP/R6Wn-113cCUzlNsk/0qB1Zu3v7IG3c1Gt/aI0T1A.webp",
+    "image": "photos/worksuit-heavy-tee-black/tile.webp",
     "sizes": [
       "S",
       "M",
@@ -169,8 +182,8 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
     "name": "Dual Mesh 06",
     "group": "T-shirts",
     "hiVis": true,
-    "detail": "Hex Fade \u00b7 Two-layer mesh prototype",
-    "image": "https://nosmotechnology.co.uk/assets/apparel/dual-mesh-06-front.webp",
+    "detail": "Hex Fade \u00b7 Two-layer mesh prototype with NOSMO print",
+    "image": "../dual-mesh-06-front.webp",
     "sizes": [
       "XS",
       "S",
@@ -189,7 +202,7 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
     "group": "T-shirts",
     "hiVis": true,
     "detail": "Yellow \u00b7 Hex Fade 06 \u00b7 Compact mark \u00b7 Print approval pending",
-    "image": "https://nosmotechnology.co.uk/assets/apparel/details/leo-newport-yellow-card.webp",
+    "image": "../details/leo-newport-yellow-card.webp",
     "sizes": [
       "S",
       "M",
@@ -208,7 +221,7 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
     "group": "T-shirts",
     "hiVis": true,
     "detail": "Yellow \u00b7 Hex Fade 06 \u00b7 Compact mark \u00b7 Print approval pending",
-    "image": "https://nosmotechnology.co.uk/assets/apparel/details/hh-75113-yellow-card.webp",
+    "image": "../details/hh-75113-yellow-card.webp",
     "sizes": [
       "XS",
       "S",
@@ -226,7 +239,7 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
     "group": "T-shirts",
     "hiVis": true,
     "detail": "Yellow hi-vis tee \u00b7 Full-garment design \u00b7 Sample enquiry",
-    "image": "https://nosmotechnology.co.uk/assets/apparel/details/vector-lattice-10-card.webp",
+    "image": "../details/vector-lattice-10-card.webp",
     "sizes": [
       "XS",
       "S",
@@ -244,7 +257,7 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
     "group": "T-shirts",
     "hiVis": false,
     "detail": "Electric Yellow \u00b7 Original 06 / 06A Broken Lines",
-    "image": "https://nosmotechnology.co.uk/assets/apparel/details/awdis-jc001-yellow-card.webp",
+    "image": "../details/awdis-jc001-yellow-card.webp",
     "sizes": [
       "XS",
       "S",
@@ -260,7 +273,7 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
     "group": "T-shirts",
     "hiVis": false,
     "detail": "Jet Black",
-    "image": "https://nosmotechnology.co.uk/assets/apparel/details/awdis-jc001-black-card.webp",
+    "image": "../details/awdis-jc001-black-card.webp",
     "sizes": [
       "XS",
       "S",
@@ -279,7 +292,7 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
     "group": "Polos",
     "hiVis": true,
     "detail": "Yellow \u00b7 Hex Fade 06 \u00b7 Compact mark \u00b7 Print approval pending",
-    "image": "https://nosmotechnology.co.uk/assets/apparel/details/stonekit-84628-yellow-card.webp",
+    "image": "../details/stonekit-84628-yellow-card.webp",
     "sizes": [
       "S",
       "M",
@@ -295,7 +308,7 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
     "group": "Long sleeves",
     "hiVis": false,
     "detail": "Black",
-    "image": "https://imgproxy.fourthwall.dev/V5EOOUDs8ZTPDRnlxw5Bi6Ndn3QG2hKOI5TN3Ge2xvg/w:720/sm:1/enc/7B8BT5RSbYPhMz_q/-6hS2ikjR0h16p3e/SSiryP1ykPGBj9Di/m9AQrGTu8beFd262/ExZogX8dgcmPl1l_/ZWNpmTnTsTH7ydxL/72iop7UMIoOcZvN9/Kqjlf-bkNASMjxH7/4Ah9H_8V1NnEL2eD/2O4_pQvvL2J6gtbx/0plYZTbrlS5VkEjN/wokjYD4HryhYquGY/qyHKmk_Eh_zuur_d/vT7u0g.webp",
+    "image": "photos/nosmo-long-sleeve-black/tile.webp",
     "sizes": [
       "XS",
       "S",
@@ -311,7 +324,7 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
     "group": "Long sleeves",
     "hiVis": false,
     "detail": "Jet Black \u00b7 Compact QR",
-    "image": "https://nosmotechnology.co.uk/assets/apparel/details/awdis-jc002-black-card.webp",
+    "image": "../details/awdis-jc002-black-card.webp",
     "sizes": [
       "S",
       "M",
@@ -326,7 +339,7 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
     "group": "Hoodies",
     "hiVis": false,
     "detail": "Black",
-    "image": "https://imgproxy.fourthwall.dev/u7V0KF7fahu83XxuvKwKURlkqBkIwHPAmVVGGMcmxj8/w:720/sm:1/enc/XcGDwJ8NnVL20kD5/Nk8ak6m9Yn8f9EhB/nnZHD8vTI-Gw_5kI/9D4FdgGLuW8FZPZh/8eCpDnJzi-7EGfoB/fSOoQnhCQ_QdnfKh/-0Rrcocf5uRdLwcG/4EG3BFzkfIIxniLj/XuRXx35q-epORkXx/Z90XQLIifXZD1ub6/whKMksYnnn6E_WN3/oPxXTxUOXxvn7wu1/vqQbPbu9AhkSBkX2/ZSENeg.webp",
+    "image": "photos/nosmo-system-hoodie-black/tile.webp",
     "sizes": [
       "S",
       "M",
@@ -342,7 +355,7 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
     "group": "Hoodies",
     "hiVis": false,
     "detail": "Black",
-    "image": "https://imgproxy.fourthwall.dev/ToGyphsAep_Vtpjn9BE8NTfH5XiVjMZX0kvnSvkzR5g/w:720/sm:1/enc/-9mg92zKr1d84R-j/ovCu0AMa6IroSFA0/xGdZ-1GkraJ8mAjO/Zgc4VQY3r_GdEnnx/pSnvGXk7FdLJTD1g/Pro-mYTX7UCY0Zrs/u1c7IOIrLxHobLcn/tU1jhxhwzp5S6tmx/o4ZNcRS1RFVYs7xp/phNIqcM5ChmfIRIi/8HgiMLZ7Iswjz5BL/QhMnfibs2tWyMtze/hAGo4mG-QpcbnlZF/7OXxjg.webp",
+    "image": "photos/nosmo-zip-hoodie-black/tile.webp",
     "sizes": [
       "S",
       "M",
@@ -357,7 +370,7 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
 ]
 </script>
 <script type="module">
-import { priceQuote, rateVersion, companyLogoPence } from "./crew-prices-v1.js?rev=compact-2";
+import { priceQuote, rateVersion, companyLogoPence } from "./crew-prices-v1.js?rev=prototype-300";
 const money = pence => new Intl.NumberFormat("en-GB",{style:"currency",currency:"GBP"}).format(pence / 100);
 const models = JSON.parse(document.getElementById('catalogue').textContent);
 const standardPrice = model => priceQuote(model.id, 1).unitPence;
@@ -366,67 +379,41 @@ const $=id=>document.getElementById(id);
 const selected=new Map(), cards=new Map();
 let group='All',pendingKey='',lastBody='',busy=false;
 const el=(tag,cls,txt)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(txt)node.textContent=txt;return node};
-const galleryRevision = '?rev=type-r3';
-const revisedPrints = new Set(['leo-newport-yellow','hh-75113-yellow','stonekit-84628-yellow']);
-const photoViewer = $('photo-viewer');
-const photoStage = $('photo-stage');
-let activePhotoButton;
-function photoViews(model) {
- const source = model.image.replace(/-card\.webp$/,'.webp');
- if (model.id.startsWith('awdis-')) {
-   const base = source.slice(0,-5);
-   const views = [{name:'On garment',url:source + '?rev=compact-2'},{name:'Back artwork',url:base + '-back.svg'}];
-   if (model.id === 'awdis-jc001-yellow') views.unshift({name:'06A Broken Lines',url:source.replace('awdis-jc001-yellow.webp','tribal-06a/awdis-jc001-electric-yellow.webp') + '?rev=compact-2'});
-   if (model.id === 'awdis-jc001-yellow') views[1].name = 'Original 06';
-   return views;
- }
- if (model.id === 'vector-lattice-10') {
-   const base = source.slice(0,-5);
-   return [
-     {name:'On garment',url:source},
-     {name:'Sleeve',url:base + '-sleeve.webp'},
-     {name:'Back mark',url:base + '-back-mark.webp'}
-   ];
- }
- if (!revisedPrints.has(model.id)) return [{name:'On garment',url:source}];
- const base = source.slice(0,-5);
- return [
-   {name:'On garment',url:source + galleryRevision},
-   {name:'Front print',url:base + '-front-proof.webp' + galleryRevision},
-   {name:'Back print',url:base + '-back-proof.webp' + galleryRevision}
- ];
+import { productViews } from './product-views.js';
+import { attachPhotoZoom } from './photo-zoom.js';
+const photoViewer = $('photo-viewer'), photoStage = $('photo-stage'), large = $('photo-large');
+const resetZoom = attachPhotoZoom(photoStage, large, $('photo-scale'));
+let activePhotoButton, activeModel, viewIndex = 0;
+
+// The quote service also serves this page. Its images live on the NOSMO gallery.
+const galleryMediaURL = location.hostname.endsWith('.chatgpt.site')
+ ? new URL('https://nosmotechnology.co.uk/assets/apparel/crew/')
+ : new URL('./', location.href);
+function displayView(index) {
+ const views = productViews[activeModel.id];
+ viewIndex = (index + views.length) % views.length;
+ const view = views[viewIndex];
+ resetZoom();
+ $('photo-error').hidden = true;
+ large.alt = activeModel.name + ' · ' + view.label;
+ large.style.background = view.src.endsWith('-back.svg') ? (activeModel.id.endsWith('yellow') ? '#e6f433' : '#202122') : '';
+ large.src = new URL(view.src, galleryMediaURL).href;
+ $('photo-position').textContent = (viewIndex + 1) + ' / ' + views.length + ' · ' + view.label;
+ $('photo-caption').textContent = view.note;
 }
-function setPhotoScale(enlarged) {
- photoStage.classList.toggle('enlarged',enlarged);
- $('photo-scale').setAttribute('aria-pressed',String(enlarged));
- photoStage.scrollTo(enlarged ? (photoStage.scrollWidth-photoStage.clientWidth)/2 : 0,
-                     enlarged ? (photoStage.scrollHeight-photoStage.clientHeight)/2 : 0);
-}
-function openPhoto(model,trigger) {
+large.addEventListener('error', () => { if (large.hasAttribute('src')) $('photo-error').hidden = false; });
+$('photo-retry').onclick = () => displayView(viewIndex);
+$('photo-prev').onclick = () => displayView(viewIndex - 1);
+$('photo-next').onclick = () => displayView(viewIndex + 1);
+function openPhoto(model, trigger) {
+ activeModel = model;
  activePhotoButton = trigger;
- const c = cards.get(model.id);
  $('photo-title').textContent = model.name;
- $('photo-details').replaceChildren(c.panel);
- const tabs = $('photo-tabs');
- tabs.replaceChildren();
- for (const view of photoViews(model)) {
-   const tab = el('button','',view.name);
-   tab.type = 'button';
-   tab.onclick = () => {
-     for (const button of tabs.children) button.setAttribute('aria-pressed',String(button === tab));
-     $('photo-large').alt = model.name + ' · ' + model.detail + ' · ' + view.name;
-     $('photo-large').style.background = view.url.endsWith('.svg') ? (model.id.endsWith('yellow') ? '#e6f433' : '#202122') : '';
-     $('photo-large').src = view.url;
-     setPhotoScale(false);
-   };
-   tabs.append(tab);
- }
- tabs.hidden = tabs.children.length < 2;
+ $('photo-details').replaceChildren(cards.get(model.id).panel);
  photoViewer.showModal();
  photoViewer.querySelector('.viewer-body').scrollTop = 0;
- tabs.firstElementChild.click();
+ displayView(0);
 }
-$('photo-scale').onclick = () => setPhotoScale(!photoStage.classList.contains('enlarged'));
 $('photo-close').onclick = () => photoViewer.close();
 photoViewer.addEventListener('click',event => {
  if (event.target !== photoViewer) return;
@@ -434,7 +421,8 @@ photoViewer.addEventListener('click',event => {
  if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) photoViewer.close();
 });
 photoViewer.addEventListener('close',() => {
- $('photo-large').removeAttribute('src');
+ resetZoom();
+ large.removeAttribute('src');
  activePhotoButton?.focus({preventScroll:true});
 });
 
@@ -499,7 +487,7 @@ function showRate(id, companyLogo, quantity) {
  const c = cards.get(id), quote = priceQuote(id, quantity, companyLogo);
  const unitPrice = money(quote.unitPence);
  c.amount.textContent = unitPrice;
- c.unitPrice.textContent = unitPrice + ' estimated per garment';
+ c.unitPrice.textContent = unitPrice + (id === 'dual-mesh-06' ? ' per prototype' : ' estimated per garment');
  c.trigger.setAttribute('aria-label',c.modelLabel + ', ' + c.unitPrice.textContent + '. View garment details');
  c.parts.replaceChildren();
  for (const [label, price] of quote.parts) {
@@ -551,14 +539,10 @@ for (const m of models) {
  zoom.setAttribute('aria-controls','photo-viewer');
  // Paired photographs put the garment front in the left half of the original.
  if (m.image.endsWith('-card.webp')) zoom.dataset.frame = 'front';
- else if (m.image.startsWith('https://imgproxy.fourthwall.dev/')) zoom.dataset.frame = 'torso';
+ else if (m.image.endsWith('/tile.webp')) zoom.dataset.frame = 'torso';
  else if (m.id === 'quantum-09') zoom.dataset.frame = 'quantum';
  zoom.append(img,amount); zoom.onclick = () => openPhoto(m,zoom);
- img.src = m.image + (m.id.startsWith('awdis-') ? '?rev=compact-2' : revisedPrints.has(m.id) ? galleryRevision : '');
- if (m.image.endsWith('-card.webp') && !m.id.startsWith('awdis-')) {
-   img.srcset = m.image + ' 750w, ' + m.image.replace('-card.webp','.webp') + ' 1536w';
-   img.sizes = '(max-width: 1060px) 65vw, 670px';
- } img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
+ img.src = new URL(m.image, galleryMediaURL).href; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
  const pick = el('label','pick'), check = el('input');
  check.type = 'checkbox';
  pick.append(check,document.createTextNode('Include in crew quote'));
@@ -566,8 +550,8 @@ for (const m of models) {
  const unitPrice = el('p','unit-estimate');
  const pricing = el('details','pricing'), parts = el('ul','parts');
  pricing.append(el('summary','','Price breakdown'),parts);
- pricing.open = true;
- if (['quantum-09','dual-mesh-06','vector-lattice-10'].includes(m.id)) {
+ pricing.open = false;
+ if (['quantum-09','vector-lattice-10'].includes(m.id)) {
    pricing.append(el('p','estimate-note','Prototype budget per garment. Sample development and setup will be quoted separately.'));
  } else if (m.id === 'awdis-jc001-black') {
    pricing.append(el('p','estimate-note','The estimate uses the yellow sport tee’s base price. The black tee price still needs confirmation.'));
@@ -592,7 +576,12 @@ for (const m of models) {
  }
  edit.append(balance,linePrice); edit.hidden = true;
  const panel = el('div');
- panel.append(el('p','',m.detail),unitPrice,sizes,pick,edit,pricing,el('p','estimate-note','Delivery, setup and sample costs are quoted separately.'));
+ panel.append(el('p','',m.detail),unitPrice,sizes,pick,edit);
+ if (m.id === 'dual-mesh-06') {
+   panel.append(el('p','estimate-note','Includes one prototype with the NOSMO print. Delivery is confirmed in your quote.'));
+ } else {
+   panel.append(pricing,el('p','estimate-note','Delivery and any setup costs are confirmed in your quote.'));
+ }
  card.append(zoom);
  const tier = standardPrice(m) < 3000 ? 'essential' : 'pro';
  document.querySelector('[data-tier="' + tier + '"] .grid').append(card);
@@ -622,7 +611,7 @@ $('next').onclick = () => {
    const breakdown = el('details','pricing'), parts = el('ul','parts');
    breakdown.append(el('summary','','Unit price breakdown'),parts);
    for (const [label,pence] of quote.parts) { const row = el('li'); row.append(el('span','',label),el('span','',money(pence))); parts.append(row); }
-   name.append(breakdown);
+   if (model.id !== 'dual-mesh-06') name.append(breakdown);
    const amount = el('strong','review-amount',money(quote.linePence));
    amount.append(el('small','',units(item) + ' × ' + money(quote.unitPence)));
    line.append(name,amount); $('review').append(line);

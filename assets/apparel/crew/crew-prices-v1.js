@@ -17,7 +17,7 @@ const blank = 'Unprinted garment';
 const allowance = 'NOSMO garment allowance';
 const catalogue = {
   'quantum-09': [3000, allowance, patterned],
-  'dual-mesh-06': [4500, allowance, ['symbol','number','qr','name','frontArt','backArt']],
+  'dual-mesh-06': [30000, 'Dual Mesh 06 prototype with NOSMO print', []],
   'vector-lattice-10': [6590, 'Technical hi-vis tee allowance', ['sleeve','symbol','number','qr','name','frontArt','backArt']],
   'leo-newport-yellow': [1274, blank, small],
   'hh-75113-yellow': [6590, blank, small],
@@ -32,7 +32,7 @@ const catalogue = {
   'nosmo-zip-hoodie-black': [5060, shop, []]
 };
 export const companyLogoPence = prices.company[1];
-export const rateVersion = '2026-11-28/2';
+export const rateVersion = '2026-11-29/1';
 export function priceQuote(id, quantity, companyLogo = false) {
   const [base, label, elements] = catalogue[id];
   const keys = companyLogo ? [...elements, 'company'] : elements;

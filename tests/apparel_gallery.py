@@ -1,0 +1,170 @@
+"""Browser regression for the crew gallery. Run with Python Playwright and Chromium."""
+import json
+import mimetypes
+import os
+from pathlib import Path
+from urllib.parse import urlparse
+
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+GALLERY = "http://gallery.test/assets/apparel/crew/"
+
+
+def serve_checkout(route):
+    path = ROOT / urlparse(route.request.url).path.lstrip("/")
+    if path.is_dir():
+        path = path / "index.html"
+    if path.is_file():
+        route.fulfill(path=path, content_type=mimetypes.guess_type(path.name)[0])
+    else:
+        route.fulfill(status=404, body="Missing asset")
+
+
+def transform(page):
+    return page.locator("#photo-large").evaluate("""img => {
+      const t = new DOMMatrix(getComputedStyle(img).transform);
+      return [t.a, t.e, t.f];
+    }""")
+
+
+def check_touch(page, cdp):
+    stage = page.locator("#photo-stage")
+    box = stage.bounding_box()
+    x = round(box["x"] + box["width"] / 2)
+    y = round(box["y"] + box["height"] / 2)
+
+    def touch(kind, *points):
+        cdp.send("Input.dispatchTouchEvent", {"type": kind, "touchPoints": [
+            {"x": px, "y": py, "id": i + 1} for i, (px, py) in enumerate(points)
+        ]})
+
+    def double_tap(px, py):
+        for _ in range(2):
+            touch("touchStart", (px, py))
+            touch("touchEnd")
+
+    double_tap(x + 24, y + 20)
+    scale, dx, dy = transform(page)
+    can_pan_x, can_pan_y = stage.evaluate("""el => {
+      const im = el.querySelector('img');
+      const fit = Math.min(el.clientWidth/im.naturalWidth, el.clientHeight/im.naturalHeight);
+      return [im.naturalWidth*fit*2.5 > el.clientWidth + 1, im.naturalHeight*fit*2.5 > el.clientHeight + 1];
+    }""")
+    assert scale == 2.5
+    assert (dx < 0 if can_pan_x else dx == 0) and (dy < 0 if can_pan_y else dy == 0)
+    double_tap(x + 24, y + 20)
+    assert transform(page) == [1, 0, 0]
+    touch("touchStart", (x - 30, y), (x + 30, y))
+    scales = []
+    for gap in (38, 49, 63, 75):
+        touch("touchMove", (x - gap, y), (x + gap, y))
+        page.wait_for_function("""expected => Math.abs(new DOMMatrix(getComputedStyle(
+            document.querySelector('#photo-large')).transform).a - expected) < .01""", arg=gap / 30)
+        scales.append(transform(page)[0])
+    assert scales == sorted(scales) and len(set(scales)) == 4
+    assert abs(scales[-1] - 2.5) < .05
+    touch("touchEnd")
+    touch("touchStart", (x, y))
+    touch("touchMove", (x + 65, y + 54))
+    touch("touchEnd")
+    scale, dx, dy = transform(page)
+    assert scale > 2.4 and (dx > 0 if can_pan_x else dx == 0) and (dy > 0 if can_pan_y else dy == 0), (scale, dx, dy)
+    touch("touchStart", (x - 70, y), (x + 70, y))
+    touch("touchMove", (x - 15, y), (x + 15, y))
+    page.wait_for_function("getComputedStyle(document.querySelector('#photo-large')).transform === 'matrix(1, 0, 0, 1, 0, 0)'")
+    touch("touchCancel")
+    assert transform(page) == [1, 0, 0]
+    double_tap(x, y)
+    assert transform(page)[0] == 2.5
+
+
+def check_layout(page):
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    assert page.locator(".viewer-body").evaluate("el => el.scrollWidth <= el.clientWidth + 1")
+    for control in ("#photo-close", "#photo-next", "#photo-prev", "#photo-scale"):
+        box = page.locator(control).bounding_box()
+        assert box["width"] >= 44 and box["height"] >= 44, control
+
+
+def run(browser):
+    ctx = browser.new_context(viewport={"width": 360, "height": 800}, has_touch=True,
+                              is_mobile=True, device_scale_factor=2, service_workers="block")
+    ctx.route("**/*", serve_checkout)
+    page = ctx.new_page()
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    cdp = ctx.new_cdp_session(page)
+    page.goto(GALLERY)
+    cards = page.locator(".photo-zoom")
+    assert cards.count() == 14
+    assert page.locator(".collection h3").all_text_contents() == ["Essential", "Pro"]
+    for grid in page.locator(".grid").all():
+        assert grid.evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').length") == 3
+    total = 0
+    for trigger in cards.all():
+        trigger.click()
+        pos = page.locator("#photo-position")
+        n = int(pos.inner_text().split("/")[1].split("·")[0])
+        seen = set()
+        for index in range(n):
+            assert pos.inner_text().startswith(f"{index + 1} / {n}")
+            src = page.locator("#photo-large").evaluate("async img => { await img.decode(); return img.currentSrc; }")
+            assert src not in seen and not page.locator("#photo-error").is_visible()
+            seen.add(src)
+            page.locator("#photo-next").click()
+        assert n >= 3 and pos.inner_text().startswith("1 /")
+        page.locator("#photo-prev").click()
+        assert pos.inner_text().startswith(f"{n} /")
+        page.locator("#photo-close").click()
+        assert trigger.evaluate("el => el === document.activeElement")
+        total += n
+    print(f"{cards.count()} products and {total} distinct per-product slide URLs decoded")
+    cards.first.click()
+    page.locator("#photo-large").evaluate("img => img.decode()")
+    for width, height in [(344, 882), (360, 800), (412, 915), (768, 884), (884, 768), (882, 344)]:
+        page.set_viewport_size({"width": width, "height": height})
+        page.locator("#photo-stage").scroll_into_view_if_needed()
+        check_layout(page)
+        check_touch(page, cdp)
+        page.locator("#photo-next").click()
+        assert transform(page) == [1, 0, 0]
+        page.locator("#photo-prev").click()
+        page.locator("#photo-large").evaluate("img => img.decode()")
+        print(f"{width} × {height} pinch in/out, double tap, drag, cancel and slide reset")
+    page.locator("#photo-scale").click()
+    page.set_viewport_size({"width": 360, "height": 800})
+    check_layout(page)
+    assert transform(page)[0] > 1
+    page.locator("#photo-stage").press("0")
+    assert transform(page) == [1, 0, 0]
+    page.get_by_label("Include in crew quote").check()
+    page.locator("#photo-details input[type=number]").nth(1).fill("2")
+    page.locator("#photo-close").click()
+    assert "2 garments" in page.locator("#total").inner_text()
+    cards.first.click()
+    assert page.locator("#photo-details input[type=number]").nth(1).input_value() == "2"
+    assert transform(page) == [1, 0, 0]
+    page.keyboard.press("Escape")
+    assert not page.locator("#photo-viewer").is_visible()
+    page.locator("#next").click()
+    assert "× 2" in page.locator("#review").inner_text()
+    page.goto(GALLERY + "?model=dual-mesh-06")
+    assert page.locator("#photo-title").inner_text() == "Dual Mesh 06"
+    assert page.get_by_label("Include in crew quote").is_checked()
+    assert page.locator("#photo-details .unit-estimate").first.inner_text() == "£300.00 per prototype"
+    assert page.locator("#photo-details .pricing").count() == 0
+    page.locator("#photo-close").click()
+    page.locator("#next").click()
+    assert page.locator("#review-price").inner_text() == "£300.00"
+    assert not errors, json.dumps(errors)
+    ctx.close()
+
+
+if __name__ == "__main__":
+    with sync_playwright() as p:
+        browser = p.chromium.launch(executable_path=os.environ.get("CHROMIUM_BIN"), headless=True)
+        try:
+            run(browser)
+        finally:
+            browser.close()
