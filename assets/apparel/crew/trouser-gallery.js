@@ -189,5 +189,16 @@ export function mountTrousers(selected, updateBasket) {
   tone.onchange = use.onchange = draw;
   root.querySelector('.range-reset').onclick = () => { tone.value=''; use.value=''; draw(); };
   draw();
-  return { updateCards };
+  function openStyle(key, preferredTone = 'black') {
+    const style = styles.find(s => s.key === key);
+    if (!style) return false;
+    tone.value = ''; use.value = ''; draw();
+    const card = [...grid.children].find(c => c.dataset.style === key);
+    const variants = byStyle(key);
+    const variant = variants.find(v => v.tone === preferredTone) || variants[0];
+    if (!card || !variant) return false;
+    open(style, variant, card);
+    return true;
+  }
+  return { updateCards, openStyle };
 }
