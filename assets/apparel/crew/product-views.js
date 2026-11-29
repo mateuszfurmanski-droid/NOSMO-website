@@ -137,135 +137,135 @@ export const productViews = {
   "hh-75113-yellow": [
     {
       "label": "Front",
-      "src": "photos/hh-75113-yellow/front.webp",
+      "src": "photos/hh-75113-yellow/front.webp?rev=numeric1",
       "note": "Proposed print placement on the front of the garment."
     },
     {
       "label": "Back",
-      "src": "photos/hh-75113-yellow/back.webp",
+      "src": "photos/hh-75113-yellow/back.webp?rev=numeric1",
       "note": "Proposed print placement on the back of the same garment."
     },
     {
       "label": "Collar & chest",
-      "src": "photos/hh-75113-yellow/neck.webp",
+      "src": "photos/hh-75113-yellow/neck.webp?rev=numeric1",
       "note": "Close-up of the neckline and chest."
     },
     {
       "label": "Upper-back print",
-      "src": "photos/hh-75113-yellow/rear-mark.webp?rev=workshop3",
+      "src": "photos/hh-75113-yellow/rear-mark.webp?rev=numeric1",
       "note": "The compact upper-back identity on the garment."
     },
     {
       "label": "Sleeve & tape",
-      "src": "photos/hh-75113-yellow/tape.webp?rev=workshop3",
+      "src": "photos/hh-75113-yellow/tape.webp?rev=numeric1",
       "note": "The sleeve and its reflective band."
     }
   ],
   "stonekit-84628-yellow": [
     {
       "label": "Front",
-      "src": "photos/stonekit-84628-yellow/front.webp",
+      "src": "photos/stonekit-84628-yellow/front.webp?rev=numeric1",
       "note": "Proposed print placement on the front of the garment."
     },
     {
       "label": "Back",
-      "src": "photos/stonekit-84628-yellow/back.webp",
+      "src": "photos/stonekit-84628-yellow/back.webp?rev=numeric1",
       "note": "Proposed print placement on the back of the same garment."
     },
     {
       "label": "Collar & chest",
-      "src": "photos/stonekit-84628-yellow/neck.webp",
+      "src": "photos/stonekit-84628-yellow/neck.webp?rev=numeric1",
       "note": "Close-up of the neckline and chest."
     },
     {
       "label": "Upper-back print",
-      "src": "photos/stonekit-84628-yellow/rear-mark.webp?rev=workshop3",
+      "src": "photos/stonekit-84628-yellow/rear-mark.webp?rev=numeric1",
       "note": "The compact upper-back identity on the garment."
     },
     {
       "label": "Sleeve finish",
-      "src": "photos/stonekit-84628-yellow/tape.webp?rev=workshop3",
+      "src": "photos/stonekit-84628-yellow/tape.webp?rev=numeric1",
       "note": "The sleeve and its hem on the front view."
     }
   ],
   "leo-newport-yellow": [
     {
       "label": "Front",
-      "src": "photos/leo-newport-yellow/front.webp",
+      "src": "photos/leo-newport-yellow/front.webp?rev=numeric1",
       "note": "Proposed print placement on the front of the garment."
     },
     {
       "label": "Back",
-      "src": "photos/leo-newport-yellow/back.webp",
+      "src": "photos/leo-newport-yellow/back.webp?rev=numeric1",
       "note": "Proposed print placement on the back of the same garment."
     },
     {
       "label": "Collar & chest",
-      "src": "photos/leo-newport-yellow/neck.webp",
+      "src": "photos/leo-newport-yellow/neck.webp?rev=numeric1",
       "note": "Close-up of the neckline and chest."
     },
     {
       "label": "Upper-back print",
-      "src": "photos/leo-newport-yellow/rear-mark.webp?rev=workshop3",
+      "src": "photos/leo-newport-yellow/rear-mark.webp?rev=numeric1",
       "note": "The compact upper-back identity on the garment."
     },
     {
       "label": "Sleeve finish",
-      "src": "photos/leo-newport-yellow/tape.webp?rev=workshop3",
+      "src": "photos/leo-newport-yellow/tape.webp?rev=numeric1",
       "note": "The sleeve and its hem on the front view."
     }
   ],
   "awdis-jc001-yellow": [
     {
       "label": "Front",
-      "src": "photos/awdis-jc001-yellow/front.webp?rev=workshop3",
+      "src": "photos/awdis-jc001-yellow/front.webp?rev=numeric1",
       "note": "Front print in the workshop."
     },
     {
       "label": "Back",
-      "src": "photos/awdis-jc001-yellow/back.webp?rev=workshop3",
+      "src": "photos/awdis-jc001-yellow/back.webp?rev=numeric1",
       "note": "Back print on the same garment."
     },
     {
       "label": "Front pattern",
-      "src": "photos/awdis-jc001-yellow/pattern.webp?rev=workshop3",
+      "src": "photos/awdis-jc001-yellow/pattern.webp?rev=numeric1",
       "note": "The print on the front of the garment."
     },
     {
       "label": "Upper-back print",
-      "src": "photos/awdis-jc001-yellow/rear-mark.webp?rev=workshop3",
+      "src": "photos/awdis-jc001-yellow/rear-mark.webp?rev=numeric1",
       "note": "Detail of the upper-back identity on the garment."
     },
     {
       "label": "Back pattern",
-      "src": "photos/awdis-jc001-yellow/rear-pattern.webp?rev=workshop3",
+      "src": "photos/awdis-jc001-yellow/rear-pattern.webp?rev=numeric1",
       "note": "The print on the back of the garment."
     }
   ],
   "awdis-jc001-yellow-06a": [
     {
       "label": "Front",
-      "src": "photos/awdis-jc001-yellow-06a/front.webp?rev=workshop3",
+      "src": "photos/awdis-jc001-yellow-06a/front.webp?rev=numeric1",
       "note": "Front print in the workshop."
     },
     {
       "label": "Back",
-      "src": "photos/awdis-jc001-yellow-06a/back.webp?rev=workshop3",
+      "src": "photos/awdis-jc001-yellow-06a/back.webp?rev=numeric1",
       "note": "Back print on the same garment."
     },
     {
       "label": "Front pattern",
-      "src": "photos/awdis-jc001-yellow-06a/pattern.webp?rev=workshop3",
+      "src": "photos/awdis-jc001-yellow-06a/pattern.webp?rev=numeric1",
       "note": "The print on the front of the garment."
     },
     {
       "label": "Upper-back print",
-      "src": "photos/awdis-jc001-yellow-06a/rear-mark.webp?rev=workshop3",
+      "src": "photos/awdis-jc001-yellow-06a/rear-mark.webp?rev=numeric1",
       "note": "Detail of the upper-back identity on the garment."
     },
     {
       "label": "Back pattern",
-      "src": "photos/awdis-jc001-yellow-06a/rear-pattern.webp?rev=workshop3",
+      "src": "photos/awdis-jc001-yellow-06a/rear-pattern.webp?rev=numeric1",
       "note": "The print on the back of the garment."
     }
   ],
@@ -353,27 +353,27 @@ export const productViews = {
   "dual-mesh-06": [
     {
       "label": "Front",
-      "src": "../dual-mesh-06-front.webp",
+      "src": "../dual-mesh-06-front.webp?rev=numeric1",
       "note": "Front of the Dual Mesh concept."
     },
     {
       "label": "Chest & tape",
-      "src": "photos/dual-mesh-06/chest.webp",
+      "src": "photos/dual-mesh-06/chest.webp?rev=numeric1",
       "note": "Chest and shoulder tape from the front view."
     },
     {
       "label": "Hem pattern",
-      "src": "photos/dual-mesh-06/contour.webp",
+      "src": "photos/dual-mesh-06/contour.webp?rev=numeric1",
       "note": "Hem and contour linework from the front view."
     },
     {
       "label": "Shoulder print",
-      "src": "photos/dual-mesh-06/shoulder.webp?rev=workshop3",
+      "src": "photos/dual-mesh-06/shoulder.webp?rev=numeric1",
       "note": "Hex and contour pattern across the shoulder."
     },
     {
       "label": "Sleeve finish",
-      "src": "photos/dual-mesh-06/sleeve.webp?rev=workshop3",
+      "src": "photos/dual-mesh-06/sleeve.webp?rev=numeric1",
       "note": "Mesh pattern and sleeve finish."
     }
   ],

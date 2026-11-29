@@ -17,7 +17,7 @@ const blank = 'Unprinted garment';
 const allowance = 'NOSMO garment allowance';
 const catalogue = {
   'quantum-09': [3000, allowance, patterned],
-  'dual-mesh-06': [30000, 'Dual Mesh 06 prototype with NOSMO print', []],
+  'dual-mesh-06': [30000, 'Dual Mesh · 01 Original prototype with NOSMO print', []],
   'vector-lattice-10': [6590, 'Technical hi-vis tee allowance', ['sleeve','symbol','number','qr','name','frontArt','backArt']],
   'leo-newport-yellow': [1274, blank, small],
   'hh-75113-yellow': [6590, blank, small],

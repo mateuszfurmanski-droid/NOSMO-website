@@ -90,31 +90,36 @@ def check_layout(page):
 
 def check_print_codes(page):
     guide = (ROOT / "assets/apparel/details/t-shirt-collection.html").read_text()
-    entries = re.findall(r'<dt data-family="(\d{2})">\1 · ([^<]+)</dt>', guide)
-    families = dict(entries)
-    assert len(entries) == len(families) == len(set(families.values()))
-    assert families["07"] == "Flow Channels"
+    entries = re.findall(r'<dt data-code="(\d{2})">\1</dt><dd>([^<]+)</dd>', guide)
+    designs = dict(entries)
+    assert len(entries) == len(designs) == len(set(designs.values()))
+    expected = {"01": "Original", "05": "Broken Lines", "06": "Triangular Mesh",
+                "07": "Flow Channels", "08": "Pixel Field"}
+    assert all(designs.get(code) == name for code, name in expected.items())
+    editions = re.findall(r'data-print-code="([^"]+)".*?<h2[^>]*>([^<]+)</h2>', guide, re.S)
+    assert len(editions) == 9
+    for code, title in editions:
+        assert title.split(" · ")[0] == code + " " + designs[code]
     products = json.loads(page.locator("#catalogue").text_content())
     for product in products:
         text = product["name"] + " " + product["detail"]
         codes = re.findall(r"\b[0-9]{2}[A-Z]?\b", text)
-        if not codes:
-            assert "printCode" not in product
-            continue
-        code = product["printCode"]
-        assert set(codes) == {code} and families[code[:2]] in text
-        if len(code) > 2:
-            assert code + " · " in guide
-    for title in ("Hex Fade 06 Original Sport Tee", "Hex Fade 06A Broken Lines Sport Tee"):
+        if "printCode" in product:
+            code = product["printCode"]
+            assert re.fullmatch(r"\d{2}", code)
+            assert set(codes) == {code} and designs[code] in text
+        else:
+            assert not codes
+    for title in ("01 Original Sport Tee", "05 Broken Lines Sport Tee"):
         assert sum(product["name"] == title for product in products) == 1
 
 
 def check_separate_designs(page):
     page.goto(GALLERY + "?model=awdis-jc001-yellow")
-    assert page.locator("#photo-title").inner_text() == "Hex Fade 06 Original Sport Tee"
+    assert page.locator("#photo-title").inner_text() == "01 Original Sport Tee"
     page.locator("#photo-details input[type=number]").nth(1).fill("2")
     page.locator("#photo-close").click()
-    page.get_by_role("button", name="Hex Fade 06A Broken Lines Sport Tee ·", exact=False).click()
+    page.get_by_role("button", name="05 Broken Lines Sport Tee ·", exact=False).click()
     assert not page.get_by_label("Include in crew quote").is_checked()
     page.get_by_label("Include in crew quote").check()
     page.locator("#photo-details input[type=number]").nth(2).fill("3")
@@ -122,8 +127,8 @@ def check_separate_designs(page):
     page.locator("#next").click()
     rows = page.locator("#review li").all_text_contents()
     assert len(rows) == 2
-    assert any("06 Original" in row and "XS × 2" in row for row in rows)
-    assert any("06A Broken Lines" in row and "S × 3" in row for row in rows)
+    assert any("01 Original" in row and "XS × 2" in row for row in rows)
+    assert any("05 Broken Lines" in row and "S × 3" in row for row in rows)
     assert page.locator("#review-price").inner_text() == "£70.50"
 
 
@@ -208,13 +213,18 @@ def run(browser):
     assert "× 2" in page.locator("#review").inner_text()
     assert page.locator("#review details, #review .parts").count() == 0
     page.goto(GALLERY + "?model=dual-mesh-06")
-    assert page.locator("#photo-title").inner_text() == "Dual Mesh 06"
+    assert page.locator("#photo-title").inner_text() == "Dual Mesh · 01 Original"
     assert page.get_by_label("Include in crew quote").is_checked()
     assert page.locator("#photo-details .unit-estimate").first.inner_text() == "£300.00 per prototype"
     assert page.locator("#photo-details .pricing").count() == 0
     page.locator("#photo-close").click()
     page.locator("#next").click()
     assert page.locator("#review-price").inner_text() == "£300.00"
+    for slug in ("awdis-jc001-yellow-06a", "broken-lines-05"):
+        page.goto(GALLERY + "?model=" + slug)
+        assert page.locator("#photo-title").inner_text() == "05 Broken Lines Sport Tee"
+    page.goto(GALLERY + "?model=dual-mesh-original")
+    assert page.locator("#photo-title").inner_text() == "Dual Mesh · 01 Original"
     check_separate_designs(page)
     assert not errors, json.dumps(errors)
     ctx.close()
