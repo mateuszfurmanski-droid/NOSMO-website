@@ -21,7 +21,8 @@ const productPhotos = {
  'TRADE-FLEX': {black:'https://scruffs.com/cdn/shop/files/T54496_EN_1.jpg?v=1746689636'},
  'PRO-TRADESMAN': {black:'https://www.dewaltworkwear.co.uk/cdn/shop/products/DWC26-001-01.jpg?v=1647439333'},
  '6241': {black:'https://hultaforsgroup.bynder.com/transform/PIM_Asset/a8c2d537-f32c-4086-b924-efbd87bdd691/6241-0404-U6241-0404',grey:'https://hultaforsgroup.bynder.com/transform/PIM_Asset/adf79d1f-e51a-490b-9007-1411d037a662/6241-1804',green:'https://hultaforsgroup.bynder.com/transform/PIM_Asset/13674c2e-8374-43db-af2c-0df0ebdb2b20/6241-3904'},
- 'T501': {'orange-navy':'https://d11ak7fd9ypfb7.cloudfront.net/styles400px/T501ONR.jpg','orange-black':'https://www.iomaclothing.co.uk/cdn/shop/files/hi-vis-holster-pocket-work-trouser-or-bl.jpg?v=1741351879&width=1080'}
+ 'ATS-FLEX': {black:'https://cdn11.bigcommerce.com/s-jgbxwr3554/images/stencil/608x608/products/121390/116862/APAATSFLEX__80869.1657533818.jpg?c=1'},
+ 'T501': {'yellow-black':'https://www.iomaclothing.co.uk/cdn/shop/files/hi-vis-holster-pocket-work-trouser-yl-bl.jpg?v=1741351879&width=1080','yellow-navy':'https://www.iomaclothing.co.uk/cdn/shop/files/hi-vis-holster-pocket-work-trouser-yl-ny.jpg?v=1741351879&width=1080','orange-navy':'https://d11ak7fd9ypfb7.cloudfront.net/styles400px/T501ONR.jpg','orange-black':'https://www.iomaclothing.co.uk/cdn/shop/files/hi-vis-holster-pocket-work-trouser-or-bl.jpg?v=1741351879&width=1080'}
 };
 function picture(style,variant) {
  const k=style.key==='T501'?variant.tone+'-'+variant.trim:variant.tone;
@@ -37,7 +38,7 @@ function photoElement(style,variant) {
    img.loading='lazy'; img.decoding='async'; img.referrerPolicy='no-referrer';
    img.onload=()=>{missing.hidden=true;img.hidden=false};
    img.onerror=()=>{img.hidden=true;missing.hidden=false};
-   img.hidden=true; img.src=src; stage.prepend(img);
+   missing.hidden=true; img.src=src; stage.prepend(img);
  }
  return stage;
 }
@@ -98,6 +99,10 @@ export function mountTrousers(selected, updateBasket) {
     dialog.querySelector('h2').after(preview);
     photo.href = style.url;
     photo.textContent = style.sheet ? 'View manufacturer photo & data sheet' : 'View manufacturer photos & sizing';
+    const oldSource=dialog.querySelector('.fit-photo-source'); if(oldSource) oldSource.remove();
+    const src=picture(style,variant); const source=node('p','fit-photo-source');
+    source.textContent=src.includes('bigcommerce.com')?'Photo source: ITS (authorised retailer). Stock to be confirmed.':src.includes('iomaclothing.co.uk')?'Photo source: Ioma Workwear (retailer).':'Photo source: brand catalogue. Image-use permission requested.';
+    preview.after(source);
     variantField.replaceChildren(...list.map(v => option(v.id,v.detail)));
     variantField.value = variant.id;
     dialog.querySelector('.size-label').textContent = style.fit || 'Waist and inside leg (inches)';
@@ -159,6 +164,8 @@ export function mountTrousers(selected, updateBasket) {
     const oldPhoto=dialog.querySelector('.fit-product-photo');
     const preview=photoElement(currentStyle,activeVariant); preview.classList.add('fit-product-photo');
     if(oldPhoto) oldPhoto.replaceWith(preview);
+    const source=dialog.querySelector('.fit-photo-source');const src=picture(currentStyle,activeVariant);
+    if(source) source.textContent=src.includes('bigcommerce.com')?'Photo source: ITS (authorised retailer). Stock to be confirmed.':src.includes('iomaclothing.co.uk')?'Photo source: Ioma Workwear (retailer).':'Photo source: brand catalogue. Image-use permission requested.';
     sizeField.value = ''; status.textContent = ''; showQuantities();
   };
   form.onsubmit = e => {
