@@ -1,5 +1,5 @@
 # NOSMO WORK APPAREL — Master Standard
-Version 1.4 · 30 November 2026 · Owner decisions consolidated
+Version 1.5 · 30 November 2026 · Owner decisions consolidated
 Scope: every NOSMO apparel design, catalogue entry, supplier enquiry, quotation, order, integration and release. This is the primary policy, not a claim that any particular supplier or SKU is approved.
 
 ## Current owner decisions — 30 November 2026 (supersedes conflicting older rules)
@@ -26,6 +26,7 @@ Run this workflow continuously per SKU. Unmodified stock trousers and footwear s
 - MANDATORY: affordable, restrained NOSMO identity. No fixed model count approved.
 - PROFESSIONAL: professional technical garments with NOSMO identity where feasible. No fixed model count approved.
 - QUANTUM: approximately 50 curated design/garment/colour variants over time. Reuse verified base garments. Start with approved Quantum 09 and Triangular Mesh 06 / Dual Mesh 06 direction; do not introduce new artwork styles without owner approval.
+- Assign each footwear model to one NOSMO collection. Mandatory covers everyday work and value styles. Professional covers trade-focused models. Quantum covers distinctive designs and specialist technical models. The same collection applies to every size and colour of the model. Track manufacturer, protection class, fulfilment and sale status independently.
 - Original stock trousers, footwear and selected workwear can be offered unchanged. NOSMO decoration is optional for trousers and is not a prerequisite for stock footwear. Do not misrepresent another manufacturer's product as NOSMO-manufactured.
 - No assumption that a collection name or a design code denotes PPE certification.
 

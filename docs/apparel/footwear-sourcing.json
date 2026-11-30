@@ -96,175 +96,200 @@
       "retailBenchmarkGBP": 109,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Quantum"
     },
     {
       "model": "BAD Storm",
       "retailBenchmarkGBP": 89,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Professional"
     },
     {
       "model": "BAD Atlas",
       "retailBenchmarkGBP": 89,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Professional"
     },
     {
       "model": "BAD Cage",
       "retailBenchmarkGBP": 77,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Mandatory"
     },
     {
       "model": "BAD Flash Zip",
       "retailBenchmarkGBP": 77,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Mandatory"
     },
     {
       "model": "BAD Play Zip",
       "retailBenchmarkGBP": 77,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Mandatory"
     },
     {
       "model": "Strauss 3002 Mid",
       "retailBenchmarkGBP": 80.28,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Mandatory"
     },
     {
       "model": "Strauss Omaha Mid",
       "retailBenchmarkGBP": 89.88,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Professional"
     },
     {
       "model": "Strauss Kastra II Mid",
       "retailBenchmarkGBP": 140.28,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Quantum"
     },
     {
       "model": "Strauss Nembus High",
       "retailBenchmarkGBP": 131.88,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Quantum"
     },
     {
       "model": "Strauss Okomu Mid",
       "retailBenchmarkGBP": 130.68,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Professional"
     },
     {
       "model": "Strauss Spes II Mid",
       "retailBenchmarkGBP": 119.88,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Professional"
     },
     {
       "model": "Hard Yakka 3056",
       "retailBenchmarkGBP": 64.25,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Mandatory"
     },
     {
       "model": "Hard Yakka Fusion S7S",
       "retailBenchmarkGBP": 149.99,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Quantum"
     },
     {
       "model": "Steel Blue Parkes Zip Scuff",
       "retailBenchmarkGBP": 97.49,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Professional"
     },
     {
       "model": "Timberland PRO Iconic",
       "retailBenchmarkGBP": 129.84,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Professional"
     },
     {
       "model": "Timberland PRO Titan",
       "retailBenchmarkGBP": 138.99,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Professional"
     },
     {
       "model": "CAT Premier Waterproof",
       "retailBenchmarkGBP": 99.99,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Professional"
     },
     {
       "model": "Puma Conquest",
       "retailBenchmarkGBP": 90.2,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Professional"
     },
     {
       "model": "HAIX Airpower XR3",
       "retailBenchmarkGBP": 189.99,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Quantum"
     },
     {
       "model": "Carhartt Detroit Reflective Zip",
       "retailBenchmarkGBP": 80,
       "styleStatus": "candidate",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Professional"
     },
     {
       "model": "Puma Iconic Low",
       "retailBenchmarkGBP": 49.99,
       "styleStatus": "owner_approved_style",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Quantum"
     },
     {
       "model": "Puma Frontcourt Low",
       "retailBenchmarkGBP": 79.99,
       "styleStatus": "owner_approved_style",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Quantum"
     },
     {
       "model": "Reebok BB4500 S3",
       "retailBenchmarkGBP": 135,
       "styleStatus": "owner_approved_style",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Quantum"
     },
     {
       "model": "Reebok Speed TR",
       "retailBenchmarkGBP": 142.8,
       "styleStatus": "owner_approved_style",
       "supplyStatus": "pending",
-      "publicSale": false
+      "publicSale": false,
+      "footwearCollection": "Quantum"
     }
   ],
   "badNote": "Official UK-facing retail shipping page states dispatch from Melbourne. Retail terms restrict commercial use; separate authorised reseller arrangement and applicable GB conformity required. https://badworkwear.co.uk/pages/shipping-deliveries ; https://badworkwear.co.uk/pages/trade-terms"
