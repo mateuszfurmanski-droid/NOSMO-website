@@ -96,8 +96,7 @@ export function mountProductGallery(host) {
   return {set};
 }
 
-// Suppliers retain their original gallery when new images have no publication clearance.
-export function showSupplierLinks(host, media, source, displayed = [], isSheet = false) {
+export function showProductSources(host, media, source, isSheet = false) {
   host.replaceChildren();
   const makeLink = (href, text) => {
     const link = document.createElement('a');
@@ -107,14 +106,6 @@ export function showSupplierLinks(host, media, source, displayed = [], isSheet =
     link.textContent = text;
     return link;
   };
-  if (media.source || source) host.append(makeLink(media.source || source, isSheet && !media.source ? 'Open supplier specification ↗' : 'Open supplier product page ↗'));
-  if (media.spin) host.append(makeLink(media.spin, 'View 360° at supplier ↗'));
-  const more = [...new Set(media.photos || [])].filter(src => !displayed.includes(src));
-  if (!more.length) return;
-  const details = document.createElement('details'), summary = document.createElement('summary');
-  summary.textContent = 'View supplier photos (' + more.length + ')';
-  const list = document.createElement('div');
-  for (const [i, src] of more.entries()) list.append(makeLink(src, 'Photo ' + (i + 1) + ' ↗'));
-  details.append(summary,list);
-  host.append(details);
+  if (media.source || source) host.append(makeLink(media.source || source, isSheet && !media.source ? 'Manufacturer specification' : 'Manufacturer product page'));
+  if (media.spin) host.append(makeLink(media.spin, 'Manufacturer 360° view'));
 }
