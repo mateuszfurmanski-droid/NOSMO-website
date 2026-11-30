@@ -1,5 +1,5 @@
-# Quantum launch 01 — Carbon / Lime
-Status: development, not released for purchase. 30 November 2026.
+# Q-OUT-001 — Quantum 09 Carbon (revision 2)
+Status: development, not released for purchase. 30 November 2026. Authoritative component state: [outfit register](outfit-register.json). Previous footwear selection rejected by owner; do not reuse it in this outfit.
 Follow [Master Standard V1.1](NOSMO-STANDARD.md). This outfit is a coordinated retail selection, not a certified combined PPE ensemble.
 
 ## First coordinated outfit
@@ -7,7 +7,7 @@ Follow [Master Standard V1.1](NOSMO-STANDARD.md). This outfit is a coordinated r
 |---|---|---|---|
 | Signature top | AWDis JC001 Jet Black, NOSMO Quantum 09 | Inkthreadable DTF, front and back, up to 320 × 500 mm per side | Exact revised artwork acceptance, final editor total, sample/QR test |
 | Bottom | Snickers AllroundWork 6241-0404 Black/Black | Unmodified stock, Hultafors or approved trade reseller | Single-item terms, price, stock, direct delivery, resale and returns |
-| Footwear | Albatros Ultimate Impulse Low Black/Olive | Unmodified stock, Footsure/Gardiner candidate | Exact supplier variant code, current conformity declaration, single-pair trade terms |
+| Footwear | Not selected — new streetwear-style candidates in register | Unmodified stock | Owner style selection, then exact supplier and conformity verification |
 | Optional premium layer | MASCOT Customized 22585-608-09 Black zip fleece | MI Supplies, chest and back print | Exact print dimensions, process and commercial approval; no artwork made outside confirmed fields |
 
 Public references (retail benchmarks only, not approved NOSMO prices):
@@ -21,8 +21,8 @@ Public references (retail benchmarks only, not approved NOSMO prices):
 - [JC001 back v2](../../assets/apparel/details/print-review/quantum-09-jc001-back-qr50-v2.svg)
 - Original identity remains centred below collar: brain + N, 09, compact QR, vertical name. 1.4 mm decorative strokes, 50 mm QR trial; residual logo/QR feature and sample validation pending. No shoulder/sleeve QR. SVG is review source; supplier PNG/export and exact dimensions still to be checked.
 
-## New footwear candidates
-No custom print; shortlist only until photo/resale rights, supply and applicable documentation are established.
+## Historical footwear shortlist — rejected
+Retained for traceability only. These options are not part of Q-OUT-001 revision 2 and must not be restored without owner approval.
 | Model | Source | Positioning |
 |---|---|---|
 | Solid Gear Haze 2 Low SG80125 | [Manufacturer](https://www.solidgearfootwear.co.uk/products/safety-shoes/safety-sneakers/SG801250483) | Premium athletic BOA, CORDURA |
