@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-11-30",
+  "outfits": [
+    {
+      "id": "Q-OUT-001",
+      "revision": 2,
+      "name": "Quantum 09 — Carbon",
+      "collection": "Quantum",
+      "status": "under_verification",
+      "publicSale": false,
+      "components": [
+        {
+          "role": "top",
+          "catalogueId": "awdis-jc001-black",
+          "model": "AWDis JC001 Jet Black",
+          "designCode": "09",
+          "status": "artwork_review",
+          "front": "../../assets/apparel/details/print-review/quantum-09-jc001-front-qr50-v2.svg",
+          "back": "../../assets/apparel/details/print-review/quantum-09-jc001-back-qr50-v2.svg"
+        },
+        {
+          "role": "trousers",
+          "catalogueId": "tr-6241-black",
+          "model": "Snickers 6241-0404 Black/Black",
+          "decoration": "none",
+          "status": "trade_terms_pending"
+        },
+        {
+          "role": "layer",
+          "model": "MASCOT 22585-608-09 Black",
+          "optional": true,
+          "status": "print_fields_pending"
+        },
+        {
+          "role": "footwear",
+          "model": null,
+          "status": "owner_style_selection_pending",
+          "decoration": "none"
+        }
+      ],
+      "footwearCandidates": [
+        {
+          "model": "Puma Safety Iconic Low Black/White",
+          "reference": "https://www.safety-giant.com/collections/puma-safety-trainers/products/mens-puma-safety-iconic-low-suede-safety-shoe-black-white",
+          "status": "candidate_not_approved"
+        },
+        {
+          "model": "Puma Safety Frontcourt Low Black/White/Red",
+          "reference": "https://www.screwfix.com/c/safety-workwear/footwear/cat7720003?brand=puma&parentcolour=black&producttype=safety_trainers",
+          "status": "candidate_not_approved"
+        },
+        {
+          "model": "Reebok BB4500 S3 Black/White",
+          "status": "candidate_not_approved"
+        },
+        {
+          "model": "Reebok Speed TR IB4450 Black",
+          "status": "candidate_not_approved"
+        }
+      ],
+      "rejectedFootwear": [
+        "Albatros Ultimate Impulse Low Black/Olive",
+        "previous Solid Gear and Albatros shortlist as presented"
+      ],
+      "price": null,
+      "releaseRule": "All required components must be individually approved; no bundle checkout or assumed single parcel."
+    }
+  ],
+  "rules": {
+    "idFormat": "Q-OUT-001 / P-OUT-001 / M-OUT-001",
+    "revision": "Keep stable outfit ID; increment revision when components change; record rejected options and never silently restore them.",
+    "approval": "Candidate is not owner-approved or supplier-approved; record both separately.",
+    "publicDataOnly": true
+  }
+}
