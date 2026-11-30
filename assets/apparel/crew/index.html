@@ -635,12 +635,12 @@ const outfitMatches = {
 };
 // Public GBP starting prices verified on each Fourthwall product page, 30 November 2026.
 const retailPence = {
- 'nosmo-mandatory-09-carbon-flow-tee': 1949,
- 'nosmo-core-tee-black': 2339,
- 'worksuit-heavy-tee-black': 2885,
- 'nosmo-long-sleeve-black': 3119,
- 'nosmo-system-hoodie-black': 4679,
- 'nosmo-zip-hoodie-black': 5069
+ 'nosmo-mandatory-09-carbon-flow-tee': 1951,
+ 'nosmo-core-tee-black': 2341,
+ 'worksuit-heavy-tee-black': 2887,
+ 'nosmo-long-sleeve-black': 3121,
+ 'nosmo-system-hoodie-black': 4683,
+ 'nosmo-zip-hoodie-black': 5073
 };
 const standardPrice = model => retailPence[model.id] ?? Infinity;
 models.sort((a, b) => standardPrice(a) - standardPrice(b) || a.name.localeCompare(b.name));
@@ -781,8 +781,8 @@ function showRate(id, companyLogo, quantity) {
  const c = cards.get(id);
  if (!selected.has(id)) {
    const price = money(retailPence[id]);
-   c.amount.textContent = price;
-   c.unitPrice.textContent = 'From ' + price + ' before tax and shipping. Larger sizes may cost more.';
+   c.amount.textContent = '≈ ' + price;
+   c.unitPrice.textContent = 'Approx. ' + price + ' before tax and shipping. Fourthwall converts the price to GBP at checkout. Larger sizes may cost more.';
    c.trigger.setAttribute('aria-label', c.modelLabel + ', from ' + price + '. View garment details');
    return;
  }
