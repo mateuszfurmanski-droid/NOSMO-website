@@ -125,17 +125,18 @@ body:has(#pattern-guide[open]){overflow:hidden}
 .shop-nav .browse-menu{position:relative;top:auto;right:auto;z-index:6}.shop-nav .browse-menu[open]{padding:0;border:0;background:none;max-width:none}.shop-nav .browse-menu>summary{width:auto;min-height:44px;display:flex;gap:7px;align-items:center;padding:0 10px;border:1px solid var(--line);font-size:.85rem;font-weight:700}.shop-menu-panel{position:absolute;right:0;top:calc(100% + 6px);width:min(340px,calc(100vw - 24px));max-height:75dvh;overflow:auto;overscroll-behavior:contain;background:#20231e;border:1px solid var(--line);border-radius:7px;padding:10px;box-shadow:0 10px 35px #0009}.shop-menu-panel .range-switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;padding:0;margin:0}.shop-menu-panel .range-switch button{color:var(--ink);background:#171a16;border:1px solid var(--line);border-radius:4px;padding:9px 8px;min-height:44px;text-align:left;font-size:.83rem}.shop-menu-panel .range-switch button[aria-pressed=true]{background:var(--lime);color:#171914;border-color:var(--lime)}.shop-menu-panel #open-guide{margin-top:6px;padding:8px 4px}.shop-nav .browse-menu:not([open]) .shop-menu-panel{display:none}.collection h3{padding-right:4px}
 
 #design-studies{margin:16px 0}#design-studies h3{margin:8px 4px 10px;font-size:clamp(1.15rem,3vw,1.7rem)}.design-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.design-card{position:relative;min-width:0;display:block;background:#f2f3f2;border:0;border-radius:4px;overflow:hidden;padding:0}.design-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}.design-card:focus-visible{outline-offset:-3px}#design-study{width:min(820px,95vw);max-height:92dvh;overflow:auto;background:#151813;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:0}#design-study::backdrop{background:#060805db}#design-title{font-size:1.25rem;margin:0}#design-close{min-height:44px;min-width:44px}.design-detail{padding:12px}.design-detail img{width:100%;height:auto;display:block;margin-bottom:10px;border-radius:4px}.design-detail a{color:var(--lime)}@media(max-width:450px){.design-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.design-menu-link{display:flex;align-items:center;justify-content:space-between;min-height:44px;margin-top:8px;padding:8px 10px;border:1px solid var(--lime);border-radius:5px;color:var(--lime);font-weight:750;text-decoration:none}.design-hero-link{display:inline-flex;align-items:center;min-height:44px;margin:6px 0 0 6px;color:#fff;text-decoration:none;font-weight:750;border-color:#aeb7a9;background:#1118}</style></head><body><main>
+.design-menu-link{display:flex;align-items:center;justify-content:space-between;min-height:44px;margin-top:8px;padding:8px 10px;border:1px solid var(--lime);border-radius:5px;color:var(--lime);font-weight:750;text-decoration:none}.design-hero-link{display:inline-flex;align-items:center;min-height:44px;margin:6px 0 0 6px;color:#fff;text-decoration:none;font-weight:750;border-color:#aeb7a9;background:#1118} .verification-banner{display:flex;gap:9px;align-items:flex-start;padding:12px 10px;margin:12px 0;background:#1c211a;border:1px solid var(--line);border-radius:5px}.verification-dot{width:9px;height:9px;background:#d4ac65;border-radius:50%;flex:none;margin-top:6px}.verification-banner strong{font-size:.92rem}.verification-banner p,.verification-empty{font-size:.82rem;color:var(--mute);line-height:1.45;margin-top:4px}.verification-empty{padding:20px 10px}.partner-buy{display:block;text-decoration:none;text-align:center;margin:12px 0}.shop-hero img{object-fit:contain;object-position:right center}.shop-hero:after{background:linear-gradient(90deg,#0e100ef0,#1119 45%,#1111)}
+</style></head><body><main>
 <h1 class="sr-only">NOSMO Work Apparel</h1>
 <section id="selection" aria-labelledby="choose">
 <h2 id="choose" class="sr-only" tabindex="-1">Garment gallery</h2>
-<header class="shop-nav"><button type="button" class="shop-brand" data-range="Home" aria-pressed="true" aria-label="NOSMO Work Apparel home">NOSMO <span>WORK APPAREL</span></button><details class="browse-menu" id="browse-menu"><summary aria-label="Browse collections and pattern guide"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menu</span></summary><div class="shop-menu-panel"><nav class="range-switch" aria-label="Browse collections"><button type="button" id="browse-clothing" data-range="All" aria-pressed="false">All</button><button type="button" data-range="Mandatory" aria-pressed="false">Mandatory</button><button type="button" data-range="Professional" aria-pressed="false">Professional</button><button type="button" data-range="Quantum" aria-pressed="false">Quantum</button><button type="button" data-range="Outfits" aria-pressed="false">Outfit by Crew</button><button type="button" data-range="T-shirts" aria-pressed="false">T-shirts</button><button type="button" data-range="Polos" aria-pressed="false">Polos</button><button type="button" data-range="Long sleeves" aria-pressed="false">Long sleeves</button><button type="button" data-range="Hoodies" aria-pressed="false">Hoodies</button><button type="button" id="browse-sweatshirts" data-range="Sweatshirts" aria-pressed="false">Sweatshirts</button><button type="button" id="browse-trousers" data-range="Work trousers" aria-pressed="false">Trousers</button><button type="button" data-range="Jackets" aria-pressed="false">Jackets</button><button type="button" data-range="Vests" aria-pressed="false">Vests</button><button type="button" data-range="Footwear" aria-pressed="false">Shoes &amp; boots</button><button type="button" data-range="PPE" aria-pressed="false">PPE &amp; accessories</button><button type="button" data-range="Hi-vis" aria-pressed="false">Hi-Vis</button></nav><a class="design-menu-link" href="./designer/">Design your own <span aria-hidden="true">↗</span></a><button type="button" id="open-guide" aria-haspopup="dialog" aria-controls="pattern-guide">View the NOSMO pattern guide</button></div></details></header>
-<section id="shop-home" hidden aria-labelledby="shop-home-title"><div class="shop-hero"><img src="./joiner-trousers.webp" alt="Joiner wearing work trousers on site"><div><p class="topline">NOSMO WORK APPAREL</p><h2 id="shop-home-title">Workwear. Redesigned.</h2><p>Original NOSMO designs for working professionals. Build a complete outfit and add your company identity.</p><button class="cta" type="button" data-shop-jump="All">Explore NOSMO</button><a class="ghost design-hero-link" href="./designer/">Design your own</a></div></div><div class="nosmo-series" aria-label="NOSMO design series"><button type="button" data-shop-jump="Mandatory"><strong>Mandatory</strong><span>Essential NOSMO identity</span></button><button type="button" data-shop-jump="Professional"><strong>Professional</strong><span>Technical design for the trade</span></button><button type="button" data-shop-jump="Quantum"><strong>Quantum</strong><span>Signature graphic concepts</span></button></div><div class="home-categories" id="home-categories"></div></section><section id="outfit-range" hidden aria-labelledby="outfit-title"><h2 id="outfit-title">Complete the outfit</h2><p class="estimate-note">Select an outfit and request a combined quote. Choose trouser sizes, then review the request. Footwear and outerwear are quoted separately until supply terms are confirmed. No fixed discounts are advertised yet. Suggested combinations are not certified PPE ensembles.</p><div id="outfit-cards"></div></section><section id="trouser-range" hidden aria-labelledby="tr-title">
+<header class="shop-nav"><button type="button" class="shop-brand" data-range="Home" aria-pressed="true" aria-label="NOSMO Work Apparel home">NOSMO <span>WORK APPAREL</span></button><details class="browse-menu" id="browse-menu"><summary aria-label="Browse collections and pattern guide"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menu</span></summary><div class="shop-menu-panel"><nav class="range-switch" aria-label="Browse collections"><button type="button" id="browse-clothing" data-range="All" aria-pressed="false">All</button><button type="button" data-range="Mandatory" aria-pressed="false">Mandatory</button><button type="button" data-range="Professional" aria-pressed="false">Professional</button><button type="button" data-range="Quantum" aria-pressed="false">Quantum</button><button type="button" data-range="Outfits" aria-pressed="false">Outfit by Crew</button><button type="button" data-range="T-shirts" aria-pressed="false">T-shirts</button><button type="button" data-range="Polos" aria-pressed="false">Polos</button><button type="button" data-range="Long sleeves" aria-pressed="false">Long sleeves</button><button type="button" data-range="Hoodies" aria-pressed="false">Hoodies</button><button type="button" id="browse-sweatshirts" data-range="Sweatshirts" aria-pressed="false">Sweatshirts</button><button type="button" id="browse-trousers" data-range="Work trousers" aria-pressed="false">Trousers</button><button type="button" data-range="Jackets" aria-pressed="false">Jackets</button><button type="button" data-range="Vests" aria-pressed="false">Vests</button><button type="button" data-range="Footwear" aria-pressed="false">Shoes &amp; boots</button><button type="button" data-range="PPE" aria-pressed="false">PPE &amp; accessories</button><button type="button" data-range="Hi-vis" aria-pressed="false">Hi-Vis</button></nav><a class="design-menu-link" href="./designer/" hidden>Design your own <span aria-hidden="true">↗</span></a><button type="button" id="open-guide" hidden aria-haspopup="dialog" aria-controls="pattern-guide">View the NOSMO pattern guide</button></div></details></header>
+<section id="shop-home" hidden aria-labelledby="shop-home-title"><div class="shop-hero"><img src="./photos/nosmo-core-tee-black/front.webp?rev=quality2" alt="Existing NOSMO Core Tee"><div><p class="topline">NOSMO WORK APPAREL</p><h2 id="shop-home-title">Workwear. Redesigned.</h2><p>Original NOSMO designs for working professionals. Shop our existing made-to-order range.</p><button class="cta" type="button" data-shop-jump="All">Explore NOSMO</button><a class="ghost design-hero-link" href="./designer/" hidden>Design your own</a></div></div><div class="nosmo-series" aria-label="NOSMO design series"><button type="button" data-shop-jump="Mandatory"><strong>Mandatory</strong><span>Essential NOSMO identity</span></button><button type="button" data-shop-jump="Professional"><strong>Professional</strong><span>Technical design for the trade</span></button><button type="button" data-shop-jump="Quantum"><strong>Quantum</strong><span>Signature graphic concepts</span></button></div><div class="home-categories" id="home-categories"></div></section><section id="outfit-range" hidden aria-labelledby="outfit-title"><h2 id="outfit-title">Complete the outfit</h2><p class="estimate-note">Select an outfit and request a combined quote. Choose trouser sizes, then review the request. Footwear and outerwear are quoted separately until supply terms are confirmed. No fixed discounts are advertised yet. Suggested combinations are not certified PPE ensembles.</p><div id="outfit-cards"></div></section><section id="trouser-range" hidden aria-labelledby="tr-title">
 <header class="range-hero"><img src="./joiner-trousers.webp" alt="Joiner in charcoal holster trousers fitting a timber door frame" decoding="async"><div><h2 id="tr-title">Work trousers</h2><p>Choose a colour and fit for your UK quote. Guide prices include VAT.</p></div></header>
 <div class="range-filters"><label>Colour<select id="tr-tone"><option value="">All colours</option></select></label><label>Work style<select id="tr-use"><option value="">All styles</option></select></label><button type="button" class="range-reset">Reset filters</button></div>
 <p class="range-count" aria-live="polite"></p><div class="range-grid"></div></section>
 
-<section id="design-studies" hidden aria-labelledby="design-studies-title"><h3 id="design-studies-title">New NOSMO design concepts</h3><div class="design-grid"><button type="button" class="design-card" data-design="quantum-09-zip-carbon" aria-label="View Quantum 09 · Carbon Zip design concept"><img src="./design-lab/quantum-09-zip-carbon.svg" alt="Quantum 09 · Carbon Zip front and back vector concept" loading="lazy" decoding="async"><span class="tile-price">Quote</span><span class="tile-magnifier" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></span></button><button type="button" class="design-card" data-design="quantum-09-long-sleeve-stealth" aria-label="View Quantum 09 · Stealth Long Sleeve design concept"><img src="./design-lab/quantum-09-long-sleeve-stealth.svg" alt="Quantum 09 · Stealth Long Sleeve front and back vector concept" loading="lazy" decoding="async"><span class="tile-price">Quote</span><span class="tile-magnifier" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></span></button><button type="button" class="design-card" data-design="mesh-06-black-sport" aria-label="View Mesh 06 · Graphite Sport design concept"><img src="./design-lab/mesh-06-black-sport.svg" alt="Mesh 06 · Graphite Sport front and back vector concept" loading="lazy" decoding="async"><span class="tile-price">Quote</span><span class="tile-magnifier" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></span></button></div></section><dialog id="design-study" aria-labelledby="design-title"><div class="viewer-head"><h2 id="design-title"></h2><button type="button" class="ghost" id="design-close" aria-label="Close design concept">×</button></div><div class="design-detail"><img id="design-preview" alt=""><p id="design-description"></p><p class="estimate-note">Vector concept, not a manufactured garment. Silver-coloured print is not reflective. Exact base garment, final artwork (including the original compact QR), placement, price and production are subject to supplier confirmation. Request a quote; no payment is taken.</p><a id="design-art" href="#">View trial panel SVG</a><div class="actions"><button type="button" id="design-request" class="cta">Request this design</button></div><p id="design-status" class="error" role="alert"></p></div></dialog><div id="cards">
+<section id="design-studies" hidden aria-labelledby="design-studies-title"><h3 id="design-studies-title">New NOSMO design concepts</h3><div class="design-grid"><button type="button" class="design-card" data-design="quantum-09-zip-carbon" aria-label="View Quantum 09 · Carbon Zip design concept"><img src="./design-lab/quantum-09-zip-carbon.svg" alt="Quantum 09 · Carbon Zip front and back vector concept" loading="lazy" decoding="async"><span class="tile-price">Quote</span><span class="tile-magnifier" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></span></button><button type="button" class="design-card" data-design="quantum-09-long-sleeve-stealth" aria-label="View Quantum 09 · Stealth Long Sleeve design concept"><img src="./design-lab/quantum-09-long-sleeve-stealth.svg" alt="Quantum 09 · Stealth Long Sleeve front and back vector concept" loading="lazy" decoding="async"><span class="tile-price">Quote</span><span class="tile-magnifier" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></span></button><button type="button" class="design-card" data-design="mesh-06-black-sport" aria-label="View Mesh 06 · Graphite Sport design concept"><img src="./design-lab/mesh-06-black-sport.svg" alt="Mesh 06 · Graphite Sport front and back vector concept" loading="lazy" decoding="async"><span class="tile-price">Quote</span><span class="tile-magnifier" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></span></button></div></section><dialog id="design-study" aria-labelledby="design-title"><div class="viewer-head"><h2 id="design-title"></h2><button type="button" class="ghost" id="design-close" aria-label="Close design concept">×</button></div><div class="design-detail"><img id="design-preview" alt=""><p id="design-description"></p><p class="estimate-note">Vector concept, not a manufactured garment. Silver-coloured print is not reflective. Exact base garment, final artwork (including the original compact QR), placement, price and production are subject to supplier confirmation. Request a quote; no payment is taken.</p><a id="design-art" href="#">View trial panel SVG</a><div class="actions"><button type="button" id="design-request" class="cta">Request this design</button></div><p id="design-status" class="error" role="alert"></p></div></dialog><aside class="verification-banner" id="verification-status" aria-label="Collection availability"><span class="verification-dot" aria-hidden="true"></span><div><strong>More workwear is under verification</strong><p>Hi-vis, safety footwear, trousers, PPE, new designs and crew packs are being checked for supply, personalisation, certification where applicable, and direct delivery. Only existing ready-to-order designs are shown below.</p></div></aside><p id="verification-empty" class="verification-empty" hidden role="status"></p><div id="cards">
  <section class="collection" data-tier="mandatory"><h3>Mandatory</h3><div class="grid"></div></section>
  <section class="collection" data-tier="professional"><h3>Professional</h3><div class="grid"></div></section>
  <section class="collection" data-tier="quantum"><h3>Quantum</h3><div class="grid"></div></section>
@@ -575,7 +576,16 @@ body:has(#pattern-guide[open]){overflow:hidden}
 <script type="module">
 import { priceQuote, rateVersion, companyLogoPence } from "./crew-prices-v1.js?rev=trousers1";
 const money = pence => new Intl.NumberFormat("en-GB",{style:"currency",currency:"GBP"}).format(pence / 100);
-const models = JSON.parse(document.getElementById('catalogue').textContent);
+// Public release gate: exact artwork/SKU and an existing partner purchase route only.
+const partnerCheckout = Object.freeze({
+ 'nosmo-core-tee-black':'nosmo-core-tee-black',
+ 'worksuit-heavy-tee-black':'worksuit-heavy-tee-black',
+ 'nosmo-long-sleeve-black':'nosmo-long-sleeve-black',
+ 'nosmo-system-hoodie-black':'nosmo-system-hoodie-black',
+ 'nosmo-zip-hoodie-black':'nosmo-zip-hoodie-black'
+});
+const allModels = JSON.parse(document.getElementById('catalogue').textContent);
+const models = allModels.filter(m=>Object.hasOwn(partnerCheckout,m.id));
 const seriesOf = m => /^(quantum-09|dual-mesh-06|vector-lattice-10)$/.test(m.id) ? 'quantum' : (m.collection === 'professional' || m.collection === 'sweatshirts' || /^awdis-/.test(m.id)) ? 'professional' : 'mandatory';
 for(const m of models) m.series=seriesOf(m);
 import { styles as trouserStyles, trouserVariants, trouserById } from './trousers.js';
@@ -740,7 +750,7 @@ function showRate(id, companyLogo, quantity) {
  const byRequest = quote.unitPence === null;
  const unitPrice = byRequest ? 'Price on request' : money(quote.unitPence);
  c.amount.textContent = byRequest ? 'Quote' : unitPrice;
- c.unitPrice.textContent = byRequest ? unitPrice : unitPrice + (id === 'dual-mesh-06' ? ' per prototype' : ' estimated per garment');
+ c.unitPrice.textContent = byRequest ? unitPrice : unitPrice + ' guide price · partner checkout confirms final total';
  c.trigger.setAttribute('aria-label',c.modelLabel + ', ' + c.unitPrice.textContent + '. View garment details');
  c.linePrice.textContent = byRequest ? 'Price confirmed with your artwork.' : quantity + ' × ' + unitPrice + ' = ' + money(quote.linePence);
 }
@@ -760,6 +770,7 @@ function renderItem(id) {
 }
 function activate(id, on) {
  const c = cards.get(id);
+ if(!c || on)return; // No unconfirmed custom orders in the public storefront.
  c.check.checked = on; c.card.classList.toggle('active', on); c.edit.hidden = !on;
  c.sizes.hidden = on;
  if (on) {
@@ -815,15 +826,18 @@ $('supplier-product-close').onclick=()=>$('supplier-product').close();
 function filter(name) {
  group = name;
  const trousers = name === 'Work trousers', hi = name === 'Hi-vis', home=name==='Home', outfits=name==='Outfits';
- $('shop-home').hidden=!home;$('outfit-range').hidden=!(home||outfits);
- $('trouser-range').hidden = !(trousers || hi);
- $('cards').hidden = home || outfits || trousers || ['Footwear','PPE','Boots','Trainers','Shoes','Jackets','Vests'].includes(name);
+ $('shop-home').hidden=!home;$('outfit-range').hidden=true;
+ $('trouser-range').hidden=true;
+ $('cards').hidden=false;
+ const categoryReady=home||name==='All'||models.some(m=>m.group===name||m.series===name.toLowerCase());
+ $('verification-empty').hidden=categoryReady;
+ $('verification-empty').textContent=categoryReady?'':'This range is currently under verification. Products will appear here once fulfilment and all applicable approvals are confirmed.';
  for (const b of document.querySelectorAll('[data-range]')) b.setAttribute('aria-pressed',String(b.dataset.range===name));
  const use=$('tr-use');$('trouser-range').dataset.hiVisOnly=String(hi);use.disabled=hi;if(hi){use.value='Hi-vis';use.dispatchEvent(new Event('change'));}else if(trousers&&use.value==='Hi-vis'){use.value='';use.dispatchEvent(new Event('change'));}
- renderSupplierPreview(name);
- showDesignStudies(name);
+ $('supplier-preview').hidden=true;
+ $('design-studies').hidden=true;
  $('browse-menu').open = false;
- for (const m of models) cards.get(m.id).card.hidden = !(group === 'All' || m.group === group || m.series === group.toLowerCase() || (group === 'Hi-vis' && m.hiVis));
+ for (const m of models) cards.get(m.id).card.hidden = !(group === 'Home' || group === 'All' || m.group === group || m.series === group.toLowerCase());
  for (const section of document.querySelectorAll('.collection')) section.hidden = !section.querySelector('.card:not([hidden])');
 }
 for (const m of models) {
@@ -866,7 +880,10 @@ for (const m of models) {
  }
  edit.append(balance,linePrice); edit.hidden = true;
  const panel = el('div');
- panel.append(el('p','',m.detail),unitPrice,sizes,pick,edit);
+ panel.append(el('p','',m.detail),unitPrice,sizes);
+ const buy=el('a','cta partner-buy','Choose size & buy');
+ buy.href='https://nosmo-technology-limited-shop.fourthwall.com/en-gbp/products/'+partnerCheckout[m.id];
+ panel.append(buy,el('p','estimate-note','Existing printed design only. Checkout, production and delivery are handled by our current fulfilment partner. Final price and delivery terms are shown at checkout.'));
  if (m.supplierModel) {
    const fields = el('section','print-fields');
    const source = el('a','','Manufacturer specification');
@@ -895,7 +912,7 @@ for (const m of models) {
    }[m.id] || 'Delivery and any setup costs are confirmed in your quote.';
    panel.append(el('p','estimate-note',note));
  }
- const match = outfitMatches[m.id];
+ const match = null; // Outfit components have not passed the release gate.
  if (match) {
    const outfit = el('section','outfit-offer');
    const title = el('h3','','Complete the outfit');
@@ -926,7 +943,7 @@ for (const m of models) {
  showRate(m.id,false,1);
  check.onchange = () => activate(m.id,check.checked);
 }
-const trousersUI = mountTrousers(selected, update);
+const trousersUI = {updateCards(){},openStyle(){}}; // Pending trousers are not mounted in the public catalogue.
 function chooseRange(trousers) {
  const url = new URL(location.href);
  if (trousers) url.searchParams.set('collection','trousers');
@@ -948,9 +965,9 @@ const packs=[
  {name:'Professional Winter Pack',ids:['portwest-pw370'],trouser:'T501',tone:'yellow',extras:['Portwest UH440 Rain Traffic Jacket','Puma Airtwist Low'],description:'PW3 zip sweatshirt · PW3 hi-vis trousers · UH440 rain jacket and Puma Airtwist Low on request.'}
 ];
 function jumpTo(name){const b=[...document.querySelectorAll('[data-range]')].find(x=>x.dataset.range===name);b?.click();}
-const homeTiles=[['T-shirts','nosmo-core-tee-black'],['Hoodies','nosmo-system-hoodie-black'],['Sweatshirts','mascot-19184'],['Work trousers',null],['Hi-vis','leo-newport-yellow'],['Footwear',null],['PPE',null],['Jackets',null],['Vests',null]];
+const homeTiles=[['T-shirts','nosmo-core-tee-black'],['Hoodies','nosmo-system-hoodie-black'],['Long sleeves','nosmo-long-sleeve-black']];
 for(const [name,id] of homeTiles){const b=el('button','home-tile');b.type='button';const model=models.find(m=>m.id===id);if(model||name==='Work trousers'){const img=el('img');img.src=model?new URL(model.image,galleryMediaURL).href:'./joiner-trousers.webp';img.alt='';img.loading='lazy';b.append(img);}b.append(el('strong','',name==='Footwear'?'Shoes & boots':name==='PPE'?'PPE & accessories':name));b.onclick=()=>jumpTo(name);$('home-categories').append(b);}
-for(const pack of packs){
+for(const pack of []){ // Saved pack data is retained; public release is pending.
  const card=el('article','outfit-card'),pair=el('div','outfit-pair');
  for(const id of pack.ids){const m=models.find(x=>x.id===id);if(!m)continue;const img=el('img');img.src=new URL(m.image,galleryMediaURL).href;img.alt=m.name;img.loading='lazy';pair.append(img);}
  const style=trouserStyles.find(t=>t.key===pack.trouser);
@@ -976,15 +993,14 @@ function showDesignStudies(name){const section=$('design-studies');const visible
 const query = new URLSearchParams(location.search);
 filter(query.get('collection')==='trousers'?'Work trousers':Object.keys(rangeKeys).find(k=>rangeKeys[k]===query.get('collection'))||(query.has('model')||location.hash?'All':'Home'));
 function openLinkedGuide() {
- if (location.hash === '#pattern-guide' && !guide.open) openGuide();
+ // Pattern guide is retained for future release, not exposed to shoppers.
 }
 window.addEventListener('hashchange', openLinkedGuide);
 openLinkedGuide();
-if (query.get('collection') === 'trousers' && query.get('trouser') && !guide.open) trousersUI.openStyle?.(query.get('trouser'));
+// Pending trouser deep links show the range verification notice, never a product modal.
 const requestedModel = new URLSearchParams(location.search).get('model');
 const initial = models.find(model => model.id === requestedModel || model.slug === requestedModel)?.id;
 if (cards.has(initial) && !guide.open) {
- activate(initial,true);
  cards.get(initial).trigger.click();
 }
 update();
