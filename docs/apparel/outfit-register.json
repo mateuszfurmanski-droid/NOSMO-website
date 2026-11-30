@@ -4,7 +4,7 @@
   "outfits": [
     {
       "id": "Q-OUT-001",
-      "revision": 2,
+      "revision": 3,
       "name": "Quantum 09 — Carbon",
       "collection": "Quantum",
       "status": "under_verification",
@@ -35,7 +35,7 @@
         {
           "role": "footwear",
           "model": null,
-          "status": "owner_style_selection_pending",
+          "status": "four_style_approved_options_supply_pending",
           "decoration": "none"
         }
       ],
@@ -43,20 +43,20 @@
         {
           "model": "Puma Safety Iconic Low Black/White",
           "reference": "https://www.safety-giant.com/collections/puma-safety-trainers/products/mens-puma-safety-iconic-low-suede-safety-shoe-black-white",
-          "status": "candidate_not_approved"
+          "status": "owner_style_approved_supply_pending"
         },
         {
           "model": "Puma Safety Frontcourt Low Black/White/Red",
           "reference": "https://www.screwfix.com/c/safety-workwear/footwear/cat7720003?brand=puma&parentcolour=black&producttype=safety_trainers",
-          "status": "candidate_not_approved"
+          "status": "owner_style_approved_supply_pending"
         },
         {
           "model": "Reebok BB4500 S3 Black/White",
-          "status": "candidate_not_approved"
+          "status": "owner_style_approved_supply_pending"
         },
         {
           "model": "Reebok Speed TR IB4450 Black",
-          "status": "candidate_not_approved"
+          "status": "owner_style_approved_supply_pending"
         }
       ],
       "rejectedFootwear": [
@@ -72,5 +72,59 @@
     "revision": "Keep stable outfit ID; increment revision when components change; record rejected options and never silently restore them.",
     "approval": "Candidate is not owner-approved or supplier-approved; record both separately.",
     "publicDataOnly": true
+  },
+  "footwearRange": {
+    "sneakers": [
+      {
+        "model": "Puma Safety Iconic Low Black/White",
+        "reference": "https://www.safety-giant.com/collections/puma-safety-trainers/products/mens-puma-safety-iconic-low-suede-safety-shoe-black-white",
+        "status": "owner_style_approved_supply_pending"
+      },
+      {
+        "model": "Puma Safety Frontcourt Low Black/White/Red",
+        "reference": "https://www.screwfix.com/c/safety-workwear/footwear/cat7720003?brand=puma&parentcolour=black&producttype=safety_trainers",
+        "status": "owner_style_approved_supply_pending"
+      },
+      {
+        "model": "Reebok BB4500 S3 Black/White",
+        "status": "owner_style_approved_supply_pending"
+      },
+      {
+        "model": "Reebok Speed TR IB4450 Black",
+        "status": "owner_style_approved_supply_pending"
+      }
+    ],
+    "boots": [
+      {
+        "model": "BAD Signature Zip Side",
+        "reference": "https://badworkwear.co.uk/products/bad-signature-zip-side-safety-work-boots",
+        "status": "candidate_uk_conformity_pending"
+      },
+      {
+        "model": "BAD Storm Zip Side",
+        "reference": "https://badworkwear.co.uk/collections/work-boots-for-men-women",
+        "status": "candidate_uk_conformity_pending"
+      },
+      {
+        "model": "Strauss 3002 Mid Black",
+        "sku": "93186",
+        "reference": "https://www.strauss.com/uk/en/safety-shoes-s3/s3-safety-boots-strauss-3002-mid-1302210-93186-1.html",
+        "status": "candidate_trade_pending"
+      },
+      {
+        "model": "Strauss Omaha Mid Carobbrown",
+        "sku": "93867",
+        "reference": "https://www.strauss.com/uk/en/safety-shoes-s3/s3-safety-boots-e-s-omaha-mid-1302190-93867-1572.html",
+        "status": "candidate_trade_pending"
+      },
+      {
+        "model": "Timberland PRO Iconic",
+        "status": "candidate_exact_variant_trade_pending"
+      },
+      {
+        "model": "Timberland PRO Titan 6 inch",
+        "status": "candidate_exact_variant_trade_pending"
+      }
+    ]
   }
 }
