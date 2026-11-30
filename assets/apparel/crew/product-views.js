@@ -3,167 +3,167 @@ export const productViews = {
   {
     "label": "Front",
     "src": "photos/mandatory-09-carbon-flow/1.webp",
-    "note": "Fourthwall product mock-up \u00b7 Black"
+    "note": "Fourthwall product mock-up · Black"
   },
   {
     "label": "Back",
     "src": "photos/mandatory-09-carbon-flow/4.webp",
-    "note": "Fourthwall product mock-up \u00b7 Black"
+    "note": "Fourthwall product mock-up · Black"
   },
   {
     "label": "Front flat lay",
     "src": "photos/mandatory-09-carbon-flow/5.webp",
-    "note": "Fourthwall product mock-up \u00b7 Black"
+    "note": "Fourthwall product mock-up · Black"
   },
   {
     "label": "Back flat lay",
     "src": "photos/mandatory-09-carbon-flow/6.webp",
-    "note": "Fourthwall product mock-up \u00b7 Black"
+    "note": "Fourthwall product mock-up · Black"
   },
   {
     "label": "Side view",
     "src": "photos/mandatory-09-carbon-flow/2.webp",
-    "note": "Fourthwall product mock-up \u00b7 Black"
+    "note": "Fourthwall product mock-up · Black"
   },
   {
     "label": "Opposite side",
     "src": "photos/mandatory-09-carbon-flow/3.webp",
-    "note": "Fourthwall product mock-up \u00b7 Black"
+    "note": "Fourthwall product mock-up · Black"
   }
 ],
   "nosmo-core-tee-black": [
     {
       "label": "Front",
       "src": "photos/nosmo-core-tee-black/front.webp",
-      "note": "Front view on the workshop model."
+      "note": "Original Fourthwall listing photograph · Black."
     },
     {
       "label": "Chest print",
       "src": "photos/nosmo-core-tee-black/chest.webp",
-      "note": "The chest print on the same garment."
+      "note": "Close-up from the Fourthwall listing photograph."
     },
     {
       "label": "Neckline",
       "src": "photos/nosmo-core-tee-black/neckline.webp?rev=workshop3",
-      "note": "Detail from the front photograph."
+      "note": "Close-up from the Fourthwall listing photograph."
     },
     {
       "label": "Sleeve finish",
       "src": "photos/nosmo-core-tee-black/finish.webp?rev=workshop3",
-      "note": "Detail from the front photograph."
+      "note": "Close-up from the Fourthwall listing photograph."
     },
     {
       "label": "Hem",
       "src": "photos/nosmo-core-tee-black/hem.webp?rev=workshop3",
-      "note": "Detail from the front photograph."
+      "note": "Close-up from the Fourthwall listing photograph."
     }
   ],
   "worksuit-heavy-tee-black": [
     {
       "label": "Front",
       "src": "photos/worksuit-heavy-tee-black/front.webp",
-      "note": "Front view on the workshop model."
+      "note": "Original Fourthwall listing photograph · Black."
     },
     {
       "label": "Chest print",
       "src": "photos/worksuit-heavy-tee-black/chest.webp",
-      "note": "The chest print on the same garment."
+      "note": "Close-up from the Fourthwall listing photograph."
     },
     {
       "label": "Neckline",
       "src": "photos/worksuit-heavy-tee-black/neckline.webp?rev=workshop3",
-      "note": "Detail from the front photograph."
+      "note": "Close-up from the Fourthwall listing photograph."
     },
     {
       "label": "Sleeve finish",
       "src": "photos/worksuit-heavy-tee-black/finish.webp?rev=workshop3",
-      "note": "Detail from the front photograph."
+      "note": "Close-up from the Fourthwall listing photograph."
     },
     {
       "label": "Hem",
       "src": "photos/worksuit-heavy-tee-black/hem.webp?rev=workshop3",
-      "note": "Detail from the front photograph."
+      "note": "Close-up from the Fourthwall listing photograph."
     }
   ],
   "nosmo-long-sleeve-black": [
     {
       "label": "Front",
       "src": "photos/nosmo-long-sleeve-black/front.webp",
-      "note": "Front view on the workshop model."
+      "note": "Original Fourthwall listing photograph · Black."
     },
     {
       "label": "Chest print",
       "src": "photos/nosmo-long-sleeve-black/chest.webp",
-      "note": "The chest print on the same garment."
+      "note": "Close-up from the Fourthwall listing photograph."
     },
     {
       "label": "Neckline",
       "src": "photos/nosmo-long-sleeve-black/neckline.webp?rev=workshop3",
-      "note": "Detail from the front photograph."
+      "note": "Close-up from the Fourthwall listing photograph."
     },
     {
       "label": "Cuff",
       "src": "photos/nosmo-long-sleeve-black/finish.webp?rev=workshop3",
-      "note": "Detail from the front photograph."
+      "note": "Close-up from the Fourthwall listing photograph."
     },
     {
       "label": "Hem",
       "src": "photos/nosmo-long-sleeve-black/hem.webp?rev=workshop3",
-      "note": "Detail from the front photograph."
+      "note": "Close-up from the Fourthwall listing photograph."
     }
   ],
   "nosmo-system-hoodie-black": [
     {
       "label": "Front",
       "src": "photos/nosmo-system-hoodie-black/front.webp",
-      "note": "Front view on the workshop model."
+      "note": "Original Fourthwall listing photograph · Black."
     },
     {
       "label": "Chest print",
       "src": "photos/nosmo-system-hoodie-black/chest.webp",
-      "note": "The chest print on the same garment."
+      "note": "Close-up from the Fourthwall listing photograph."
     },
     {
       "label": "Hood & drawcords",
       "src": "photos/nosmo-system-hoodie-black/neckline.webp?rev=workshop3",
-      "note": "Detail from the front photograph."
+      "note": "Close-up from the Fourthwall listing photograph."
     },
     {
       "label": "Ribbed cuff",
       "src": "photos/nosmo-system-hoodie-black/finish.webp?rev=workshop3",
-      "note": "Detail from the front photograph."
+      "note": "Close-up from the Fourthwall listing photograph."
     },
     {
       "label": "Kangaroo pocket",
       "src": "photos/nosmo-system-hoodie-black/hem.webp?rev=workshop3",
-      "note": "Detail from the front photograph."
+      "note": "Close-up from the Fourthwall listing photograph."
     }
   ],
   "nosmo-zip-hoodie-black": [
     {
       "label": "Front",
       "src": "photos/nosmo-zip-hoodie-black/front.webp",
-      "note": "Front view on the workshop model."
+      "note": "Original Fourthwall listing photograph · Black."
     },
     {
       "label": "Chest print",
       "src": "photos/nosmo-zip-hoodie-black/chest.webp",
-      "note": "The chest print on the same garment."
+      "note": "Close-up from the Fourthwall listing photograph."
     },
     {
       "label": "Hood & drawcords",
       "src": "photos/nosmo-zip-hoodie-black/neckline.webp?rev=workshop3",
-      "note": "Detail from the front photograph."
+      "note": "Close-up from the Fourthwall listing photograph."
     },
     {
       "label": "Front zip",
       "src": "photos/nosmo-zip-hoodie-black/finish.webp?rev=workshop3",
-      "note": "Detail from the front photograph."
+      "note": "Close-up from the Fourthwall listing photograph."
     },
     {
       "label": "Pocket & hem",
       "src": "photos/nosmo-zip-hoodie-black/hem.webp?rev=workshop3",
-      "note": "Detail from the front photograph."
+      "note": "Close-up from the Fourthwall listing photograph."
     }
   ],
   "hh-75113-yellow": [

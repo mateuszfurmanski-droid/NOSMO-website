@@ -1,5 +1,5 @@
 # NOSMO WORK APPAREL — Master Standard
-Version 1.5 · 30 November 2026 · Owner decisions consolidated
+Version 1.6 · 30 November 2026 · Owner decisions consolidated
 Scope: every NOSMO apparel design, catalogue entry, supplier enquiry, quotation, order, integration and release. This is the primary policy, not a claim that any particular supplier or SKU is approved.
 
 ## Current owner decisions — 30 November 2026 (supersedes conflicting older rules)
@@ -28,6 +28,7 @@ Run this workflow continuously per SKU. Unmodified stock trousers and footwear s
 - QUANTUM: approximately 50 curated design/garment/colour variants over time. Reuse verified base garments. Start with approved Quantum 09 and Triangular Mesh 06 / Dual Mesh 06 direction; do not introduce new artwork styles without owner approval.
 - Assign each footwear model to one NOSMO collection. Mandatory covers everyday work and value styles. Professional covers trade-focused models. Quantum covers distinctive designs and specialist technical models. The same collection applies to every size and colour of the model. Track manufacturer, protection class, fulfilment and sale status independently.
 - Original stock trousers, footwear and selected workwear can be offered unchanged. NOSMO decoration is optional for trousers and is not a prerequisite for stock footwear. Do not misrepresent another manufacturer's product as NOSMO-manufactured.
+- Supplier dispatch update, 30 November 2026 (owner): Strauss can send one item directly to the UK customer. Confirm variant stock, the NOSMO price and delivery charge before accepting payment. BAD does not dispatch single items; retain its models in the sourcing register and exclude them from the active shop.
 - No assumption that a collection name or a design code denotes PPE certification.
 
 ## 2. Immutable identity and placement — mandatory
@@ -82,7 +83,7 @@ Use these statuses consistently, as an operational convention:
 - READY TO ORDER: exact garment/artwork, price, supply, applicable conformity and actual checkout route verified. Mark only this route available for purchase.
 - Show only customer-appropriate statuses; do not use query parameters as private access control. Internal commercial records, customer data and credentials belong in a private system, not GitHub Pages.
 - One public NOSMO storefront at https://nosmotechnology.co.uk/assets/apparel/crew/. Fourthwall is a temporary existing purchase/fulfilment route, not a second permanent NOSMO storefront. Do not disable an active route until a tested replacement exists.
-- Hide category lists under a compact menu. Image-first gallery, three columns on wider displays, responsive smaller screens, unified neutral studio backgrounds. Price badge top right; small magnifier. No clutter or long text under photos. Details after click. Aim for 3–5 genuine useful views including details, with pinch/double-tap zoom and colour swatches that change the correct photo. Clearly label concepts; no invented product photographs.
+- Hide category lists under a compact menu. Image-first gallery, three columns on wider displays, responsive smaller screens, unified neutral studio backgrounds. Price badge top right; small magnifier. No clutter or long text under photos. Details after click. Use at least five genuine useful views for every product, including footwear and each selected trouser colour, with arrows, thumbnails, swipe, pinch/double-tap zoom and colour swatches that change the correct gallery. Label detail crops accurately. Show the available views while missing or unlicensed photos are sourced. Clearly label concepts; no invented product photographs.
 - Preserve Outfit by Crew internal multi-item size/quantity controls and optional company branding only where verified. Offer coordinated outfits; do not claim an outfit is a certified PPE ensemble. No unverified discount or pricing.
 - Design Studio is part of the same shop; use only approved garment-specific print zones, keep customer graphics inside them, preserve NOSMO identity on branded templates, show preview/export status honestly. No live automatic ordering until the backend and supplier integration are ready.
 

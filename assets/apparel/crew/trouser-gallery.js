@@ -1,5 +1,8 @@
 import { colours, styles, trouserVariants } from './trousers.js';
 
+import {mountProductGallery, showSupplierLinks} from './product-gallery.js';
+import {trouserMedia} from './supplier-media.js';
+
 const money = n => new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP'}).format(n / 100);
 const node = (tag, name, value) => {
   const el = document.createElement(tag);
@@ -28,22 +31,25 @@ function picture(style,variant) {
  const k=style.key==='T501'?variant.tone+'-'+variant.trim:variant.tone;
  return productPhotos[style.key]?.[k] || '';
 }
+function pictureSources(style,variant,src) {
+ const key=style.key+':'+variant.tone+(style.key==='T501'?'-'+variant.trim:'');
+ const codes={'yellow-black':'YBR','yellow-navy':'YNR','orange-black':'OBR','orange-navy':'ONR'};
+ const code=style.key==='T501'?codes[variant.tone+'-'+variant.trim]:null;
+ return [src, ...(code?['https://d11ak7fd9ypfb7.cloudfront.net/styles1100px/T501'+code+'.jpg','https://d11ak7fd9ypfb7.cloudfront.net/styles400px/T501'+code+'.jpg']:[]), ...({
+ 'TRJ334:black':[reg('2c/17/1d/61/611d172cb8571d59b1710e9c/TRJ334_800_mqn_front_1.png').replace('/file/public_files/','/thumb/public_files/')],
+ 'TRJ500:black':[reg('d6/16/1d/61/611d16d6b8571d59b1710df7/TRJ500_800_mqn_front_1.png').replace('/file/public_files/','/thumb/public_files/')]
+ }[key]||[]), ...(src.includes('files.plytix.com')?[src.replace('/file/public_files/','/thumb/public_files/')]:[])];
+}
 export function photoElement(style,variant,eager=false) {
  const stage=node('span','tr-photo');
  const missing=node('span','tr-photo-missing','Photo temporarily unavailable');
- const src=picture(style,variant);
+ const src=trouserMedia[variant.id]?.display?.[0] || picture(style,variant);
  stage.append(missing);
  if(!src)return stage;
  const img=node('img');img.alt=style.brand+' '+style.name+' — '+variant.detail;
  // Never hide a lazy image with display:none: the browser may defer it forever.
  img.loading=eager?'eager':'lazy';img.decoding='async';img.referrerPolicy='no-referrer';img.style.opacity='0';
- const key=style.key+':'+variant.tone+(style.key==='T501'?'-'+variant.trim:'');
- const codes={'yellow-black':'YBR','yellow-navy':'YNR','orange-black':'OBR','orange-navy':'ONR'};
- const code=style.key==='T501'?codes[variant.tone+'-'+variant.trim]:null;
- const candidates=[src, ...(code?['https://d11ak7fd9ypfb7.cloudfront.net/styles1100px/T501'+code+'.jpg','https://d11ak7fd9ypfb7.cloudfront.net/styles400px/T501'+code+'.jpg']:[]), ...({
- 'TRJ334:black':[reg('2c/17/1d/61/611d172cb8571d59b1710e9c/TRJ334_800_mqn_front_1.png').replace('/file/public_files/','/thumb/public_files/')],
- 'TRJ500:black':[reg('d6/16/1d/61/611d16d6b8571d59b1710df7/TRJ500_800_mqn_front_1.png').replace('/file/public_files/','/thumb/public_files/')]
- }[key]||[]), ...(src.includes('files.plytix.com')?[src.replace('/file/public_files/','/thumb/public_files/')]:[])];
+ const candidates=pictureSources(style,variant,src);
  let index=0,timer;
  const next=()=>{clearTimeout(timer);if(index>=candidates.length){img.style.opacity='0';missing.hidden=false;missing.textContent='Photo temporarily unavailable';return;}img.src=candidates[index++];if(eager)timer=setTimeout(next,6500);};
  img.onload=()=>{clearTimeout(timer);if(img.naturalWidth){img.style.opacity='1';missing.hidden=true;}};
@@ -64,6 +70,15 @@ export function mountTrousers(selected, updateBasket) {
   const sizeField = form.elements.fit, amountField = form.elements.amount;
   const status = dialog.querySelector('.tr-status'), lines = dialog.querySelector('.fit-lines');
   let currentStyle, trigger, activeVariant;
+  const gallery = mountProductGallery(dialog.querySelector('#trouser-photos'));
+  function showPhotos(style, variant) {
+    const media = trouserMedia[variant.id] || {};
+    const views = (media.display || []).map(src => ({src,label:variant.detail}));
+    const fallback = picture(style,variant);
+    if (fallback && !views.some(view => view.src === fallback)) views.push({src:fallback,label:variant.detail,fallbacks:pictureSources(style,variant,fallback).slice(1)});
+    gallery.set(style.brand + ' ' + style.name,views);
+    showSupplierLinks(dialog.querySelector('.supplier-gallery-links'), media, style.url, views.map(view => view.src), style.sheet);
+  }
   const chosenColours = new Map(), cardControls = new WeakMap();
 
   for (const [id,[label]] of Object.entries(colours)) tone.add(option(id,label));
@@ -103,12 +118,7 @@ export function mountTrousers(selected, updateBasket) {
     dialog.querySelector('.fit-brand').textContent = style.brand + ' · ' + style.key;
     dialog.querySelector('.fit-description').textContent = style.description;
     dialog.querySelector('.fit-price').textContent = money(style.price) + ' estimated per pair, incl. VAT';
-    const photo = dialog.querySelector('.brand-gallery');
-    const oldPhoto=dialog.querySelector('.fit-product-photo'); if(oldPhoto) oldPhoto.remove();
-    const preview=photoElement(style,variant,true); preview.classList.add('fit-product-photo');
-    dialog.querySelector('h2').after(preview);
-    photo.hidden=true;
-    const oldSource=dialog.querySelector('.fit-photo-source'); if(oldSource) oldSource.remove();
+    showPhotos(style,variant);
     variantField.replaceChildren(...list.map(v => option(v.id,v.detail)));
     variantField.value = variant.id;
     dialog.querySelector('.size-label').textContent = style.fit || 'Waist and inside leg (inches)';
@@ -116,6 +126,7 @@ export function mountTrousers(selected, updateBasket) {
     sizeField.value = ''; amountField.value = '1'; status.textContent = '';
     showQuantities();
     dialog.showModal();
+    dialog.querySelector('.viewer-body').scrollTop = 0;
   }
 
   function draw() {
@@ -189,10 +200,8 @@ export function mountTrousers(selected, updateBasket) {
     activeVariant = byStyle(currentStyle.key).find(v => v.id === variantField.value);
     const card = trigger?.closest('.tr-card');
     if (card && (!tone.value || tone.value === activeVariant.tone)) cardControls.get(card)?.selectColour(activeVariant);
-    const oldPhoto=dialog.querySelector('.fit-product-photo');
-    const preview=photoElement(currentStyle,activeVariant,true); preview.classList.add('fit-product-photo');
-    if(oldPhoto) oldPhoto.replaceWith(preview);
-        sizeField.value = ''; status.textContent = ''; showQuantities();
+    showPhotos(currentStyle,activeVariant);
+    sizeField.value = ''; status.textContent = ''; showQuantities();
   };
   form.onsubmit = e => {
     e.preventDefault();
