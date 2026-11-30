@@ -1,5 +1,5 @@
 # NOSMO WORK APPAREL — Master Standard
-Version 1.2 · 30 November 2026 · Owner decisions consolidated
+Version 1.3 · 30 November 2026 · Owner decisions consolidated
 Scope: every NOSMO apparel design, catalogue entry, supplier enquiry, quotation, order, integration and release. This is the primary policy, not a claim that any particular supplier or SKU is approved.
 
 ## 0. Mandatory product-to-shop workflow (owner instruction)
@@ -80,6 +80,10 @@ Use these statuses consistently, as an operational convention:
 
 
 - Maintain all coordinated outfits in the [outfit register](outfit-register.json) with stable IDs, component revisions, owner style decisions, supplier approval status and release blockers. Never silently restore rejected footwear or other components. Only publish a bundle after its required components pass the release gates.
+
+
+- Reviews across every category: store a rating from 1–5, number of reviews, exact SKU/variant or documented rating scope, source name and URL, and verification date. Label external retailer/manufacturer reviews as external; never present them as NOSMO customer reviews. Display a compact star score and count on image tiles when verified, with the source in product details. For missing/unverified ratings show “Reviews not yet verified” in details, not zero or invented stars. Do not merge ratings across unrelated variants or fabricate review totals. Update stale ratings when possible; collect NOSMO reviews independently from actual customers.
+- Owner-approved candidates without confirmed commercial terms must be complete draft records with stable IDs, source references, image status, ratings where supported and release blockers; selling price remains null. Drafts must not enter the public catalogue or checkout. Keep work on a non-production branch or private admin system; a public GitHub branch is not a private access-control boundary.
 
 ## 8. Integration and data protection
 - Use the existing order system, not a duplicate storefront or database. Map supplier SKU/variant, approved artwork ID/revision and position; keep a persistent NOSMO order reference.
