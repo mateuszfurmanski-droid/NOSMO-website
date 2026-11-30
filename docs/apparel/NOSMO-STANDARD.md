@@ -1,6 +1,18 @@
 # NOSMO WORK APPAREL — Master Standard
-Version 1.0 · 30 November 2026 · Owner decisions consolidated
+Version 1.1 · 30 November 2026 · Owner decisions consolidated
 Scope: every NOSMO apparel design, catalogue entry, supplier enquiry, quotation, order, integration and release. This is the primary policy, not a claim that any particular supplier or SKU is approved.
+
+## 0. Mandatory product-to-shop workflow (owner instruction)
+
+Follow this sequence for each new NOSMO-branded product; do not stop at research or repeat a plan.
+
+1. FIND: select a real, attractive garment from an identifiable supplier; capture exact SKU, colours, sizes and original product reference.
+2. CHECK PRINT LOCATIONS: identify actual decoration positions and dimensions, method, minimum detail/spacing and restrictions for that specific garment. Use the supplier's own documentation and configurator.
+3. CONFIRM BY EMAIL: request written confirmation of these details, feasibility, single-piece or prototype terms, full costs, stock, delivery directly to customers, invoicing, returns, image/resale rights and applicable finished-product conformity. Keep the reply/evidence reference in the private supplier record. A sent enquiry or generic website statement is not a confirmed answer.
+4. DESIGN: as soon as the confirmed print constraints permit, make the actual NOSMO design using the immutable original artwork and fixed upper-back identity, not a speculative garment mock-up. Save source vector and supplier-required print files, make accurate previews, send the exact artwork revision for final supplier approval and check the required sample. Do not wait for unrelated suppliers or products before progressing a confirmed candidate.
+5. PUBLISH: once the exact design and relevant commercial/compliance conditions are confirmed, add the product to the existing NOSMO shop with real images, sizes, price and the correct purchase/quote route. Verify the public deployment. If anything essential is missing, keep the design in development, show the general verification status and identify the specific blocker; do not enable unconfirmed purchases.
+
+Run this workflow continuously per SKU. Unmodified stock trousers and footwear skip the decoration/design steps, not supply, price and applicable conformity checks. No purchase, deposit or paid sample is implied by supplier enquiries.
 
 ## 1. Brand and collection strategy
 - NOSMO is a distinctive clothing brand first, not a generic reseller catalogue. Prioritise NOSMO-personalised garments and coherent outfits. Curate rather than maximise catalogue size.
