@@ -65,3 +65,7 @@ export const trouserVariants = styles.flatMap(style => style.colours.map(([tone,
   price:style.price, tone, trim, sizes:[], printCode:'', acceptsLogoEnquiry:Boolean(style.logoEnquiry)
 })));
 export const trouserById = new Map(trouserVariants.map(v => [v.id, v]));
+
+// Add only approved, orderable single-pair retail offers. Each deliveredPence is
+// the customer total for the stated variant including print, VAT and delivery.
+export const printedOffers = [];

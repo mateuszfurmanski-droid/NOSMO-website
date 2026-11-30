@@ -35,5 +35,6 @@
 .mini-swatches{gap:2px;padding:0 5px 5px}
 @media(min-width:581px){.range-grid{gap:4px}}
 
-.tr-logo-filter,.fit-branding{display:flex;align-items:center;gap:.6rem;min-height:44px;cursor:pointer}.fit-branding[hidden]{display:none}.fit-branding input,.tr-logo-filter input{width:1.1rem;height:1.1rem;accent-color:var(--lime)}
 .tr-stock-summary{display:flex;align-items:baseline;justify-content:space-between;gap:.4rem;padding:.65rem .5rem;color:var(--mute);font-size:.8rem;border-bottom:1px solid var(--line)}.tr-stock-summary strong{color:var(--ink);white-space:nowrap}.tr-card:has(.tr-stock-summary){align-self:start}
+
+.tr-retail{padding:1rem 0}.tr-retail h3,.tr-print-card h4{margin:0 0 .35rem}.tr-retail p{margin:.35rem 0;color:var(--mute)}.tr-stock-catalogue>summary{padding:.85rem 0;font-weight:700;cursor:pointer;border-top:1px solid var(--line)}.tr-retail [data-print-offers]{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:.5rem}.tr-print-card{padding:.75rem;border:1px solid var(--line)}.tr-print-card strong{font-size:1.2rem}
