@@ -126,6 +126,7 @@ body:has(#pattern-guide[open]){overflow:hidden}
 
 #design-studies{margin:16px 0}#design-studies h3{margin:8px 4px 10px;font-size:clamp(1.15rem,3vw,1.7rem)}.design-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.design-card{position:relative;min-width:0;display:block;background:#f2f3f2;border:0;border-radius:4px;overflow:hidden;padding:0}.design-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}.design-card:focus-visible{outline-offset:-3px}#design-study{width:min(820px,95vw);max-height:92dvh;overflow:auto;background:#151813;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:0}#design-study::backdrop{background:#060805db}#design-title{font-size:1.25rem;margin:0}#design-close{min-height:44px;min-width:44px}.design-detail{padding:12px}.design-detail img{width:100%;height:auto;display:block;margin-bottom:10px;border-radius:4px}.design-detail a{color:var(--lime)}@media(max-width:450px){.design-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .design-menu-link{display:flex;align-items:center;justify-content:space-between;min-height:44px;margin-top:8px;padding:8px 10px;border:1px solid var(--lime);border-radius:5px;color:var(--lime);font-weight:750;text-decoration:none}.design-hero-link{display:inline-flex;align-items:center;min-height:44px;margin:6px 0 0 6px;color:#fff;text-decoration:none;font-weight:750;border-color:#aeb7a9;background:#1118} .verification-banner{display:flex;gap:9px;align-items:flex-start;padding:12px 10px;margin:12px 0;background:#1c211a;border:1px solid var(--line);border-radius:5px}.verification-dot{width:9px;height:9px;background:#d4ac65;border-radius:50%;flex:none;margin-top:6px}.verification-banner strong{font-size:.92rem}.verification-banner p,.verification-empty{font-size:.82rem;color:var(--mute);line-height:1.45;margin-top:4px}.verification-empty{padding:20px 10px}.partner-buy{display:block;text-decoration:none;text-align:center;margin:12px 0}.shop-hero img{object-fit:contain;object-position:right center}.shop-hero:after{background:linear-gradient(90deg,#0e100ef0,#1119 45%,#1111)}
+.photo-zoom .base-review{position:absolute;bottom:.45rem;left:.45rem;padding:.2rem .4rem;border-radius:4px;background:rgba(15,19,18,.88);color:#fff;font:600 .67rem/1.25 system-ui;pointer-events:none}
 </style></head><body><main>
 <h1 class="sr-only">NOSMO Work Apparel</h1>
 <section id="selection" aria-labelledby="choose">
@@ -607,6 +608,14 @@ const partnerCheckout = Object.freeze({
  'nosmo-zip-hoodie-black':'nosmo-zip-hoodie-black'
 });
 const verifiedPartnerBase = {"nosmo-mandatory-09-carbon-flow-tee":{"base":"Bella+Canvas 3001","sizes":"XS–5XL","fabric":"100% Airlume combed and ring-spun cotton · 4.2 oz"},"nosmo-core-tee-black":{"base":"Bella+Canvas 3001","sizes":"XS–5XL","fabric":"100% cotton · 4.2 oz"},"worksuit-heavy-tee-black":{"base":"Comfort Colors 1717","sizes":"S–4XL","fabric":"100% ring-spun cotton · 6.1 oz"},"nosmo-long-sleeve-black":{"base":"Bella+Canvas 3501","sizes":"XS–2XL","fabric":"100% combed ring-spun cotton · 4.2 oz"},"nosmo-system-hoodie-black":{"base":"Cotton Heritage M2580","sizes":"S–3XL","fabric":"65% cotton / 35% polyester · 8.5 oz"},"nosmo-zip-hoodie-black":{"base":"Gildan 18600","sizes":"S–5XL","fabric":"50% cotton / 50% polyester · 8 oz"}};
+// Fourthwall catalogue reviews of the base garment across colours, checked 30 November 2026.
+const baseReviews = {
+ 'Bella+Canvas 3001': [4.65, 256, 'bella-canvas-unisex-supersoft-t-shirt-dtg'],
+ 'Comfort Colors 1717': [4.66, 261, 'comfort-colors-garment-dyed-heavyweight-t-shirt-dtg'],
+ 'Bella+Canvas 3501': [4.6, 10, 'bellacanvas-supersoft-long-sleeve-t-shirt'],
+ 'Cotton Heritage M2580': [4.62, 136, 'cotton-heritage-unisex-premium-hoodie-dtg'],
+ 'Gildan 18600': [4.41, 22, 'gildan-unisex-heavy-blend-zip-hoodie-dtg']
+};
 const allModels = JSON.parse(document.getElementById('catalogue').textContent);
 const models = allModels.filter(m=>Object.hasOwn(partnerCheckout,m.id));
 const seriesOf = m => /^(quantum-09|dual-mesh-06|vector-lattice-10)$/.test(m.id) ? 'quantum' : (m.collection === 'professional' || m.collection === 'sweatshirts' || /^awdis-/.test(m.id)) ? 'professional' : 'mandatory';
@@ -924,6 +933,16 @@ for (const m of models) {
  edit.append(balance,linePrice); edit.hidden = true;
  const panel = el('div');
  panel.append(el('p','',m.detail),unitPrice,sizes);const baseInfo=verifiedPartnerBase[m.id];if(baseInfo)panel.append(el('p','estimate-note',baseInfo.base+' · '+baseInfo.fabric+' · supplier size guide '+baseInfo.sizes+' · non-PPE.'));
+ const review = baseReviews[baseInfo?.base];
+ if (review) {
+   const [score, count, source] = review;
+   zoom.append(el('span','base-review', 'Base ★ ' + score + ' (' + count + ')'));
+   const link = el('a','', 'Fourthwall garment reviews');
+   link.href = 'https://products.fourthwall.com/' + source;
+   const note = el('p','estimate-note',baseInfo.base + ' base garment · ' + score + '/5 from ' + count + ' catalogue reviews across colours. Checked 30 Nov 2026. ');
+   note.append(link);
+   panel.append(note);
+ }
  const buy=el('a','cta partner-buy','Choose size & buy');
  buy.href='https://nosmo-technology-limited-shop.fourthwall.com/en-gbp/products/'+partnerCheckout[m.id];
  panel.append(buy,el('p','estimate-note','Existing printed design only. Checkout, production and delivery are handled by our current fulfilment partner. Final price and delivery terms are shown at checkout.'));
