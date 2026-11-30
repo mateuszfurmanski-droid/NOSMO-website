@@ -269,6 +269,14 @@
       "styleStatus": "owner_approved_style",
       "supplyStatus": "pending",
       "publicSale": false,
+      "footwearCollection": "Professional"
+    },
+    {
+      "model": "Puma Airtwist Low",
+      "retailBenchmarkGBP": 100.99,
+      "styleStatus": "owner_approved_style",
+      "supplyStatus": "pending",
+      "publicSale": false,
       "footwearCollection": "Quantum"
     },
     {
