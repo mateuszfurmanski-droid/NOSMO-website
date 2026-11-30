@@ -39,7 +39,7 @@ export const styles = [
     url:'https://www.snickersworkwear.co.uk/products/trousers/work-trousers/62410404', colours:[['grey','Grey / Black','black'],black,['green','Forest Green / Black','black']]},
   {key:'T803', brand:'Portwest', name:'KX3 Flexi Joggers', purpose:'Work joggers', price:5159,
     description:'Slim work joggers with an elasticated waist and cargo storage.', fit:'Letter size', example:'M',
-    logoEnquiry:'The supplier offers left-thigh embroidery on a single pair.',
+    logoEnquiry:'A left-thigh NOSMO print is under review; method, dimensions and repeat single-pair fulfilment are awaiting confirmation.',
     url:'https://kingstonbranding.co.uk/product/portwest-kx3-flexi-joggers-t803/', colours:[black,['grey','Metal Grey']]},
   {key:'1459-1845', brand:'Blåkläder', name:'Service Trousers Stretch', purpose:'Service & installation', price:9456,
     description:'Lightweight service trousers with articulated knees, stretch at the seat and a zipped leg pocket.', fit:'UK waist and length', example:'34R',
@@ -56,7 +56,7 @@ export const styles = [
     url:'https://www.misupplies.co.uk/products/77441-chelsea-evolution-construction-trouser77441?variant=52862593335639', colours:[navy]},
   {key:'6251', brand:'Snickers Workwear', name:'AllroundWork 6251 Loose Fit', purpose:'Holster & trade', price:12000,
     description:'Loose-fit stretch work trousers with holster pockets for tools and fixings.',
-    logoEnquiry:'The supplier offers left-thigh embroidery on a single pair.',
+    logoEnquiry:'A left-thigh NOSMO print is under review; method, dimensions and repeat single-pair fulfilment are awaiting confirmation.',
     url:'https://kingstonbranding.co.uk/product/snickers-6251-allroundwork-stretch-loose-fit-work-trousers-holster-pockets/', colours:[['black','Black / Black','black'],['grey','Grey / Black','black'],['navy','Navy / Black','black']]}
 ].sort((a, b) => a.price - b.price);
 export const trouserVariants = styles.flatMap(style => style.colours.map(([tone, label, trim]) => ({
