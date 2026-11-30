@@ -1,5 +1,5 @@
 # NOSMO WORK APPAREL — Master Standard
-Version 1.1 · 30 November 2026 · Owner decisions consolidated
+Version 1.2 · 30 November 2026 · Owner decisions consolidated
 Scope: every NOSMO apparel design, catalogue entry, supplier enquiry, quotation, order, integration and release. This is the primary policy, not a claim that any particular supplier or SKU is approved.
 
 ## 0. Mandatory product-to-shop workflow (owner instruction)
@@ -77,6 +77,9 @@ Use these statuses consistently, as an operational convention:
 - Hide category lists under a compact menu. Image-first gallery, three columns on wider displays, responsive smaller screens, unified neutral studio backgrounds. Price badge top right; small magnifier. No clutter or long text under photos. Details after click. Aim for 3–5 genuine useful views including details, with pinch/double-tap zoom and colour swatches that change the correct photo. Clearly label concepts; no invented product photographs.
 - Preserve Outfit by Crew internal multi-item size/quantity controls and optional company branding only where verified. Offer coordinated outfits; do not claim an outfit is a certified PPE ensemble. No unverified discount or pricing.
 - Design Studio is part of the same shop; use only approved garment-specific print zones, keep customer graphics inside them, preserve NOSMO identity on branded templates, show preview/export status honestly. No live automatic ordering until the backend and supplier integration are ready.
+
+
+- Maintain all coordinated outfits in the [outfit register](outfit-register.json) with stable IDs, component revisions, owner style decisions, supplier approval status and release blockers. Never silently restore rejected footwear or other components. Only publish a bundle after its required components pass the release gates.
 
 ## 8. Integration and data protection
 - Use the existing order system, not a duplicate storefront or database. Map supplier SKU/variant, approved artwork ID/revision and position; keep a persistent NOSMO order reference.
