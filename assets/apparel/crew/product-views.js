@@ -1,36 +1,42 @@
 export const productViews = {
   "nosmo-mandatory-09-carbon-flow-tee": [
-  {
-    "label": "Front",
-    "src": "photos/mandatory-09-carbon-flow/1.webp",
-    "note": "Fourthwall product mock-up · Black"
-  },
-  {
-    "label": "Back",
-    "src": "photos/mandatory-09-carbon-flow/4.webp",
-    "note": "Fourthwall product mock-up · Black"
-  },
-  {
-    "label": "Front flat lay",
-    "src": "photos/mandatory-09-carbon-flow/5.webp",
-    "note": "Fourthwall product mock-up · Black"
-  },
-  {
-    "label": "Back flat lay",
-    "src": "photos/mandatory-09-carbon-flow/6.webp",
-    "note": "Fourthwall product mock-up · Black"
-  },
-  {
-    "label": "Side view",
-    "src": "photos/mandatory-09-carbon-flow/2.webp",
-    "note": "Fourthwall product mock-up · Black"
-  },
-  {
-    "label": "Opposite side",
-    "src": "photos/mandatory-09-carbon-flow/3.webp",
-    "note": "Fourthwall product mock-up · Black"
-  }
-],
+    {
+      "label": "On a worker",
+      "src": "photos/mandatory-09-carbon-flow/campaign.webp",
+      "note": "AI-assisted styling visualisation. Supplier views show the garment and print placement."
+    },
+    {
+      "label": "Front",
+      "src": "photos/mandatory-09-carbon-flow/1.webp",
+      "note": "Fourthwall product mock-up · Black"
+    },
+    {
+      "label": "Back",
+      "src": "photos/mandatory-09-carbon-flow/4.webp",
+      "note": "Fourthwall product mock-up · Black"
+    },
+    {
+      "label": "Front flat lay",
+      "src": "photos/mandatory-09-carbon-flow/5.webp",
+      "note": "Fourthwall product mock-up · Black"
+    },
+    {
+      "label": "Back flat lay",
+      "src": "photos/mandatory-09-carbon-flow/6.webp",
+      "note": "Fourthwall product mock-up · Black"
+    },
+    {
+      "label": "Side view",
+      "src": "photos/mandatory-09-carbon-flow/2.webp",
+      "note": "Fourthwall product mock-up · Black"
+    },
+    {
+      "label": "Opposite side",
+      "src": "photos/mandatory-09-carbon-flow/3.webp",
+      "note": "Fourthwall product mock-up · Black"
+    }
+  ],
+
   "nosmo-core-tee-black": [
     {
       "label": "Front",

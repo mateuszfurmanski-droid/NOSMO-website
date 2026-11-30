@@ -1,0 +1,2032 @@
+{
+  "Puma Frontcourt Low": {
+    "source_product_url": "https://puma-safety.com/products/puma-safety-frontcourt-low-sicherheitsschuh-s3l-esd",
+    "variant": "black / white / red",
+    "limitations": [],
+    "original_image_urls": [
+      "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/640200_FRONTCOURT_BLK-WHT-RED_LOW_single02_WEB_7e924378-192a-4d03-832b-3ed912dac5fa.jpg?v=1770202523",
+      "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/640200_FRONTCOURT_BLK-WHT-RED_LOW_sole_d8baf2eb-326c-405b-a726-12c599c22572.jpg?v=1770202522",
+      "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/640200_FRONTCOURT_BLK-WHT-RED_LOW_left_WEB_81c0497a-94ad-4600-92d2-cc71f999da60.jpg?v=1770202523"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/puma-frontcourt-low.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/640200_FRONTCOURT_BLK-WHT-RED_LOW_single02_WEB_7e924378-192a-4d03-832b-3ed912dac5fa.jpg?v=1770202523",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/640200_FRONTCOURT_BLK-WHT-RED_LOW_single02_WEB_7e924378-192a-4d03-832b-3ed912dac5fa.jpg?v=1770202523",
+        "width": 1400,
+        "height": 1120,
+        "bytes": 105744,
+        "format": "WEBP",
+        "sha256": "8f044e63842541d37caf7e4aa6a09edfd0eaba12d68311b90237cf7a384a48d9",
+        "source_file": {
+          "width": 1920,
+          "height": 1536,
+          "bytes": 206044,
+          "format": "WEBP",
+          "sha256": "69c534ea0f28f5f782a80df6d5b702d7df9a77775157f14d01b23bcbcb85312e"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/puma-frontcourt-low-2.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/640200_FRONTCOURT_BLK-WHT-RED_LOW_sole_d8baf2eb-326c-405b-a726-12c599c22572.jpg?v=1770202522",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/640200_FRONTCOURT_BLK-WHT-RED_LOW_sole_d8baf2eb-326c-405b-a726-12c599c22572.jpg?v=1770202522",
+        "width": 1400,
+        "height": 1120,
+        "bytes": 67622,
+        "format": "WEBP",
+        "sha256": "c0f23d7bb11976fb4d48b2805fd9bff3e7e1f47097190eacdbf6460968a00a8b",
+        "source_file": {
+          "width": 1920,
+          "height": 1536,
+          "bytes": 123154,
+          "format": "WEBP",
+          "sha256": "ef8d19fef9d8315daaaf873635bbd3d66c0f7a92e55896a89dd38461916069cf"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/puma-frontcourt-low-3.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/640200_FRONTCOURT_BLK-WHT-RED_LOW_left_WEB_81c0497a-94ad-4600-92d2-cc71f999da60.jpg?v=1770202523",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/640200_FRONTCOURT_BLK-WHT-RED_LOW_left_WEB_81c0497a-94ad-4600-92d2-cc71f999da60.jpg?v=1770202523",
+        "width": 1400,
+        "height": 1120,
+        "bytes": 100688,
+        "format": "WEBP",
+        "sha256": "ccd9b41c00c4a7ea2cd34e96ffe98e70ceded5978f7491429d88e190b0312111",
+        "source_file": {
+          "width": 1920,
+          "height": 1536,
+          "bytes": 195828,
+          "format": "WEBP",
+          "sha256": "0ae86f37ad5161f354f5409e55dd1de5ff0ebafd03f313e6f137f97b065c59c7"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/puma-frontcourt-low.webp",
+    "original_image_url": "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/640200_FRONTCOURT_BLK-WHT-RED_LOW_single02_WEB_7e924378-192a-4d03-832b-3ed912dac5fa.jpg?v=1770202523",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "Puma Elevate Knit Black Low": {
+    "source_product_url": "https://puma-safety.com/products/puma-safety-elevate-knit-low-sicherheitsschuh-s1ps-esd",
+    "variant": "black",
+    "limitations": [],
+    "original_image_urls": [
+      "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/643160_ELEVATE_KNIT_BLACK_LOW_202_list_WEB_1133b635-53ec-4387-ba71-87925d7b7e48.jpg?v=1770202701",
+      "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/643160_ELEVATE_KNIT_BLACK_LOW_202_sole.jpg?v=1770202702",
+      "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/643160_ELEVATE_KNIT_BLACK_LOW_202_left_WEB_7bc1702e-2ac8-4405-b749-3c1162c4cb8d.jpg?v=1770202702"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/puma-elevate-knit-black-low.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/643160_ELEVATE_KNIT_BLACK_LOW_202_list_WEB_1133b635-53ec-4387-ba71-87925d7b7e48.jpg?v=1770202701",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/643160_ELEVATE_KNIT_BLACK_LOW_202_list_WEB_1133b635-53ec-4387-ba71-87925d7b7e48.jpg?v=1770202701",
+        "width": 1400,
+        "height": 1120,
+        "bytes": 103708,
+        "format": "WEBP",
+        "sha256": "270b005b8c98136b21cbe465ef96f585dafbabc3074c0f61c8b017dfd8fb2e51",
+        "source_file": {
+          "width": 1920,
+          "height": 1536,
+          "bytes": 167498,
+          "format": "WEBP",
+          "sha256": "3091b01bfc51b2ead55491eb5d01330096fdd15a1ca172b77bddec7485b5f369"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/puma-elevate-knit-black-low-2.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/643160_ELEVATE_KNIT_BLACK_LOW_202_sole.jpg?v=1770202702",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/643160_ELEVATE_KNIT_BLACK_LOW_202_sole.jpg?v=1770202702",
+        "width": 1400,
+        "height": 1120,
+        "bytes": 44312,
+        "format": "WEBP",
+        "sha256": "6fcadb3cd07d0205577240f76fe9009e2b571645ea2040e1854c2c7b6c276a32",
+        "source_file": {
+          "width": 1920,
+          "height": 1536,
+          "bytes": 74902,
+          "format": "WEBP",
+          "sha256": "54dfc48ed1b130e98b4b29eed6868a17085e445feb63bf8393f7f19c7fc53cb3"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/puma-elevate-knit-black-low-3.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/643160_ELEVATE_KNIT_BLACK_LOW_202_left_WEB_7bc1702e-2ac8-4405-b749-3c1162c4cb8d.jpg?v=1770202702",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/643160_ELEVATE_KNIT_BLACK_LOW_202_left_WEB_7bc1702e-2ac8-4405-b749-3c1162c4cb8d.jpg?v=1770202702",
+        "width": 1400,
+        "height": 1120,
+        "bytes": 102074,
+        "format": "WEBP",
+        "sha256": "e19abc345380684a5bf4971bb8e04b31725d44b421b016f96ef503703a1553be",
+        "source_file": {
+          "width": 1920,
+          "height": 1536,
+          "bytes": 165880,
+          "format": "WEBP",
+          "sha256": "30c1a75d55336a7ab5e5a00521c37458a31f054b3e963b4077bb0f23e97433ab"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/puma-elevate-knit-black-low.webp",
+    "original_image_url": "https://cdn.shopify.com/s/files/1/0943/0486/2537/files/643160_ELEVATE_KNIT_BLACK_LOW_202_list_WEB_1133b635-53ec-4387-ba71-87925d7b7e48.jpg?v=1770202701",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "Albatros Ultimate Impulse Low": {
+    "source_product_url": "https://albatroswork.com/products/albatros-ultimate-impulse-low-sicherheitsschuh-s1p-esd",
+    "variant": "black / white",
+    "limitations": [],
+    "original_image_urls": [
+      "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/646720_ULTIMATE_IMPULSE_BLACK_LOW_200_left.jpg?v=1770910158",
+      "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/646720_ULTIMATE_IMPULSE_BLACK_LOW_200_sole.jpg?v=1770910158",
+      "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/646720_ULTIMATE_IMPULSE_BLACK_LOW_200_pair.jpg?v=1770910158"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/albatros-ultimate-impulse-low.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/646720_ULTIMATE_IMPULSE_BLACK_LOW_200_left.jpg?v=1770910158",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/646720_ULTIMATE_IMPULSE_BLACK_LOW_200_left.jpg?v=1770910158",
+        "width": 1400,
+        "height": 1120,
+        "bytes": 105900,
+        "format": "WEBP",
+        "sha256": "d518fda8cd3f3cb369d64abb293f897cb38a13eae39908c2ccafec58ca994f26",
+        "source_file": {
+          "width": 1920,
+          "height": 1536,
+          "bytes": 176656,
+          "format": "WEBP",
+          "sha256": "47b6c3ec4c08a05fc33a1f1619061136bfc9344241965f3d850642855cbce111"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/albatros-ultimate-impulse-low-2.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/646720_ULTIMATE_IMPULSE_BLACK_LOW_200_sole.jpg?v=1770910158",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/646720_ULTIMATE_IMPULSE_BLACK_LOW_200_sole.jpg?v=1770910158",
+        "width": 1400,
+        "height": 1120,
+        "bytes": 70976,
+        "format": "WEBP",
+        "sha256": "bcce50a054ebeda1998c75b1de0ec1f32a72a47b58df62224ca4de74eb2ffa36",
+        "source_file": {
+          "width": 1920,
+          "height": 1536,
+          "bytes": 125124,
+          "format": "WEBP",
+          "sha256": "7e6a7bffa82aa8640c7debec26a9665183c3801e5cc38dcb48918116335720bd"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/albatros-ultimate-impulse-low-3.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/646720_ULTIMATE_IMPULSE_BLACK_LOW_200_pair.jpg?v=1770910158",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/646720_ULTIMATE_IMPULSE_BLACK_LOW_200_pair.jpg?v=1770910158",
+        "width": 1400,
+        "height": 1120,
+        "bytes": 115266,
+        "format": "WEBP",
+        "sha256": "0581a7b1aabc9037ace7c2da75034adbfd1f4f9b95c580f7980ff8815611f9b6",
+        "source_file": {
+          "width": 1920,
+          "height": 1536,
+          "bytes": 194920,
+          "format": "WEBP",
+          "sha256": "95a67c280763a7752ab2a23debbdf4fd7314f5cdbe3a546e69a0e915704fe39c"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/albatros-ultimate-impulse-low.webp",
+    "original_image_url": "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/646720_ULTIMATE_IMPULSE_BLACK_LOW_200_left.jpg?v=1770910158",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "Albatros Levitate Low": {
+    "source_product_url": "https://albatroswork.com/products/albatros-levitate-grey-low-sicherheitsschuh-s1ps",
+    "variant": "grey",
+    "limitations": [],
+    "original_image_urls": [
+      "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/647220_LEVITATE_GREY_LOW_single02.jpg?v=1770910186",
+      "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/647220_LEVITATE_GREY_LOW_sole.jpg?v=1770910186",
+      "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/647220_LEVITATE_GREY_LOW_pair.jpg?v=1770910186"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/albatros-levitate-low.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/647220_LEVITATE_GREY_LOW_single02.jpg?v=1770910186",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/647220_LEVITATE_GREY_LOW_single02.jpg?v=1770910186",
+        "width": 1400,
+        "height": 1120,
+        "bytes": 112792,
+        "format": "WEBP",
+        "sha256": "898bdeda54a3c763dd2b83ac01dc45a8208fa8d2a5c8a3e8f40ca2985f9f56dd",
+        "source_file": {
+          "width": 1920,
+          "height": 1536,
+          "bytes": 194016,
+          "format": "WEBP",
+          "sha256": "48723c99778d7c814889203b75b089172b4d3309e5a596a222da19d0b9a9f386"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/albatros-levitate-low-2.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/647220_LEVITATE_GREY_LOW_sole.jpg?v=1770910186",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/647220_LEVITATE_GREY_LOW_sole.jpg?v=1770910186",
+        "width": 1400,
+        "height": 1120,
+        "bytes": 88830,
+        "format": "WEBP",
+        "sha256": "6cd815da6814561b4e3498ae37849a633f9681cb5af46d58145e9fc40ab74df6",
+        "source_file": {
+          "width": 1920,
+          "height": 1536,
+          "bytes": 154302,
+          "format": "WEBP",
+          "sha256": "9daa36ebbff671edb58916b7a14e399c2878b760838e2f53994bd68c55751c56"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/albatros-levitate-low-3.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/647220_LEVITATE_GREY_LOW_pair.jpg?v=1770910186",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/647220_LEVITATE_GREY_LOW_pair.jpg?v=1770910186",
+        "width": 1400,
+        "height": 1120,
+        "bytes": 120974,
+        "format": "WEBP",
+        "sha256": "a7aac5d9bab1700f44a4ca05f0f1c63b2248020e3ad0290437a55eeb28f5ed11",
+        "source_file": {
+          "width": 1920,
+          "height": 1536,
+          "bytes": 213608,
+          "format": "WEBP",
+          "sha256": "100ef4efebbd70f86e171ad5ffb93006ab91e0db3b55e70c77d9cf42c2a4785b"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/albatros-levitate-low.webp",
+    "original_image_url": "https://cdn.shopify.com/s/files/1/0912/2660/3903/files/647220_LEVITATE_GREY_LOW_single02.jpg?v=1770910186",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "BAD Atlas": {
+    "source_product_url": "https://badworkwear.co.uk/products/bad-atlas-zip-side-safety-work-boots",
+    "variant": "black",
+    "limitations": [],
+    "original_image_urls": [
+      "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-atlas-zip-side-safety-work-boots-2582933.jpg?v=1794988121",
+      "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-atlas-zip-side-safety-work-boots-2606167.jpg?v=1794988121",
+      "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-atlas-zip-side-safety-work-boots-2219889.jpg?v=1794988121"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/bad-atlas.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-atlas-zip-side-safety-work-boots-2582933.jpg?v=1794988121",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-atlas-zip-side-safety-work-boots-2582933.jpg?v=1794988121",
+        "width": 1119,
+        "height": 1400,
+        "bytes": 63440,
+        "format": "WEBP",
+        "sha256": "4ef44184c6d938d697b6b0ef004dd55edbd21ac401e053355037101b84b5c92b",
+        "source_file": {
+          "width": 1264,
+          "height": 1582,
+          "bytes": 88352,
+          "format": "WEBP",
+          "sha256": "25bcb87773814a1b772867de725c17a9527ae393e94a672bc6f5974e9a370b37"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/bad-atlas-2.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-atlas-zip-side-safety-work-boots-2606167.jpg?v=1794988121",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-atlas-zip-side-safety-work-boots-2606167.jpg?v=1794988121",
+        "width": 1119,
+        "height": 1400,
+        "bytes": 66744,
+        "format": "WEBP",
+        "sha256": "5abd53f817373af9c40a0c9d7637e41ef413878b4d55fd577ef4225ff5a6071d",
+        "source_file": {
+          "width": 1264,
+          "height": 1582,
+          "bytes": 91466,
+          "format": "WEBP",
+          "sha256": "07a5e07bcd04fa474664e58323624984ed838e960abaf07220a71257277da12b"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/bad-atlas-3.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-atlas-zip-side-safety-work-boots-2219889.jpg?v=1794988121",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-atlas-zip-side-safety-work-boots-2219889.jpg?v=1794988121",
+        "width": 1119,
+        "height": 1400,
+        "bytes": 53220,
+        "format": "WEBP",
+        "sha256": "2a5d048df170c4fe76695c5b40c58d8671de5c66a2c87a8f28e171d9b1f28ee5",
+        "source_file": {
+          "width": 1264,
+          "height": 1582,
+          "bytes": 78156,
+          "format": "WEBP",
+          "sha256": "2442869b4bd0fca821940cc69c0126108263b055ea7f5086838baf6e62eb1534"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/bad-atlas.webp",
+    "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-atlas-zip-side-safety-work-boots-2582933.jpg?v=1794988121",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "BAD Cage": {
+    "source_product_url": "https://badworkwear.co.uk/products/bad-cage-zip-side-safety-work-boots",
+    "variant": "wheat",
+    "limitations": [
+      "Zip-side boot/high-top: existing Trainers category needs correction."
+    ],
+    "original_image_urls": [
+      "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-cage-zip-side-safety-work-boots-227093.jpg?v=1750381447",
+      "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-cage-zip-side-safety-work-boots-809355.jpg?v=1750381448",
+      "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-cage-zip-side-safety-work-boots-795874.jpg?v=1750381448"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/bad-cage.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-cage-zip-side-safety-work-boots-227093.jpg?v=1750381447",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-cage-zip-side-safety-work-boots-227093.jpg?v=1750381447",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 85166,
+        "format": "WEBP",
+        "sha256": "9a11752e7b0da1d55ba325bb9d8219054e9b75c0851865692ed3c67bccfb989b",
+        "source_file": {
+          "width": 1638,
+          "height": 2048,
+          "bytes": 168046,
+          "format": "WEBP",
+          "sha256": "6b78481bf0404de30cf9a6fcc8999fcc0e2753113aed054ae0a083cf31f7a93f"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/bad-cage-2.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-cage-zip-side-safety-work-boots-809355.jpg?v=1750381448",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-cage-zip-side-safety-work-boots-809355.jpg?v=1750381448",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 81816,
+        "format": "WEBP",
+        "sha256": "74c9a95274243ea93135f103c4c3985ad66d5fcfdc25f39ef8fb17481fddf151",
+        "source_file": {
+          "width": 1638,
+          "height": 2048,
+          "bytes": 164724,
+          "format": "WEBP",
+          "sha256": "f726479d913a91dd28dfc4b6518e92b54a0750571beadadf33bf42c8f6e5585b"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/bad-cage-3.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-cage-zip-side-safety-work-boots-795874.jpg?v=1750381448",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-cage-zip-side-safety-work-boots-795874.jpg?v=1750381448",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 74916,
+        "format": "WEBP",
+        "sha256": "9d68445a714d5e22638c00c171a3432d20df169f8e26115d40cb60fe14d90cf2",
+        "source_file": {
+          "width": 1638,
+          "height": 2048,
+          "bytes": 142652,
+          "format": "WEBP",
+          "sha256": "b0a59bdd4976cf22b83a7d629bcb0c9a6699289855145b5f9db1006b54e4d8c3"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/bad-cage.webp",
+    "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-cage-zip-side-safety-work-boots-227093.jpg?v=1750381447",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "BAD Play": {
+    "source_product_url": "https://badworkwear.co.uk/products/bad-play-zip-side-leather-high-top-safety-sneaker-work-boots",
+    "variant": "black / white high-top",
+    "limitations": [
+      "Zip-side boot/high-top: existing Trainers category needs correction."
+    ],
+    "original_image_urls": [
+      "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-play-zip-side-leather-safety-sneaker-work-boots-988518.jpg?v=1750773420",
+      "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-play-zip-side-leather-safety-sneaker-work-boots-863832.jpg?v=1750773420",
+      "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-play-zip-side-leather-safety-sneaker-work-boots-998849.jpg?v=1750773420"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/bad-play.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-play-zip-side-leather-safety-sneaker-work-boots-988518.jpg?v=1750773420",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-play-zip-side-leather-safety-sneaker-work-boots-988518.jpg?v=1750773420",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 72870,
+        "format": "WEBP",
+        "sha256": "46a91b1b6df7b8e1f2b6c0dc2973c9fab8538ca806159c355a55fb8bba508f5e",
+        "source_file": {
+          "width": 1638,
+          "height": 2048,
+          "bytes": 142916,
+          "format": "WEBP",
+          "sha256": "7bb6bf568e3dadee7b650725be4d2474b929d5f400f1ddf37af5bd0ef3aa6cbe"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/bad-play-2.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-play-zip-side-leather-safety-sneaker-work-boots-863832.jpg?v=1750773420",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-play-zip-side-leather-safety-sneaker-work-boots-863832.jpg?v=1750773420",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 60152,
+        "format": "WEBP",
+        "sha256": "19fd461243dccc5208f107d999004d75f7214617b10f5fecf6b0756c3a747dab",
+        "source_file": {
+          "width": 1638,
+          "height": 2048,
+          "bytes": 120972,
+          "format": "WEBP",
+          "sha256": "c8b2cbbafb9c08dcbcf96ff613e6ddfbcb630ecc1771805e0970548769f4f8ac"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/bad-play-3.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-play-zip-side-leather-safety-sneaker-work-boots-998849.jpg?v=1750773420",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-play-zip-side-leather-safety-sneaker-work-boots-998849.jpg?v=1750773420",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 93034,
+        "format": "WEBP",
+        "sha256": "ec141f44cb7a64db543a3b90bd8be90572544d1f585ba2bca599be4bf34df432",
+        "source_file": {
+          "width": 1638,
+          "height": 2048,
+          "bytes": 177848,
+          "format": "WEBP",
+          "sha256": "24a27a0f92c4c70d3b8f1115e205f6bb9ea4ec8b21cd666ed56e0adf7aba0df1"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/bad-play.webp",
+    "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-play-zip-side-leather-safety-sneaker-work-boots-988518.jpg?v=1750773420",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "BAD Flash": {
+    "source_product_url": "https://badworkwear.co.uk/products/bad-flash-safety-work-sneakers",
+    "variant": "black sneaker; not Flash boot",
+    "limitations": [],
+    "original_image_urls": [
+      "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-flash-safety-work-sneakers-775477.jpg?v=1739000568",
+      "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-flash-safety-work-sneakers-130084.jpg?v=1739000568",
+      "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-flash-safety-work-sneakers-245560.jpg?v=1739000568"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/bad-flash.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-flash-safety-work-sneakers-775477.jpg?v=1739000568",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-flash-safety-work-sneakers-775477.jpg?v=1739000568",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 37752,
+        "format": "WEBP",
+        "sha256": "e7669a1215832756a1befc8d0d7d6545025299af5dd4b3ce3df6e7705aaee6da",
+        "source_file": {
+          "width": 1638,
+          "height": 2048,
+          "bytes": 75554,
+          "format": "WEBP",
+          "sha256": "bd106ae1abc88f2310cf7573f127343e803b22b8b63400a4ac68fa58e7d0dd08"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/bad-flash-2.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-flash-safety-work-sneakers-130084.jpg?v=1739000568",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-flash-safety-work-sneakers-130084.jpg?v=1739000568",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 42896,
+        "format": "WEBP",
+        "sha256": "9d8fbebec171e69784419adc51643102d0cf5e43d9836ee1e0e155c10e64d0dc",
+        "source_file": {
+          "width": 1638,
+          "height": 2048,
+          "bytes": 89436,
+          "format": "WEBP",
+          "sha256": "281f8829784afaa8b2ff605eeb327e809954e8cba8c680c509b0f59e16f95a72"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/bad-flash-3.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-flash-safety-work-sneakers-245560.jpg?v=1739000568",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-flash-safety-work-sneakers-245560.jpg?v=1739000568",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 37190,
+        "format": "WEBP",
+        "sha256": "a3bb9ab3a10ff75b0d3c421fa03b0ac650007dc8a5a2d85c3fad8dea3e7760b8",
+        "source_file": {
+          "width": 1638,
+          "height": 2048,
+          "bytes": 78972,
+          "format": "WEBP",
+          "sha256": "2403dd24fb9f449665064f8c49d7ff160f6618a71eae8c52aded9e56e279f838"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/bad-flash.webp",
+    "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-flash-safety-work-sneakers-775477.jpg?v=1739000568",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "BAD Signature": {
+    "source_product_url": "https://badworkwear.co.uk/products/bad-signature-zip-side-safety-work-boots",
+    "variant": "wheat",
+    "limitations": [],
+    "original_image_urls": [
+      "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-signature-zip-side-safety-work-boots-5763980.jpg?v=1758687596",
+      "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-signature-zip-side-safety-work-boots-4893778.jpg?v=1758687596",
+      "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-signature-zip-side-safety-work-boots-6765250.jpg?v=1758687597"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/bad-signature.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-signature-zip-side-safety-work-boots-5763980.jpg?v=1758687596",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-signature-zip-side-safety-work-boots-5763980.jpg?v=1758687596",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 53710,
+        "format": "WEBP",
+        "sha256": "c6d19931d626f149c59e10946a1432ee2fc54f3fb7779894c43b870cf09a981e",
+        "source_file": {
+          "width": 1638,
+          "height": 2048,
+          "bytes": 104084,
+          "format": "WEBP",
+          "sha256": "64dc8d5c005bcc70b80569d4fbd55b3d6ecdd3dda7a050383ea6ebd23b746260"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/bad-signature-2.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-signature-zip-side-safety-work-boots-4893778.jpg?v=1758687596",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-signature-zip-side-safety-work-boots-4893778.jpg?v=1758687596",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 50670,
+        "format": "WEBP",
+        "sha256": "ca31460638cb6c68ea0ff245ad06987580b430e326895a265902b8564d2717d8",
+        "source_file": {
+          "width": 1638,
+          "height": 2048,
+          "bytes": 108886,
+          "format": "WEBP",
+          "sha256": "7595557abfa6d709dfbfd8ec9d3394a1efebe064d0477111894c734745c64f00"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/bad-signature-3.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-signature-zip-side-safety-work-boots-6765250.jpg?v=1758687597",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-signature-zip-side-safety-work-boots-6765250.jpg?v=1758687597",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 51138,
+        "format": "WEBP",
+        "sha256": "11760b2654f3261ff724009c4669cf3b319c6d445bcb03cedd4b6af5b7babd7b",
+        "source_file": {
+          "width": 1638,
+          "height": 2048,
+          "bytes": 110228,
+          "format": "WEBP",
+          "sha256": "a07607c628527836b269d7f27dca9a8942d58f41fab4611c04431de6d31c28e0"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/bad-signature.webp",
+    "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/files/bad-signature-zip-side-safety-work-boots-5763980.jpg?v=1758687596",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "BAD Storm": {
+    "source_product_url": "https://badworkwear.co.uk/products/bad-storm-zip-side-work-boots",
+    "variant": "wheat; manufacturer white-background product view",
+    "limitations": [],
+    "original_image_urls": [
+      "https://cdn.shopify.com/s/files/1/0726/3965/products/bad-storm-zip-side-safety-work-boots-902482.jpg?v=1632716243",
+      "https://cdn.shopify.com/s/files/1/0726/3965/products/bad-storm-zip-side-safety-work-boots-573774.jpg?v=1632722781",
+      "https://cdn.shopify.com/s/files/1/0726/3965/products/bad-storm-zip-side-safety-work-boots-339316.jpg?v=1632722781"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/bad-storm.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/products/bad-storm-zip-side-safety-work-boots-902482.jpg?v=1632716243",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/products/bad-storm-zip-side-safety-work-boots-902482.jpg?v=1632716243",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 106964,
+        "format": "WEBP",
+        "sha256": "df887e0bf1689fcce508b9e8821296b189337ae0136fd99f2373266925fde023",
+        "source_file": {
+          "width": 1024,
+          "height": 1024,
+          "bytes": 114340,
+          "format": "WEBP",
+          "sha256": "aedf0deddd99db29ef57bc979ef0ca4249a5b29b7451e811d788f3ec278761ba"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/bad-storm-2.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/products/bad-storm-zip-side-safety-work-boots-573774.jpg?v=1632722781",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/products/bad-storm-zip-side-safety-work-boots-573774.jpg?v=1632722781",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 138880,
+        "format": "WEBP",
+        "sha256": "fd92a92eba9f5d82a30e4a389cb111dd4d9c7a0f2e3a0eec903931c8fff28e7e",
+        "source_file": {
+          "width": 1024,
+          "height": 1024,
+          "bytes": 145434,
+          "format": "WEBP",
+          "sha256": "f1a33898be9447883d2739f97fa25fdd791c199ea6864b5a6ec466ffaddef65b"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/bad-storm-3.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/products/bad-storm-zip-side-safety-work-boots-339316.jpg?v=1632722781",
+        "resolved_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/products/bad-storm-zip-side-safety-work-boots-339316.jpg?v=1632722781",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 92598,
+        "format": "WEBP",
+        "sha256": "c63fdf55baca304e3c868371544f554e6cc9f04b445fcab47b831138e350ff88",
+        "source_file": {
+          "width": 1024,
+          "height": 1024,
+          "bytes": 101302,
+          "format": "WEBP",
+          "sha256": "9dfaaf7e0f86af355ea0dcc34e6c3292e5dc3f441a23b953282273376ac11f0e"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/bad-storm.webp",
+    "original_image_url": "https://cdn.shopify.com/s/files/1/0726/3965/products/bad-storm-zip-side-safety-work-boots-902482.jpg?v=1632716243",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "Strauss 3002 Mid": {
+    "source_product_url": "https://www.strauss.com/uk/en/safety-shoes-s3/s3-safety-boots-strauss-3002-mid-1302210-93186-1.html",
+    "variant": "mid",
+    "limitations": [],
+    "original_image_urls": [
+      "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302210/S3_Safety_boots_Strauss_3002_mid-338258-0-639209051300834733.png",
+      "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302210/S3_Safety_boots_Strauss_3002_mid-343972-0-639209051300834733.png",
+      "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302210/S3_Safety_boots_Strauss_3002_mid-343948-0-639209051300834733.png"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/strauss-3002-mid.webp",
+        "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302210/S3_Safety_boots_Strauss_3002_mid-338258-0-639209051300834733.png",
+        "resolved_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302210/S3_Safety_boots_Strauss_3002_mid-338258-0-639209051300834733.png",
+        "width": 1160,
+        "height": 900,
+        "bytes": 43264,
+        "format": "WEBP",
+        "sha256": "3ca0a531cb229c6aa37ed03e139b2ecd6e1f0a3cb97c460149db467a29ad331b",
+        "source_file": {
+          "width": 1160,
+          "height": 900,
+          "bytes": 339324,
+          "format": "WEBP",
+          "sha256": "7c82191050d6572280ed4792f99633c1f6a998fd7eee52dff43066371cb9315c"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/strauss-3002-mid-2.webp",
+        "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302210/S3_Safety_boots_Strauss_3002_mid-343972-0-639209051300834733.png",
+        "resolved_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302210/S3_Safety_boots_Strauss_3002_mid-343972-0-639209051300834733.png",
+        "width": 1160,
+        "height": 900,
+        "bytes": 22736,
+        "format": "WEBP",
+        "sha256": "25d2d864dd193a111db4f5e510604f2a0f06a36a2cb668d70129543f45dec40a",
+        "source_file": {
+          "width": 1160,
+          "height": 900,
+          "bytes": 101164,
+          "format": "WEBP",
+          "sha256": "e172fe55242223398758f5d369423b938d7d68628d279b145d3fb4cf29827658"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/strauss-3002-mid-3.webp",
+        "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302210/S3_Safety_boots_Strauss_3002_mid-343948-0-639209051300834733.png",
+        "resolved_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302210/S3_Safety_boots_Strauss_3002_mid-343948-0-639209051300834733.png",
+        "width": 1160,
+        "height": 900,
+        "bytes": 22482,
+        "format": "WEBP",
+        "sha256": "48419785e3c0a9ae6df85469bb11648122bfaec1a4193dc349dd1d1176e4eb26",
+        "source_file": {
+          "width": 1160,
+          "height": 900,
+          "bytes": 99056,
+          "format": "WEBP",
+          "sha256": "d54f1fbb678e389036300d387c083bc1fc582b274961d6759d105107552a307d"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/strauss-3002-mid.webp",
+    "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302210/S3_Safety_boots_Strauss_3002_mid-338258-0-639209051300834733.png",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "Strauss Omaha Mid": {
+    "source_product_url": "https://www.strauss.com/uk/en/safety-shoes-s3/s3-safety-boots-e-s-omaha-mid-1302190-93867-1572.html",
+    "variant": "walnut / hazelnut mid",
+    "limitations": [],
+    "original_image_urls": [
+      "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302190/S3_Safety_boots_e_s_Omaha_mid-294746-0-638702899315861531.png",
+      "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302190/S3_Safety_boots_e_s_Omaha_mid-294747-0-638702899316017775.png"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/strauss-omaha-mid.webp",
+        "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302190/S3_Safety_boots_e_s_Omaha_mid-294746-0-638702899315861531.png",
+        "resolved_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302190/S3_Safety_boots_e_s_Omaha_mid-294746-0-638702899315861531.png",
+        "width": 1000,
+        "height": 900,
+        "bytes": 63974,
+        "format": "WEBP",
+        "sha256": "996abce822f15ded71faf5652441bd12c5129f7277a57afc01887d3b1b70dfab",
+        "source_file": {
+          "width": 1000,
+          "height": 900,
+          "bytes": 512594,
+          "format": "WEBP",
+          "sha256": "87dc4fdc5e44a61754508faa89eb43a6991a71ab291491a0445e060a6cb6f269"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/strauss-omaha-mid-2.webp",
+        "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302190/S3_Safety_boots_e_s_Omaha_mid-294747-0-638702899316017775.png",
+        "resolved_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302190/S3_Safety_boots_e_s_Omaha_mid-294747-0-638702899316017775.png",
+        "width": 1000,
+        "height": 900,
+        "bytes": 49260,
+        "format": "WEBP",
+        "sha256": "20b3789d1c138939de96c247d2bcb1b066dd919147ff14304e755c8b080108ae",
+        "source_file": {
+          "width": 1000,
+          "height": 900,
+          "bytes": 410888,
+          "format": "WEBP",
+          "sha256": "28f63ce93cc00dc55cd3ac0ffecea969f191f3c80330a00721dd522d81c30067"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/strauss-omaha-mid.webp",
+    "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302190/S3_Safety_boots_e_s_Omaha_mid-294746-0-638702899315861531.png",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "Strauss Kastra II": {
+    "source_product_url": "https://www.strauss.com/uk/en/safety-shoes-s3/s3-safety-boots-e-s-kastra-ii-mid-1302040-93964-1.html",
+    "variant": "mid",
+    "limitations": [],
+    "original_image_urls": [
+      "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302040/S3_Safety_boots_e_s_Kastra_II_mid-220314-0-639294699757801949.png",
+      "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302040/S3_Safety_boots_e_s_Kastra_II_mid-356618-0-639301731769140354.png",
+      "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302040/S3_Safety_boots_e_s_Kastra_II_mid-356761-0-639301731769452814.png"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/strauss-kastra-ii.webp",
+        "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302040/S3_Safety_boots_e_s_Kastra_II_mid-220314-0-639294699757801949.png",
+        "resolved_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302040/S3_Safety_boots_e_s_Kastra_II_mid-220314-0-639294699757801949.png",
+        "width": 1000,
+        "height": 900,
+        "bytes": 55150,
+        "format": "WEBP",
+        "sha256": "53318ec4c631e3bdd752b4955787de9edd294d6e09d371da7a223f21f76f734b",
+        "source_file": {
+          "width": 1000,
+          "height": 900,
+          "bytes": 459130,
+          "format": "WEBP",
+          "sha256": "ef9ae8ba7498cfa561ac1e1b2632c4252de841e3945668aa5c138944048f24fe"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/strauss-kastra-ii-2.webp",
+        "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302040/S3_Safety_boots_e_s_Kastra_II_mid-356618-0-639301731769140354.png",
+        "resolved_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302040/S3_Safety_boots_e_s_Kastra_II_mid-356618-0-639301731769140354.png",
+        "width": 1160,
+        "height": 900,
+        "bytes": 26836,
+        "format": "WEBP",
+        "sha256": "927de05481db0ed14a9ca677f1aaced880d77ff51d02a3164782b20603657c47",
+        "source_file": {
+          "width": 1160,
+          "height": 900,
+          "bytes": 106892,
+          "format": "WEBP",
+          "sha256": "a9986a33ab7ec172c632a32b19df4c362b3dfe4715a2d74e1a0e82645f0df34e"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/strauss-kastra-ii-3.webp",
+        "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302040/S3_Safety_boots_e_s_Kastra_II_mid-356761-0-639301731769452814.png",
+        "resolved_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302040/S3_Safety_boots_e_s_Kastra_II_mid-356761-0-639301731769452814.png",
+        "width": 1160,
+        "height": 900,
+        "bytes": 25874,
+        "format": "WEBP",
+        "sha256": "dd55788f3f8ea6ce07494fb46faf1d7aeb338f1c925d64ab71135c6d51fc7d9a",
+        "source_file": {
+          "width": 1160,
+          "height": 900,
+          "bytes": 109792,
+          "format": "WEBP",
+          "sha256": "164ec7ee00743da44de1fef54445f101707607b9cb7e44ae8fb1bc0e4929f3e5"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/strauss-kastra-ii.webp",
+    "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302040/S3_Safety_boots_e_s_Kastra_II_mid-220314-0-639294699757801949.png",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "Strauss Okomu Mid": {
+    "source_product_url": "https://www.strauss.com/uk/en/safety-shoes-s7/s7-safety-boots-e-s-okomu-mid-1300100-93635-1.html",
+    "variant": "mid",
+    "limitations": [],
+    "original_image_urls": [
+      "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1300100/S7_Safety_boots_e_s_Okomu_mid-119576-1-638762369125224699.png",
+      "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1300100/S7_Safety_boots_e_s_Okomu_mid-119577-1-638762369125224699.png"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/strauss-okomu-mid.webp",
+        "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1300100/S7_Safety_boots_e_s_Okomu_mid-119576-1-638762369125224699.png",
+        "resolved_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1300100/S7_Safety_boots_e_s_Okomu_mid-119576-1-638762369125224699.png",
+        "width": 1000,
+        "height": 900,
+        "bytes": 30164,
+        "format": "WEBP",
+        "sha256": "f1e7b0f3b0b4c590c96befe0632bcddc5e7208d33c0ed815fc2850a8c13f376e",
+        "source_file": {
+          "width": 1000,
+          "height": 900,
+          "bytes": 401198,
+          "format": "WEBP",
+          "sha256": "1f5f7874ce4edb73b6f7b18b49faf35cd6154a292bb92b8ea007c0e996251318"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/strauss-okomu-mid-2.webp",
+        "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1300100/S7_Safety_boots_e_s_Okomu_mid-119577-1-638762369125224699.png",
+        "resolved_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1300100/S7_Safety_boots_e_s_Okomu_mid-119577-1-638762369125224699.png",
+        "width": 1000,
+        "height": 900,
+        "bytes": 48678,
+        "format": "WEBP",
+        "sha256": "b74cfa313f74944bee4236f50d7b2390a794f3f10099730f66151f5a3ed939d8",
+        "source_file": {
+          "width": 1000,
+          "height": 900,
+          "bytes": 467500,
+          "format": "WEBP",
+          "sha256": "05e836f9e995aa4333521edcb41bdae2be1d1629c01b5a55e7193d9336e35265"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/strauss-okomu-mid.webp",
+    "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1300100/S7_Safety_boots_e_s_Okomu_mid-119576-1-638762369125224699.png",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "Strauss Spes II": {
+    "source_product_url": "https://www.strauss.com/uk/en/safety-shoes-s3/s3-safety-shoes-e-s-spes-ii-low-1302010-93924-1.html",
+    "variant": "low",
+    "limitations": [],
+    "original_image_urls": [
+      "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302010/S3_Safety_shoes_e_s_Spes_II_low-207053-0-638194069031575941.png",
+      "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302010/S3_Safety_shoes_e_s_Spes_II_low-207056-0-638194069032044641.png",
+      "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302010/S3_Safety_shoes_e_s_Spes_II_low-207055-0-638194069031888711.png"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/strauss-spes-ii.webp",
+        "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302010/S3_Safety_shoes_e_s_Spes_II_low-207053-0-638194069031575941.png",
+        "resolved_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302010/S3_Safety_shoes_e_s_Spes_II_low-207053-0-638194069031575941.png",
+        "width": 1000,
+        "height": 900,
+        "bytes": 38056,
+        "format": "WEBP",
+        "sha256": "a72f54214ce04314df13ad423fda65550e90ba7083d4e28c7dd5c9570850e889",
+        "source_file": {
+          "width": 1000,
+          "height": 900,
+          "bytes": 286994,
+          "format": "WEBP",
+          "sha256": "a82d869412c53b4c23f9849dfd7954638711f0a02cae2197003bd66bf85b0ff5"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/strauss-spes-ii-2.webp",
+        "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302010/S3_Safety_shoes_e_s_Spes_II_low-207056-0-638194069032044641.png",
+        "resolved_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302010/S3_Safety_shoes_e_s_Spes_II_low-207056-0-638194069032044641.png",
+        "width": 1000,
+        "height": 900,
+        "bytes": 45146,
+        "format": "WEBP",
+        "sha256": "f4788955f236fac1e080900ff591fcd71ec090fb2a9e187398d189ec7cc99d85",
+        "source_file": {
+          "width": 1000,
+          "height": 900,
+          "bytes": 319416,
+          "format": "WEBP",
+          "sha256": "be24873f09d2d1e5cace77bde534b6cc56519785dfa4afbb2d3e8d75041428dd"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/strauss-spes-ii-3.webp",
+        "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302010/S3_Safety_shoes_e_s_Spes_II_low-207055-0-638194069031888711.png",
+        "resolved_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302010/S3_Safety_shoes_e_s_Spes_II_low-207055-0-638194069031888711.png",
+        "width": 1000,
+        "height": 900,
+        "bytes": 41458,
+        "format": "WEBP",
+        "sha256": "644a9efae872cb400f9c817e53f55092ff82367e42a3105c2d9bac085aeeb2c6",
+        "source_file": {
+          "width": 1000,
+          "height": 900,
+          "bytes": 286832,
+          "format": "WEBP",
+          "sha256": "6414f6168105fde34800ead3ea3d80570ed46957ff8fe764094884f9d600a95e"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/strauss-spes-ii.webp",
+    "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1302010/S3_Safety_shoes_e_s_Spes_II_low-207053-0-638194069031575941.png",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "Diadora Glove Hyperform Low S1PS": {
+    "source_product_url": "https://www.diadorautility.com/en/gb/glove_hyperform_low_s1ps_fo_hro_sr_esd/701.183044_80013.html",
+    "variant": "exact manufacturer SKU in source URL",
+    "limitations": [],
+    "original_image_urls": [
+      "https://www.diadorautility.com/on/demandware.static/-/Sites-utility-master/default/dwf16d2917/images/hi-res/701.183044_80013_00_HR.jpg"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/diadora-glove-hyperform-low-s1ps.webp",
+        "original_image_url": "https://www.diadorautility.com/on/demandware.static/-/Sites-utility-master/default/dwf16d2917/images/hi-res/701.183044_80013_00_HR.jpg",
+        "resolved_image_url": "https://www.diadorautility.com/on/demandware.static/-/Sites-utility-master/default/dwf16d2917/images/hi-res/701.183044_80013_00_HR.jpg",
+        "width": 1244,
+        "height": 1400,
+        "bytes": 61524,
+        "format": "WEBP",
+        "sha256": "0854492af8f4c0fce56b223cf14712940f5dd081f1fe0814f998b27f07888ba4",
+        "source_file": {
+          "width": 2560,
+          "height": 2880,
+          "bytes": 202914,
+          "format": "WEBP",
+          "sha256": "a7d6e5c86e854bc055d224905f8274ee6305282c9b4390fd4d488c3feff8cf30"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/diadora-glove-hyperform-low-s1ps.webp",
+    "original_image_url": "https://www.diadorautility.com/on/demandware.static/-/Sites-utility-master/default/dwf16d2917/images/hi-res/701.183044_80013_00_HR.jpg",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "Diadora Glove Hyperform Low S3S": {
+    "source_product_url": "https://www.diadorautility.com/en/gb/glove_hyperform_low_s3s_fo_hro_sr_esd/701.183043_75070.html",
+    "variant": "exact manufacturer SKU in source URL",
+    "limitations": [],
+    "original_image_urls": [
+      "https://www.diadorautility.com/on/demandware.static/-/Sites-utility-master/default/dw5869c6d2/images/hi-res/701.183043_75070_00_HR.jpg"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/diadora-glove-hyperform-low-s3s.webp",
+        "original_image_url": "https://www.diadorautility.com/on/demandware.static/-/Sites-utility-master/default/dw5869c6d2/images/hi-res/701.183043_75070_00_HR.jpg",
+        "resolved_image_url": "https://www.diadorautility.com/on/demandware.static/-/Sites-utility-master/default/dw5869c6d2/images/hi-res/701.183043_75070_00_HR.jpg",
+        "width": 1244,
+        "height": 1400,
+        "bytes": 58272,
+        "format": "WEBP",
+        "sha256": "427a592e7880667e7427724e7311184b4dbdcc46ac744ac8bb6ba900b16501fe",
+        "source_file": {
+          "width": 2560,
+          "height": 2880,
+          "bytes": 208812,
+          "format": "WEBP",
+          "sha256": "d5821d4ba1a55edf8890855e41e5e370c3517bae0832797fad659ad2829eefdd"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/diadora-glove-hyperform-low-s3s.webp",
+    "original_image_url": "https://www.diadorautility.com/on/demandware.static/-/Sites-utility-master/default/dw5869c6d2/images/hi-res/701.183043_75070_00_HR.jpg",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "Diadora Vortex DA2 Low": {
+    "source_product_url": "https://www.diadorautility.com/en/gb/vortex_da2_low_s3s_sc_sr_hro_esd/701.182042_C0401.html",
+    "variant": "exact manufacturer SKU in source URL",
+    "limitations": [],
+    "original_image_urls": [
+      "https://www.diadorautility.com/on/demandware.static/-/Sites-utility-master/default/dw6daa0ec0/images/hi-res/701.182042_C0401_00_HR.jpg"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/diadora-vortex-da2-low.webp",
+        "original_image_url": "https://www.diadorautility.com/on/demandware.static/-/Sites-utility-master/default/dw6daa0ec0/images/hi-res/701.182042_C0401_00_HR.jpg",
+        "resolved_image_url": "https://www.diadorautility.com/on/demandware.static/-/Sites-utility-master/default/dw6daa0ec0/images/hi-res/701.182042_C0401_00_HR.jpg",
+        "width": 1244,
+        "height": 1400,
+        "bytes": 60588,
+        "format": "WEBP",
+        "sha256": "663e4c8a4eef8f5a96c1c541b0529edea3032508115bf1fcdc51129fa8ded586",
+        "source_file": {
+          "width": 2560,
+          "height": 2880,
+          "bytes": 237092,
+          "format": "WEBP",
+          "sha256": "c54403b7a556a016ec945b702fa53b6afbec6991840e59bb8773bb7af2173d57"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/diadora-vortex-da2-low.webp",
+    "original_image_url": "https://www.diadorautility.com/on/demandware.static/-/Sites-utility-master/default/dw6daa0ec0/images/hi-res/701.182042_C0401_00_HR.jpg",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "Amblers FS161": {
+    "source_product_url": "https://www.amblerssafety.com/collections/lace-up/products/3655-black",
+    "variant": "black",
+    "limitations": [],
+    "original_image_urls": [
+      "https://www.amblerssafety.com/cdn/shop/products/gbt-3655-3633-f-a-1.jpg?v=1626776763"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/amblers-fs161.webp",
+        "original_image_url": "https://www.amblerssafety.com/cdn/shop/products/gbt-3655-3633-f-a-1.jpg?v=1626776763",
+        "resolved_image_url": "https://www.amblerssafety.com/cdn/shop/products/gbt-3655-3633-f-a-1.jpg?v=1626776763",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 65512,
+        "format": "WEBP",
+        "sha256": "e2d2e884f93da757b16ef65f0afb6c4b9d41d0bee0c9b8a74bb0994df194eece",
+        "source_file": {
+          "width": 1000,
+          "height": 1000,
+          "bytes": 69880,
+          "format": "WEBP",
+          "sha256": "c70bd7008ee0601de55669c79704db2131382e48f334a32781d810639d1c389d"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/amblers-fs161.webp",
+    "original_image_url": "https://www.amblerssafety.com/cdn/shop/products/gbt-3655-3633-f-a-1.jpg?v=1626776763",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "CAT Inductor Mesh": {
+    "source_product_url": "https://catfootwear.be/products/inductor-mesh-lo-s7-black",
+    "variant": "black",
+    "limitations": [],
+    "original_image_urls": [
+      "https://catfootwear.be/cdn/shop/files/P726733_2_fe15d372-032e-498b-afa6-a3026517b864.jpg?v=1781779082"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/cat-inductor-mesh.webp",
+        "original_image_url": "https://catfootwear.be/cdn/shop/files/P726733_2_fe15d372-032e-498b-afa6-a3026517b864.jpg?v=1781779082",
+        "resolved_image_url": "https://catfootwear.be/cdn/shop/files/P726733_2_fe15d372-032e-498b-afa6-a3026517b864.jpg?v=1781779082",
+        "width": 1400,
+        "height": 1400,
+        "bytes": 60828,
+        "format": "WEBP",
+        "sha256": "f1b929b73776ca79d02674b00edc2289f7029f596b1e72102ac8a0c25d5f498d",
+        "source_file": {
+          "width": 1750,
+          "height": 1750,
+          "bytes": 104752,
+          "format": "WEBP",
+          "sha256": "d8f07b00920db0bab0f7e69a2bb37a9d0dc866e4a0058ea1b9297e67e680d13e"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/cat-inductor-mesh.webp",
+    "original_image_url": "https://catfootwear.be/cdn/shop/files/P726733_2_fe15d372-032e-498b-afa6-a3026517b864.jpg?v=1781779082",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "Strauss Nembus High": {
+    "source_product_url": "https://www.strauss.com/uk/en/safety-boots-s7/s7-safety-boots-e-s-nembus-high-1300510-93648-1.html?customerType=company",
+    "variant": "high",
+    "limitations": [],
+    "original_image_urls": [
+      "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1300510/S7_Safety_boots_e_s_Nembus_high-119630-1-638953546994912123.png",
+      "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1300510/S7_Safety_boots_e_s_Nembus_high-119631-1-638953546994912123.png"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/strauss-nembus-high.webp",
+        "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1300510/S7_Safety_boots_e_s_Nembus_high-119630-1-638953546994912123.png",
+        "resolved_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1300510/S7_Safety_boots_e_s_Nembus_high-119630-1-638953546994912123.png",
+        "width": 1000,
+        "height": 900,
+        "bytes": 39530,
+        "format": "WEBP",
+        "sha256": "2a0c4ad6d8ce563b4eff5fcd0efc4400bff84712b8e074ed7bb172ef0b186878",
+        "source_file": {
+          "width": 1000,
+          "height": 900,
+          "bytes": 428620,
+          "format": "WEBP",
+          "sha256": "f1517f732adf3442dc54bd65791c7fb8c4cf59a9010cde2f49c77afa7566a9d9"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      {
+        "path": "assets/apparel/crew/footwear-assets/strauss-nembus-high-2.webp",
+        "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1300510/S7_Safety_boots_e_s_Nembus_high-119631-1-638953546994912123.png",
+        "resolved_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1300510/S7_Safety_boots_e_s_Nembus_high-119631-1-638953546994912123.png",
+        "width": 1000,
+        "height": 900,
+        "bytes": 48380,
+        "format": "WEBP",
+        "sha256": "2686378e209a2a9979c392f0ce71df11e161e41f0861f3132bf8754a1b6017b0",
+        "source_file": {
+          "width": 1000,
+          "height": 900,
+          "bytes": 463292,
+          "format": "WEBP",
+          "sha256": "c6593ec78aa665f978341e44776c2e922fe3c45abacc742ad9878eb29a80bc02"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/strauss-nembus-high.webp",
+    "original_image_url": "https://cdn.strauss.com/uk/assets/pdp/images/Original/product/5.Release.1300510/S7_Safety_boots_e_s_Nembus_high-119630-1-638953546994912123.png",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "Diadora Run Net Airbox Low": {
+    "source_product_url": "https://www.diadorautility.com/run_net_airbox_low_s3_src/701.176221_C8708_35.html",
+    "variant": "exact manufacturer SKU in source URL",
+    "limitations": [
+      "Source lists model unavailable; catalogue photograph does not confirm stock or dropshipping."
+    ],
+    "original_image_urls": [
+      "https://www.diadorautility.com/on/demandware.static/-/Sites-utility-master/default/dwd1c213e7/images/hi-res/701.176221_C8708_00_HR.jpg"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/diadora-run-net-airbox-low.webp",
+        "original_image_url": "https://www.diadorautility.com/on/demandware.static/-/Sites-utility-master/default/dwd1c213e7/images/hi-res/701.176221_C8708_00_HR.jpg",
+        "resolved_image_url": "https://www.diadorautility.com/on/demandware.static/-/Sites-utility-master/default/dwd1c213e7/images/hi-res/701.176221_C8708_00_HR.jpg",
+        "width": 1244,
+        "height": 1400,
+        "bytes": 62862,
+        "format": "WEBP",
+        "sha256": "06f80f67086e39825e797daca9a7e2d1b3adedd989a65fa367944947e5933c90",
+        "source_file": {
+          "width": 2560,
+          "height": 2880,
+          "bytes": 2152627,
+          "format": "JPEG",
+          "sha256": "8feda3e2338b51004ed379f949e3a90cbba2e732cd26a733edc05d2b502c4876"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/diadora-run-net-airbox-low.webp",
+    "original_image_url": "https://www.diadorautility.com/on/demandware.static/-/Sites-utility-master/default/dwd1c213e7/images/hi-res/701.176221_C8708_00_HR.jpg",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "DEWALT Phoenix": {
+    "source_product_url": "https://www.screwfix.com/p/dewalt-phoenix-size-11-tan-waterproof-steel-toe-cap-safety-boots/3301v",
+    "variant": "tan",
+    "limitations": [],
+    "original_image_urls": [
+      "https://media.screwfix.com/is/image/ae235/3301V_P?wid=1000&hei=1000"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/dewalt-phoenix.webp",
+        "original_image_url": "https://media.screwfix.com/is/image/ae235/3301V_P?wid=1000&hei=1000",
+        "resolved_image_url": "https://media.screwfix.com/is/image/ae235/3301V_P?wid=1000&hei=1000",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 42224,
+        "format": "WEBP",
+        "sha256": "d7300f6ca6fe984d87f3fdc053438b1c43715a03730f6a9c0d40d03aaaa0ca14",
+        "source_file": {
+          "width": 1000,
+          "height": 1000,
+          "bytes": 39106,
+          "format": "AVIF",
+          "sha256": "7fdb3550a996ad3a871bfe5b30ae4677ce1f1f2efbff0fac8620c7aa560102b7"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/dewalt-phoenix.webp",
+    "original_image_url": "https://media.screwfix.com/is/image/ae235/3301V_P?wid=1000&hei=1000",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "Reebok FE4 Adventure BOA": {
+    "source_product_url": "https://www.screwfix.com/p/reebok-fe4-adventure-boa-size-9-black-grey-safety-trainers/663cu",
+    "variant": "black / grey",
+    "limitations": [],
+    "original_image_urls": [
+      "https://media.screwfix.com/is/image/ae235/663CU_P?wid=1000&hei=1000"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/reebok-fe4-adventure-boa.webp",
+        "original_image_url": "https://media.screwfix.com/is/image/ae235/663CU_P?wid=1000&hei=1000",
+        "resolved_image_url": "https://media.screwfix.com/is/image/ae235/663CU_P?wid=1000&hei=1000",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 26502,
+        "format": "WEBP",
+        "sha256": "1b3cf35f787fce61b1a83963197694afb00374854fdf580ec30d709af6408492",
+        "source_file": {
+          "width": 1000,
+          "height": 1000,
+          "bytes": 25649,
+          "format": "AVIF",
+          "sha256": "d3e640aa6d09e2b4cbc4452fcb684ec7576fb86db2adcdfba240ffab8d070ac0"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/reebok-fe4-adventure-boa.webp",
+    "original_image_url": "https://media.screwfix.com/is/image/ae235/663CU_P?wid=1000&hei=1000",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "CAT Holton": {
+    "source_product_url": "https://www.screwfix.com/p/cat-holton-size-9-black-steel-toe-cap-safety-boots/14183",
+    "variant": "black",
+    "limitations": [],
+    "original_image_urls": [
+      "https://media.screwfix.com/is/image/ae235/14183_P?wid=1000&hei=1000"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/cat-holton.webp",
+        "original_image_url": "https://media.screwfix.com/is/image/ae235/14183_P?wid=1000&hei=1000",
+        "resolved_image_url": "https://media.screwfix.com/is/image/ae235/14183_P?wid=1000&hei=1000",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 18194,
+        "format": "WEBP",
+        "sha256": "b6097d5e1f163cebd5526c1f8acd6587528c1f25063f7ed2a471fc5c7737f2c2",
+        "source_file": {
+          "width": 1000,
+          "height": 1000,
+          "bytes": 14221,
+          "format": "AVIF",
+          "sha256": "df490f0bb2771cf4fe88b505b57b042d02ea94cfd1285e4a42c573d82a5923bc"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/cat-holton.webp",
+    "original_image_url": "https://media.screwfix.com/is/image/ae235/14183_P?wid=1000&hei=1000",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "Skechers Tilido Ombray": {
+    "source_product_url": "https://www.skechers.co.uk/skechers-slip-ins-work-tilido---ombray/108152EC.html",
+    "variant": "108152EC BKTL black / teal",
+    "limitations": [],
+    "original_image_urls": [
+      "https://images.skechers.com/image;width=900%2Cformat=auto/108152EC_BKTL_HERO_LG"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/skechers-tilido-ombray.webp",
+        "original_image_url": "https://images.skechers.com/image;width=900%2Cformat=auto/108152EC_BKTL_HERO_LG",
+        "resolved_image_url": "https://images.skechers.com/image;width=900%2Cformat=auto/108152EC_BKTL_HERO_LG",
+        "width": 900,
+        "height": 796,
+        "bytes": 49672,
+        "format": "WEBP",
+        "sha256": "4e91728b973cc2feb8206258c0849add9b41a594c3e93907fff51749bc28d9a0",
+        "source_file": {
+          "width": 900,
+          "height": 796,
+          "bytes": 51830,
+          "format": "AVIF",
+          "sha256": "a2edfbc93a4a0522ec7f2f8bc78565254e87385a45d1c4056132d73e67e3abe7"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/skechers-tilido-ombray.webp",
+    "original_image_url": "https://images.skechers.com/image;width=900%2Cformat=auto/108152EC_BKTL_HERO_LG",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "Apache AP306": {
+    "source_product_url": "https://www.apacheindustrialworkwear.co.uk/ap306",
+    "variant": "black",
+    "limitations": [],
+    "original_image_urls": [
+      "https://www.apacheindustrialworkwear.co.uk/media/catalog/product/cache/95bc46e4a611231156a2447ef5d6aabc/a/p/ap306_black.jpg"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/apache-ap306.webp",
+        "original_image_url": "https://www.apacheindustrialworkwear.co.uk/media/catalog/product/cache/95bc46e4a611231156a2447ef5d6aabc/a/p/ap306_black.jpg",
+        "resolved_image_url": "https://www.apacheindustrialworkwear.co.uk/media/catalog/product/cache/95bc46e4a611231156a2447ef5d6aabc/a/p/ap306_black.jpg",
+        "width": 700,
+        "height": 700,
+        "bytes": 13970,
+        "format": "WEBP",
+        "sha256": "e929f2c3065fa2b56951c304039b59b073d071375159b0a3bdbc0cd7673d7804",
+        "source_file": {
+          "width": 700,
+          "height": 700,
+          "bytes": 22617,
+          "format": "JPEG",
+          "sha256": "98c836c300d645a161198371a90c9a72af71b9659315b4c17c3f61b86d4facb9"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/apache-ap306.webp",
+    "original_image_url": "https://www.apacheindustrialworkwear.co.uk/media/catalog/product/cache/95bc46e4a611231156a2447ef5d6aabc/a/p/ap306_black.jpg",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "JALAS Zenit Evo 7138": {
+    "source_product_url": "https://www.ejendals.com/products/shoes/low-shoes/7138/",
+    "variant": "7138",
+    "limitations": [],
+    "original_image_urls": [
+      "https://www.ejendals.com/4adef8/globalassets/pim/media/7/7138/pi_71382.webp?format=webp&width=750&quality=75"
+    ],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/jalas-zenit-evo-7138.webp",
+        "original_image_url": "https://www.ejendals.com/4adef8/globalassets/pim/media/7/7138/pi_71382.webp?format=webp&width=750&quality=75",
+        "resolved_image_url": "https://www.ejendals.com/4adef8/globalassets/pim/media/7/7138/pi_71382.webp?format=webp&width=750&quality=75",
+        "width": 750,
+        "height": 792,
+        "bytes": 60656,
+        "format": "WEBP",
+        "sha256": "a47bbb86baa33a96c1240bbaa69c84b29ab5097cdb8fa1574d759835dd6c7fb4",
+        "source_file": {
+          "width": 750,
+          "height": 792,
+          "bytes": 52922,
+          "format": "WEBP",
+          "sha256": "06b8c0a01992b8bb49f631fd1b2f2b69b351e33853875d52de277e25a9735026"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "path": "assets/apparel/crew/footwear-assets/jalas-zenit-evo-7138.webp",
+    "original_image_url": "https://www.ejendals.com/4adef8/globalassets/pim/media/7/7138/pi_71382.webp?format=webp&width=750&quality=75",
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact named product, original supplier photograph; no generated or altered product features."
+  },
+  "Rock Fall RF4500 Titanium": {
+    "path": "assets/apparel/crew/footwear-assets/rock-fall-rf4500-titanium.webp",
+    "original_image_url": "https://www.rockfall.com/wp-content/uploads/2019/11/RF4500-Titanium-Low-Res-600x600.jpg",
+    "original_image_urls": [
+      "https://www.rockfall.com/wp-content/uploads/2019/11/RF4500-Titanium-Low-Res-600x600.jpg",
+      "https://www.rockfall.com/wp-content/uploads/main_site_content/product_images/feature_images/RF4500_Titanium_side_zip-600x600.jpg",
+      "https://www.rockfall.com/wp-content/uploads/2019/11/RF4500-Titanium-Sole-Low-Res-600x600.png",
+      "https://www.rockfall.com/wp-content/uploads/2019/11/RF4500-Titanium-Insole-Low-Res-600x600.png"
+    ],
+    "source_product_url": "https://www.rockfall.com/products/titanium/",
+    "variant": "existing shop reference variant",
+    "limitations": [],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/rock-fall-rf4500-titanium.webp",
+        "original_image_url": "https://www.rockfall.com/wp-content/uploads/2019/11/RF4500-Titanium-Low-Res-600x600.jpg",
+        "resolved_image_url": "https://www.rockfall.com/wp-content/uploads/2019/11/RF4500-Titanium-Low-Res-600x600.jpg",
+        "width": 600,
+        "height": 600,
+        "bytes": 32790,
+        "format": "WEBP",
+        "sha256": "ba9c68159c01ea4e7338d85a4fc7ff27a650c63d8d9ba8f88633038817b2a2bb",
+        "source_file": {
+          "width": 600,
+          "height": 600,
+          "bytes": 40653,
+          "format": "JPEG",
+          "sha256": "5b2fc4b5390343b5be45893a10af0eeb0451ac172c443aff0e0925bad7314ebc"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Existing exact named product photograph visually reviewed; proportional resize and WebP conversion only."
+  },
+  "Rock Fall RF910 Surge": {
+    "path": "assets/apparel/crew/footwear-assets/rock-fall-rf910-surge.webp",
+    "original_image_url": "https://www.rockfall.com/wp-content/uploads/2020/04/RF910_Surge_Hero_LoRes-600x600.png",
+    "original_image_urls": [
+      "https://www.rockfall.com/wp-content/uploads/2020/04/RF910_Surge_Hero_LoRes-600x600.png",
+      "https://www.rockfall.com/wp-content/uploads/2020/04/RF910_Surge_Outsole_LoRes-600x600.png",
+      "https://www.rockfall.com/wp-content/uploads/2020/04/RF910_Surge_Footbed-Low-Res-600x600.png"
+    ],
+    "source_product_url": "https://www.rockfall.com/products/surge/",
+    "variant": "existing shop reference variant",
+    "limitations": [],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/rock-fall-rf910-surge.webp",
+        "original_image_url": "https://www.rockfall.com/wp-content/uploads/2020/04/RF910_Surge_Hero_LoRes-600x600.png",
+        "resolved_image_url": "https://www.rockfall.com/wp-content/uploads/2020/04/RF910_Surge_Hero_LoRes-600x600.png",
+        "width": 600,
+        "height": 600,
+        "bytes": 25148,
+        "format": "WEBP",
+        "sha256": "4d4ce7edced15778b5f6faa888e1a1745887b9d37df457ee7c97ee221e6f551e",
+        "source_file": {
+          "width": 600,
+          "height": 600,
+          "bytes": 208919,
+          "format": "PNG",
+          "sha256": "5117b51312d282c68197b854fcc4b673d4e7ad3cc8c91e7bd2c8b200192078f8"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Existing exact named product photograph visually reviewed; proportional resize and WebP conversion only."
+  },
+  "Apache MOTION": {
+    "path": "assets/apparel/crew/footwear-assets/apache-motion.webp",
+    "original_image_url": "https://www.sterlingsafetywear.co.uk/amfile/file/download/file/240/product/575/",
+    "original_image_urls": [
+      "https://www.sterlingsafetywear.co.uk/amfile/file/download/file/240/product/575/"
+    ],
+    "source_product_url": "https://www.sterlingsafetywear.co.uk/products/apache/trainers-shoes",
+    "variant": "existing shop reference variant",
+    "limitations": [],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/apache-motion.webp",
+        "original_image_url": "https://www.sterlingsafetywear.co.uk/amfile/file/download/file/240/product/575/",
+        "resolved_image_url": "https://www.sterlingsafetywear.co.uk/amfile/file/download/file/240/product/575/",
+        "width": 1400,
+        "height": 914,
+        "bytes": 161660,
+        "format": "WEBP",
+        "sha256": "faf5c6be166deaa8217cf62c04f0ab0633c2752129bc4add26b4c2a520edefbd",
+        "source_file": {
+          "width": 2931,
+          "height": 1914,
+          "bytes": 2687157,
+          "format": "JPEG",
+          "sha256": "4ed713bc98d52f8d8e421faffd30c9633c75938dcdf6386c9a514ffbc9c74f64"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Existing exact named product photograph visually reviewed; proportional resize and WebP conversion only."
+  },
+  "Puma Iconic Low": {
+    "path": "assets/apparel/crew/footwear-assets/puma-iconic-low.webp",
+    "original_image_url": "https://puma-safety.com/cdn/shop/files/640010_ICONIC_SUEDE_BLACK_LOW_single02_left_WEB1_c4c25d57-0b1c-4730-b9be-59ac5005fde3.jpg?v=1770202710&width=1000",
+    "original_image_urls": [
+      "https://puma-safety.com/cdn/shop/files/640010_ICONIC_SUEDE_BLACK_LOW_single02_left_WEB1_c4c25d57-0b1c-4730-b9be-59ac5005fde3.jpg?v=1770202710&width=1000",
+      "https://ts-images.gardinerbros.co.uk/pumasafety/gbt-38257-70889-f-a-1.jpg"
+    ],
+    "source_product_url": "https://puma-safety.com/en/products/puma-safety-iconic-low-safety-shoes-s1pl-esd-1",
+    "variant": "existing shop reference variant",
+    "limitations": [],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/puma-iconic-low.webp",
+        "original_image_url": "https://puma-safety.com/cdn/shop/files/640010_ICONIC_SUEDE_BLACK_LOW_single02_left_WEB1_c4c25d57-0b1c-4730-b9be-59ac5005fde3.jpg?v=1770202710&width=1000",
+        "resolved_image_url": "https://puma-safety.com/cdn/shop/files/640010_ICONIC_SUEDE_BLACK_LOW_single02_left_WEB1_c4c25d57-0b1c-4730-b9be-59ac5005fde3.jpg?v=1770202710&width=1000",
+        "width": 1000,
+        "height": 800,
+        "bytes": 43524,
+        "format": "WEBP",
+        "sha256": "7817f46076316b6a5e4f90f0dc652b28f3060a1be1b153958cda83e63f83c594",
+        "source_file": {
+          "width": 1000,
+          "height": 800,
+          "bytes": 47888,
+          "format": "WEBP",
+          "sha256": "80291b4175d087cc4d27c0e5a8bdbce08438122b1067fb0e008492ee7ff06fb5"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Existing exact named product photograph visually reviewed; proportional resize and WebP conversion only."
+  },
+  "Puma Vivid Green Heart Low": {
+    "path": "assets/apparel/crew/footwear-assets/puma-vivid-green-heart-low.webp",
+    "original_image_url": "https://puma-safety.com/cdn/shop/files/643050_VIVID_GH_LOW_left_WEB_e0bf4d3a-e75b-4956-a4b6-56f49ea88fb5.jpg?v=1770202650&width=1920",
+    "original_image_urls": [
+      "https://puma-safety.com/cdn/shop/files/643050_VIVID_GH_LOW_left_WEB_e0bf4d3a-e75b-4956-a4b6-56f49ea88fb5.jpg?v=1770202650&width=1920"
+    ],
+    "source_product_url": "https://puma-safety.com/es/products/puma-safety-vivid-low-zapato-de-seguridad-s1ps-esd",
+    "variant": "existing shop reference variant",
+    "limitations": [],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/puma-vivid-green-heart-low.webp",
+        "original_image_url": "https://puma-safety.com/cdn/shop/files/643050_VIVID_GH_LOW_left_WEB_e0bf4d3a-e75b-4956-a4b6-56f49ea88fb5.jpg?v=1770202650&width=1920",
+        "resolved_image_url": "https://puma-safety.com/cdn/shop/files/643050_VIVID_GH_LOW_left_WEB_e0bf4d3a-e75b-4956-a4b6-56f49ea88fb5.jpg?v=1770202650&width=1920",
+        "width": 1400,
+        "height": 1120,
+        "bytes": 125220,
+        "format": "WEBP",
+        "sha256": "d3677a0919e68c79dfb583fa2d32a7b763ca09f341934991b233a298edb15a57",
+        "source_file": {
+          "width": 1920,
+          "height": 1536,
+          "bytes": 213101,
+          "format": "JPEG",
+          "sha256": "75d8ac396583d3bc66a6b4ca8c0f182cd9d811631bcd892c054cbced9715f7fa"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Existing exact named product photograph visually reviewed; proportional resize and WebP conversion only."
+  },
+  "Puma Fuse Tech Womens": {
+    "path": "assets/apparel/crew/footwear-assets/puma-fuse-tech-womens.webp",
+    "original_image_url": "https://www.brantano.co.uk/cdn/shop/products/gbt-21753-38153-f-i-1_cac32ca2-dd82-4d23-93bc-1fff2db3c0e3.jpg?v=1661429218&width=1214",
+    "original_image_urls": [
+      "https://www.brantano.co.uk/cdn/shop/products/gbt-21753-38153-f-i-1_cac32ca2-dd82-4d23-93bc-1fff2db3c0e3.jpg?v=1661429218&width=1214",
+      "https://www.jungheinrich-profishop.ch/chaussures-de-sport-de-securite-puma-fuse-tc-pink-low-s1p--150340--1000x1000--p.jpg"
+    ],
+    "source_product_url": "https://www2.gardinerbros.co.uk/group/SafetyFootwearLadiesSafetyTrainers/",
+    "variant": "existing shop reference variant",
+    "limitations": [],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/puma-fuse-tech-womens.webp",
+        "original_image_url": "https://www.brantano.co.uk/cdn/shop/products/gbt-21753-38153-f-i-1_cac32ca2-dd82-4d23-93bc-1fff2db3c0e3.jpg?v=1661429218&width=1214",
+        "resolved_image_url": "https://www.brantano.co.uk/cdn/shop/products/gbt-21753-38153-f-i-1_cac32ca2-dd82-4d23-93bc-1fff2db3c0e3.jpg?v=1661429218&width=1214",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 42352,
+        "format": "WEBP",
+        "sha256": "f18a8dbd0014e4714220bed138467e5e508cf863296cb7223cea98478a0c69ab",
+        "source_file": {
+          "width": 1000,
+          "height": 1000,
+          "bytes": 46436,
+          "format": "WEBP",
+          "sha256": "4d857e2994241ff1f28feecfdaf16445b2aeb84ee406ffb7fdc883a503bddabf"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Existing exact named product photograph visually reviewed; proportional resize and WebP conversion only."
+  },
+  "Puma Airtwist Low": {
+    "path": "assets/apparel/crew/footwear-assets/puma-airtwist-low.webp",
+    "original_image_url": "https://puma-safety.com/cdn/shop/files/644650_AIRTWIST_BLACK_LOW_left_6e06a4ad-ebca-4ecb-8bd5-34b0bb99d05c.jpg?v=1770202299&width=500",
+    "original_image_urls": [
+      "https://puma-safety.com/cdn/shop/files/644650_AIRTWIST_BLACK_LOW_left_6e06a4ad-ebca-4ecb-8bd5-34b0bb99d05c.jpg?v=1770202299&width=500",
+      "https://cdn.asx.eu/media/76/00/22/1714338528/018f2689dfba71a59b640ca7efbd4f02.webp?ts=1714338530"
+    ],
+    "source_product_url": "https://puma-safety.com/en/products/puma-safety-airtwist-low-safety-shoe-s3s-esd",
+    "variant": "existing shop reference variant",
+    "limitations": [],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/puma-airtwist-low.webp",
+        "original_image_url": "https://puma-safety.com/cdn/shop/files/644650_AIRTWIST_BLACK_LOW_left_6e06a4ad-ebca-4ecb-8bd5-34b0bb99d05c.jpg?v=1770202299&width=500",
+        "resolved_image_url": "https://puma-safety.com/cdn/shop/files/644650_AIRTWIST_BLACK_LOW_left_6e06a4ad-ebca-4ecb-8bd5-34b0bb99d05c.jpg?v=1770202299&width=500",
+        "width": 500,
+        "height": 400,
+        "bytes": 14950,
+        "format": "WEBP",
+        "sha256": "36b168ce5e45eb22163a879006bdd25c9a6599a4f206d43703fbce5a2ed69219",
+        "source_file": {
+          "width": 500,
+          "height": 400,
+          "bytes": 18596,
+          "format": "WEBP",
+          "sha256": "01e0431d32151f27617cf4af16d186172eb617af7aee76dd726f71e4d5e7aaa9"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Existing exact named product photograph visually reviewed; proportional resize and WebP conversion only."
+  },
+  "DEWALT Krypton": {
+    "path": "assets/apparel/crew/footwear-assets/dewalt-krypton.webp",
+    "original_image_url": "https://abclive1caulfields.s3.amazonaws.com/32bda22a-2ec4-4965-9cac-b75e246468b0/productimage/P-H22475___1___XL.jpg",
+    "original_image_urls": [
+      "https://abclive1caulfields.s3.amazonaws.com/32bda22a-2ec4-4965-9cac-b75e246468b0/productimage/P-H22475___1___XL.jpg"
+    ],
+    "source_product_url": "https://www.sterlingsafetywear.co.uk/products/dewalt",
+    "variant": "existing shop reference variant",
+    "limitations": [],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/dewalt-krypton.webp",
+        "original_image_url": "https://abclive1caulfields.s3.amazonaws.com/32bda22a-2ec4-4965-9cac-b75e246468b0/productimage/P-H22475___1___XL.jpg",
+        "resolved_image_url": "https://abclive1caulfields.s3.amazonaws.com/32bda22a-2ec4-4965-9cac-b75e246468b0/productimage/P-H22475___1___XL.jpg",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 43430,
+        "format": "WEBP",
+        "sha256": "3b3d7e7c0b43fab501d0961f111273bc6e091a4644f40156989ce59d3c6c179d",
+        "source_file": {
+          "width": 1000,
+          "height": 1000,
+          "bytes": 61241,
+          "format": "JPEG",
+          "sha256": "2ab23b93a9e71a897a9c272af185cc6c6653d8711ee3100d6095290ad8ba40a1"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Existing exact named product photograph visually reviewed; proportional resize and WebP conversion only."
+  },
+  "DEWALT Cutter": {
+    "path": "assets/apparel/crew/footwear-assets/dewalt-cutter.webp",
+    "original_image_url": "https://www.bksafetywear.co.uk/user/products/cutter_dewalt_main.jpg",
+    "original_image_urls": [
+      "https://www.bksafetywear.co.uk/user/products/cutter_dewalt_main.jpg"
+    ],
+    "source_product_url": "https://www.bksafetywear.co.uk/",
+    "variant": "existing shop reference variant",
+    "limitations": [],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/dewalt-cutter.webp",
+        "original_image_url": "https://www.bksafetywear.co.uk/user/products/cutter_dewalt_main.jpg",
+        "resolved_image_url": "https://www.bksafetywear.co.uk/user/products/cutter_dewalt_main.jpg",
+        "width": 750,
+        "height": 750,
+        "bytes": 53856,
+        "format": "WEBP",
+        "sha256": "cd435e9081e809460420b769911d18d6aa46c410349020328d5d907bf9a5ea1d",
+        "source_file": {
+          "width": 750,
+          "height": 750,
+          "bytes": 80447,
+          "format": "JPEG",
+          "sha256": "d427b36175a90fca77c4005aebcdeb46138c611841af1dd7d71428fd06166d7d"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Existing exact named product photograph visually reviewed; proportional resize and WebP conversion only."
+  },
+  "DEWALT McLaren Torque BOA": {
+    "path": "assets/apparel/crew/footwear-assets/dewalt-mclaren-torque-boa.webp",
+    "original_image_url": "https://assets.dewalt.com/NAG/PRODUCT/IMAGES/HIRES/WHITEBG/DXFWMC50338-BLK_1_1680.webp",
+    "original_image_urls": [
+      "https://assets.dewalt.com/NAG/PRODUCT/IMAGES/HIRES/WHITEBG/DXFWMC50338-BLK_1_1680.webp",
+      "https://dewaltfootwear.com/cdn/shop/files/Torque_Black_12b_1800x1800.jpg?v=1751472950"
+    ],
+    "source_product_url": "https://www.screwfix.com/c/safety-workwear/safety-trainers/cat850528",
+    "variant": "existing shop reference variant",
+    "limitations": [],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/dewalt-mclaren-torque-boa.webp",
+        "original_image_url": "https://assets.dewalt.com/NAG/PRODUCT/IMAGES/HIRES/WHITEBG/DXFWMC50338-BLK_1_1680.webp",
+        "resolved_image_url": "https://assets.dewalt.com/NAG/PRODUCT/IMAGES/HIRES/WHITEBG/DXFWMC50338-BLK_1_1680.webp",
+        "width": 1400,
+        "height": 999,
+        "bytes": 141140,
+        "format": "WEBP",
+        "sha256": "78d5fcbdcc0e99b82f9b429de8c000173ed1cbab023c4c4499a44f2e2a4d5ab9",
+        "source_file": {
+          "width": 1680,
+          "height": 1199,
+          "bytes": 146502,
+          "format": "WEBP",
+          "sha256": "db0c9bbf56fe4772b2324ac8744f0bb751cfccb6f3531271958e599d20d5c79e"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Existing exact named product photograph visually reviewed; proportional resize and WebP conversion only."
+  },
+  "Skechers Tilido Fletchit CT": {
+    "path": "assets/apparel/crew/footwear-assets/skechers-tilido-fletchit-ct.webp",
+    "original_image_url": "https://ts-images.gardinerbros.co.uk/skechersworkwear/gbt-38047-70345-f-a-1.jpg",
+    "original_image_urls": [
+      "https://ts-images.gardinerbros.co.uk/skechersworkwear/gbt-38047-70345-f-a-1.jpg"
+    ],
+    "source_product_url": "https://www.safety-shoes.co.uk/products/skechers-workwear-tilido-fletchit-ct-gb40696",
+    "variant": "existing shop reference variant",
+    "limitations": [],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/skechers-tilido-fletchit-ct.webp",
+        "original_image_url": "https://ts-images.gardinerbros.co.uk/skechersworkwear/gbt-38047-70345-f-a-1.jpg",
+        "resolved_image_url": "https://ts-images.gardinerbros.co.uk/skechersworkwear/gbt-38047-70345-f-a-1.jpg",
+        "width": 1400,
+        "height": 1400,
+        "bytes": 88184,
+        "format": "WEBP",
+        "sha256": "89c1ea78a823762a56bab2632e20dc4e1e678073561aa99033370601a9264808",
+        "source_file": {
+          "width": 1600,
+          "height": 1600,
+          "bytes": 249307,
+          "format": "JPEG",
+          "sha256": "47db827e708635e017a645be568da68c71a6a7b87ff7f0a0415791c6b616b32c"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Existing exact named product photograph visually reviewed; proportional resize and WebP conversion only."
+  },
+  "Albatros Lift Impulse Low": {
+    "path": "assets/apparel/crew/footwear-assets/albatros-lift-impulse-low.webp",
+    "original_image_url": "https://media.screwfix.com/is/image/ae235/916XG_P?wid=1000&hei=1000",
+    "original_image_urls": [
+      "https://media.screwfix.com/is/image/ae235/916XG_A3?wid=1000&hei=1000",
+      "https://media.screwfix.com/is/image/ae235/916XG_P?wid=1000&hei=1000",
+      "https://media.screwfix.com/is/image/ae235/916XG_A1?wid=1000&hei=1000",
+      "https://media.screwfix.com/is/image/ae235/916XG_A2?wid=1000&hei=1000"
+    ],
+    "source_product_url": "https://www.screwfix.com/p/albatros-lift-impulse-low-size-9-blue-black-safety-trainers/916xg",
+    "variant": "existing shop reference variant",
+    "limitations": [],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/albatros-lift-impulse-low.webp",
+        "original_image_url": "https://media.screwfix.com/is/image/ae235/916XG_P?wid=1000&hei=1000",
+        "resolved_image_url": "https://media.screwfix.com/is/image/ae235/916XG_P?wid=1000&hei=1000",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 51716,
+        "format": "WEBP",
+        "sha256": "a42b3f7dd9eef2cd1774be69691901f3b4346ce4e5117050f7a4b17ce44fdf0b",
+        "source_file": {
+          "width": 1000,
+          "height": 1000,
+          "bytes": 49932,
+          "format": "WEBP",
+          "sha256": "f10bda43fe075e57d76c2adc1b18bf21c3d58b8401b1695a4d4321a6dc3253b0"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Existing exact named product photograph visually reviewed; proportional resize and WebP conversion only."
+  },
+  "Rock Fall RF420 Noir": {
+    "path": "assets/apparel/crew/footwear-assets/rock-fall-rf420-noir.webp",
+    "original_image_url": "https://www.rockfall.com/wp-content/uploads/2026/02/RF420-Noir-Low-Res-600x600.png",
+    "original_image_urls": [
+      "https://www.rockfall.com/wp-content/uploads/2026/02/RF420-Noir-Low-Res-600x600.png",
+      "https://www.rockfall.com/wp-content/uploads/2026/02/RF420-Noir-Orange-Activ-Step-Footbed-Low-Res-600x600.png",
+      "https://www.rockfall.com/wp-content/uploads/2026/02/RF420-Noir-Sole-Low-Res-600x600.png"
+    ],
+    "source_product_url": "https://www.rockfall.com/products/noir/",
+    "variant": "existing shop reference variant",
+    "limitations": [],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/rock-fall-rf420-noir.webp",
+        "original_image_url": "https://www.rockfall.com/wp-content/uploads/2026/02/RF420-Noir-Low-Res-600x600.png",
+        "resolved_image_url": "https://www.rockfall.com/wp-content/uploads/2026/02/RF420-Noir-Low-Res-600x600.png",
+        "width": 600,
+        "height": 600,
+        "bytes": 26676,
+        "format": "WEBP",
+        "sha256": "34b258222c9663c87a02f82e1e8a614342a9d900e6474a9ab2e0dc1460b543c2",
+        "source_file": {
+          "width": 600,
+          "height": 600,
+          "bytes": 215688,
+          "format": "PNG",
+          "sha256": "9cd517dfa68804780189b42754d83f65b24eee51c4709d210b7f921e2b029a67"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Existing exact named product photograph visually reviewed; proportional resize and WebP conversion only."
+  },
+  "Rock Fall RF603 Sirius": {
+    "path": "assets/apparel/crew/footwear-assets/rock-fall-rf603-sirius.webp",
+    "original_image_url": "https://www.rockfall.com/wp-content/uploads/2025/11/RF603_Sirius_Dark_Low-Res-600x600.png",
+    "original_image_urls": [
+      "https://www.rockfall.com/wp-content/uploads/2025/11/RF603_Sirius_Dark_Low-Res-600x600.png",
+      "https://www.rockfall.com/wp-content/uploads/2025/11/RF603_Sirius_-Hero_Glow-Green-1-600x600.jpg",
+      "https://www.rockfall.com/wp-content/uploads/2025/11/RF603_Sirius_Sole_Low-Res-600x600.jpg",
+      "https://www.rockfall.com/wp-content/uploads/2025/11/RF603_Sirius_Orange-Activ-Step-Footbed-Low-Res-600x600.png"
+    ],
+    "source_product_url": "https://www.rockfall.com/products/sirius/",
+    "variant": "existing shop reference variant",
+    "limitations": [],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/rock-fall-rf603-sirius.webp",
+        "original_image_url": "https://www.rockfall.com/wp-content/uploads/2025/11/RF603_Sirius_Dark_Low-Res-600x600.png",
+        "resolved_image_url": "https://www.rockfall.com/wp-content/uploads/2025/11/RF603_Sirius_Dark_Low-Res-600x600.png",
+        "width": 600,
+        "height": 600,
+        "bytes": 33100,
+        "format": "WEBP",
+        "sha256": "672eb7305339a91641fa33d6df50a369873f9a73a872df79f32c151c1f5791aa",
+        "source_file": {
+          "width": 600,
+          "height": 600,
+          "bytes": 56327,
+          "format": "PNG",
+          "sha256": "5006039bce87ef74180c278964e419cefd6d7f88883aa72a8e14abd28e904db6"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Existing exact named product photograph visually reviewed; proportional resize and WebP conversion only."
+  },
+  "Rock Fall RF140 Volta": {
+    "path": "assets/apparel/crew/footwear-assets/rock-fall-rf140-volta.webp",
+    "original_image_url": "https://www.rockfall.com/wp-content/uploads/2019/11/RF140_Volta_PNG_Web_Image-600x600.png",
+    "original_image_urls": [
+      "https://www.rockfall.com/wp-content/uploads/2019/11/RF140_Volta_PNG_Web_Image-600x600.png",
+      "https://www.rockfall.com/wp-content/uploads/2019/11/RF140_Volta_Footbed-Low-Res-600x600.png",
+      "https://www.rockfall.com/wp-content/uploads/main_site_content/product_images/outsole_images/RF140_Volta_outsole-600x600.jpg"
+    ],
+    "source_product_url": "https://www.rockfall.com/products/volta/",
+    "variant": "existing shop reference variant",
+    "limitations": [],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/rock-fall-rf140-volta.webp",
+        "original_image_url": "https://www.rockfall.com/wp-content/uploads/2019/11/RF140_Volta_PNG_Web_Image-600x600.png",
+        "resolved_image_url": "https://www.rockfall.com/wp-content/uploads/2019/11/RF140_Volta_PNG_Web_Image-600x600.png",
+        "width": 600,
+        "height": 600,
+        "bytes": 23678,
+        "format": "WEBP",
+        "sha256": "77f203221e96b1cb1007ba0a4982a581d8e33e6eaad7e76fd8ce62ce310512c4",
+        "source_file": {
+          "width": 600,
+          "height": 600,
+          "bytes": 53286,
+          "format": "PNG",
+          "sha256": "22ad0afd2ae5578fac4ee12e31b24314f1f01c9123f28e962ffddfc8bac23b8d"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Existing exact named product photograph visually reviewed; proportional resize and WebP conversion only."
+  },
+  "Rock Fall RF120 TeslaDRI": {
+    "path": "assets/apparel/crew/footwear-assets/rock-fall-rf120-tesladri.webp",
+    "original_image_url": "https://www.rockfall.com/wp-content/uploads/2019/11/RF120_TeslaDRI_Web_Image-600x600-updated-600x600.jpg",
+    "original_image_urls": [
+      "https://www.rockfall.com/wp-content/uploads/2019/11/RF120_TeslaDRI_Web_Image-600x600-updated-600x600.jpg",
+      "https://www.rockfall.com/wp-content/uploads/2019/11/RF120_TeslaDRI_Footbed-Low-Res-600x600.png",
+      "https://www.rockfall.com/wp-content/uploads/2019/11/RF120_TeslaDRI_outsole-600x600.jpg"
+    ],
+    "source_product_url": "https://www.rockfall.com/products/tesladri/",
+    "variant": "existing shop reference variant",
+    "limitations": [],
+    "assets": [
+      {
+        "path": "assets/apparel/crew/footwear-assets/rock-fall-rf120-tesladri.webp",
+        "original_image_url": "https://www.rockfall.com/wp-content/uploads/2019/11/RF120_TeslaDRI_Web_Image-600x600-updated-600x600.jpg",
+        "resolved_image_url": "https://www.rockfall.com/wp-content/uploads/2019/11/RF120_TeslaDRI_Web_Image-600x600-updated-600x600.jpg",
+        "width": 600,
+        "height": 600,
+        "bytes": 26238,
+        "format": "WEBP",
+        "sha256": "eb5fed00dbe4ce1d2e1eb2dfa21ff0fbd05be30b366663852d4889eb6643ec4a",
+        "source_file": {
+          "width": 600,
+          "height": 600,
+          "bytes": 33216,
+          "format": "JPEG",
+          "sha256": "6ecc69207815670910c36e00c0559ffedd7db54cac87e7916d3258d12f2fa6a2"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    ],
+    "status": "downloaded",
+    "checked_at": "2026-11-30",
+    "visual_review": "Existing exact named product photograph visually reviewed; proportional resize and WebP conversion only."
+  }
+}

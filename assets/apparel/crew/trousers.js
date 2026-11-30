@@ -33,13 +33,39 @@ export const styles = [
   {key:'T501', brand:'Portwest', name:'PW3 Hi-Vis Holster', purpose:'Hi-vis', price:4399,
     description:'Two-tone high-visibility trousers with holster pockets and reflective leg bands.',
     url:'https://www.portwest.com/products/view/T501/YBR', colours:[['yellow','Yellow / Black','black'],['orange','Orange / Black','black'],['yellow','Yellow / Navy','navy'],['orange','Orange / Navy','navy']]},
-  {key:'6241', brand:'Snickers Workwear', name:'AllroundWork 6241', purpose:'Holster & trade', price:7999,
+  {key:'6241', logoEnquiry:'The supplier accepts requests for an embroidered logo on this model.',
+    brandingSource:'https://kingstonbranding.co.uk/product/snickers-6241-all-round-work-stretch-trousers-holster-pockets-uk/', brand:'Snickers Workwear', name:'AllroundWork 6241', purpose:'Holster & trade', price:7999,
     description:'Slim-fit stretch work trousers with holster pockets and reinforced knees for working close to the floor.',
-    url:'https://www.snickersworkwear.co.uk/products/trousers/work-trousers/62410404', colours:[['grey','Grey / Black','black'],black,['green','Forest Green / Black','black']]}
-];
+    url:'https://www.snickersworkwear.co.uk/products/trousers/work-trousers/62410404', colours:[['grey','Grey / Black','black'],black,['green','Forest Green / Black','black']]},
+  {key:'T803', brand:'Portwest', name:'KX3 Flexi Joggers', purpose:'Work joggers', price:5159,
+    description:'Slim work joggers with an elasticated waist and cargo storage.', fit:'Letter size', example:'M',
+    logoEnquiry:'The supplier offers left-thigh embroidery on a single pair.',
+    url:'https://kingstonbranding.co.uk/product/portwest-kx3-flexi-joggers-t803/', colours:[black,['grey','Metal Grey']]},
+  {key:'1459-1845', brand:'Blåkläder', name:'Service Trousers Stretch', purpose:'Service & installation', price:9456,
+    description:'Lightweight service trousers with articulated knees, stretch at the seat and a zipped leg pocket.', fit:'UK waist and length', example:'34R',
+    logoEnquiry:'The supplier accepts branding enquiries. Position and method are confirmed individually.',
+    brandingSource:'https://scandiworkwear.co.uk/service-trousers-stretch.html',
+    url:'https://www.blaklader.uk/en/product/14591845-service-trousers-stretch', colours:[['stone','Stone / Black','black'],black]},
+  {key:'17179-311', brand:'MASCOT', name:'ADVANCED Stretch', purpose:'Kneepad trousers', price:9212,
+    description:'Lightweight stretch trousers with adjustable CORDURA kneepad pockets, side zip access and knee ventilation.',
+    logoEnquiry:'The supplier offers print or embroidery on the left or right leg.',
+    url:'https://www.misupplies.co.uk/products/17179-advanced-trousers-with-kneepad-pockets-with-stretch-material17179-311', colours:[black]},
+  {key:'77441', brand:'Helly Hansen', name:'Chelsea Evolution Construction', purpose:'Holster & trade', price:11108,
+    description:'Construction trousers with hanging tool pockets, a reinforced rule pocket and adjustable kneepad pockets.',
+    logoEnquiry:'The supplier offers print or embroidery on the left or right leg.',
+    url:'https://www.misupplies.co.uk/products/77441-chelsea-evolution-construction-trouser77441?variant=52862593335639', colours:[navy]},
+  {key:'6251', brand:'Snickers Workwear', name:'AllroundWork 6251 Loose Fit', purpose:'Holster & trade', price:12000,
+    description:'Loose-fit stretch work trousers with holster pockets for tools and fixings.',
+    logoEnquiry:'The supplier offers left-thigh embroidery on a single pair.',
+    url:'https://kingstonbranding.co.uk/product/snickers-6251-allroundwork-stretch-loose-fit-work-trousers-holster-pockets/', colours:[['black','Black / Black','black'],['grey','Grey / Black','black'],['navy','Navy / Black','black']]}
+].sort((a, b) => a.price - b.price);
 export const trouserVariants = styles.flatMap(style => style.colours.map(([tone, label, trim]) => ({
   id:'tr-' + style.key.toLowerCase() + '-' + label.toLowerCase().replaceAll(' / ','-').replaceAll(' ','-'),
   styleKey:style.key, name:style.brand + ' ' + style.name, detail:label, group:'Work trousers',
-  price:style.price, tone, trim, sizes:[], printCode:''
+  price:style.price, tone, trim, sizes:[], printCode:'', acceptsLogoEnquiry:Boolean(style.logoEnquiry)
 })));
 export const trouserById = new Map(trouserVariants.map(v => [v.id, v]));
+
+// Add only approved, orderable single-pair retail offers. Each deliveredPence is
+// the customer total for the stated variant including print, VAT and delivery.
+export const printedOffers = [];
