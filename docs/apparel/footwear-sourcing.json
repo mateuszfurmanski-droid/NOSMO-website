@@ -61,10 +61,11 @@
     {
       "name": "Strauss UK",
       "reference": "https://www.strauss.com/uk/en/",
-      "status": "single_unit_dispatch_available",
-      "terms": "trade_price_stock_and_other_terms_pending",
+      "status": "single_unit_dispatch_available_retail_purchase_only",
+      "terms": "no_reseller_trade_prices_variant_stock_delivered_cost_and_other_terms_pending",
       "singleUnitDirectToCustomer": true,
-      "dispatchEvidence": "Owner update, 30 November 2026"
+      "dispatchEvidence": "Owner update, 30 November 2026",
+      "tradePricingAvailable": false
     },
     {
       "name": "Sterling Safetywear",
@@ -147,7 +148,7 @@
       "model": "Strauss 3002 Mid",
       "retailBenchmarkGBP": 80.28,
       "styleStatus": "candidate",
-      "supplyStatus": "single_unit_direct_dispatch_owner_confirmed_price_and_stock_pending",
+      "supplyStatus": "single_unit_direct_dispatch_owner_confirmed_retail_cost_and_terms_pending",
       "publicSale": false,
       "footwearCollection": "Mandatory"
     },
@@ -155,7 +156,7 @@
       "model": "Strauss Omaha Mid",
       "retailBenchmarkGBP": 89.88,
       "styleStatus": "candidate",
-      "supplyStatus": "single_unit_direct_dispatch_owner_confirmed_price_and_stock_pending",
+      "supplyStatus": "single_unit_direct_dispatch_owner_confirmed_retail_cost_and_terms_pending",
       "publicSale": false,
       "footwearCollection": "Professional"
     },
@@ -163,7 +164,7 @@
       "model": "Strauss Kastra II Mid",
       "retailBenchmarkGBP": 140.28,
       "styleStatus": "candidate",
-      "supplyStatus": "single_unit_direct_dispatch_owner_confirmed_price_and_stock_pending",
+      "supplyStatus": "single_unit_direct_dispatch_owner_confirmed_retail_cost_and_terms_pending",
       "publicSale": false,
       "footwearCollection": "Quantum"
     },
@@ -171,7 +172,7 @@
       "model": "Strauss Nembus High",
       "retailBenchmarkGBP": 131.88,
       "styleStatus": "candidate",
-      "supplyStatus": "single_unit_direct_dispatch_owner_confirmed_price_and_stock_pending",
+      "supplyStatus": "single_unit_direct_dispatch_owner_confirmed_retail_cost_and_terms_pending",
       "publicSale": false,
       "footwearCollection": "Quantum"
     },
@@ -179,7 +180,7 @@
       "model": "Strauss Okomu Mid",
       "retailBenchmarkGBP": 130.68,
       "styleStatus": "candidate",
-      "supplyStatus": "single_unit_direct_dispatch_owner_confirmed_price_and_stock_pending",
+      "supplyStatus": "single_unit_direct_dispatch_owner_confirmed_retail_cost_and_terms_pending",
       "publicSale": false,
       "footwearCollection": "Professional"
     },
@@ -187,7 +188,7 @@
       "model": "Strauss Spes II Mid",
       "retailBenchmarkGBP": 119.88,
       "styleStatus": "candidate",
-      "supplyStatus": "single_unit_direct_dispatch_owner_confirmed_price_and_stock_pending",
+      "supplyStatus": "single_unit_direct_dispatch_owner_confirmed_retail_cost_and_terms_pending",
       "publicSale": false,
       "footwearCollection": "Professional"
     },
