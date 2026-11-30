@@ -2,6 +2,8 @@
 
 Before any apparel work, read and follow the [Master Standard](../../docs/apparel/NOSMO-STANDARD.md). It is the authoritative consolidated policy for this directory and all subdirectories. It also applies to the storefront, artwork, supplier integrations and catalogue records elsewhere in this repository. Historical instructions remain in Git history; use the master standard for current decisions. Do not reinterpret owner-approved branding or silently override it.
 
+Mandatory workflow: find real SKU → verify exact print areas → confirm terms by supplier email → create actual NOSMO print files and obtain exact-artwork approval → publish eligible product and verify the live shop. Progress each viable SKU immediately; never wait for unrelated supplier replies or substitute research summaries for execution. Stock trousers and footwear do not need decoration.
+
 Non-negotiable rules:
 - Use a real supplier garment and verified decoration zones. Never invent a garment or claim that an AI mockup proves feasibility.
 - Original NOSMO SVG only. Small front wordmark; centred upper-back block directly below collar: brain + N, two-digit style code, compact QR, vertical name. Never put QR on shoulder or sleeve. Preserve the encoded destination. No generated logos, fake QR or white QR box.
