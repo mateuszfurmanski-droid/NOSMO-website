@@ -809,7 +809,9 @@
         "Supplier trade terms and price",
         "Exact SKU/colour/sizes and conformity",
         "Authorised photography and delivery/returns"
-      ]
+      ],
+      "existingCatalogueName": "Puma Iconic Low",
+      "releaseAction": "update_existing_listing_not_create_duplicate"
     },
     {
       "id": "FW-023",
@@ -919,5 +921,6 @@
         "Authorised photography and delivery/returns"
       ]
     }
-  ]
+  ],
+  "mergePolicy": "Preserve all existing footwear listings unless explicitly rejected by owner or evidence requires withdrawal. Draft count is not a catalogue cap. Match exact SKU and variant before merge; upgrade existing Puma Iconic Low rather than create duplicate if variant matches."
 }
