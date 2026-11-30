@@ -7,3 +7,15 @@ On stock hi-vis garments with small decoration fields, use the NOSMO wordmark on
 Use the approved style artwork on garments with suitable print fields. The original HH 75113 Vector Lattice 10 board is a separate full-garment concept with fine angular lines and the sleeve wordmark. Treat it as a sample enquiry until panel and sleeve printing are confirmed.
 
 Use the supplier's actual decoration zones. Leave seams, reflective tapes and excluded areas clear. Where dimensions are unknown, identify the mock-up as a placement proposal until the supplier confirms the range by size. For a finished hi-vis product, retain the pending approval status until the exact decorated combination and class are confirmed. Check the digital QR from the final artwork and check the physical sample on its actual fabric before release.
+
+## Product release and prototype pricing
+
+NOSMO-branded garments are the priority. Keep the Quantum target at approximately 50 curated variants on verified base garments; do not invent supplier garments or print capabilities. Original stock trousers and footwear do not require NOSMO decoration, but still require verified supply, price, delivery, returns and applicable product conformity.
+
+Every new decorated listing must have a supplier-specific record identifying the exact manufacturer SKU, colour, size range, print method, permitted position and dimensions, artwork revision, written feasibility confirmation, single-item or minimum-order terms, landed cost, lead time, direct fulfilment and returns. For PPE, require documented conformity of the finished decorated garment; certified materials alone do not establish conformity. Hold unverified designs out of the customer catalogue and disable checkout. A supplier's general decoration service does not approve a particular design.
+
+Two routes:
+- Repeatable made-to-order: price from confirmed garment, decoration, delivery and other applicable costs; release only after the exact design and supply route are approved.
+- Prototype Edition: first unit at the confirmed full cost of the prototype plus NOSMO's approved markup, with applicable tax treatment and fees explicitly accounted for. Quote separately from subsequent production units. Confirm a single finished unit can be purchased without a batch commitment, whether resale is permitted, expected quality and lead time, shipping/import charges and cancellation/refund terms. Clearly identify a made-to-order prototype before purchase. Do not represent an uncertified PPE prototype as suitable protective equipment or offer it for sale before applicable legal and product-safety requirements are satisfied. Do not promise customer-funded development without a supplier-approved specification and customer agreement. No deposit or production without authorisation.
+
+Do not choose a markup percentage without owner approval. Do not publish a numeric prototype selling price based solely on an EXW development fee or a provisional catalogue allowance. Keep unconfirmed products in development; store confidential supplier quotations outside the public repository.
