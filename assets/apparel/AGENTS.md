@@ -1,29 +1,15 @@
-# NOSMO Work Apparel print direction
+# NOSMO WORK APPAREL — mandatory project instructions
 
-A print design has one two-digit code across every garment, collection, colour, price and print coverage. Original is 01, Broken Lines is 05 and Triangular Mesh is 06. The register in details/t-shirt-collection.html#style-key records unique design codes. Use it for every catalogue listing, front/back mark, order and print file. The garment SKU identifies the orderable item separately. Reuse 11 Concrete Estate for its full-print coverage. A distinct design takes a distinct two-digit code. Before registering a new design, also check the internal print pack’s 02_Style-key.txt for reserved and historical numbers. Keep original source captions in the historical archive.
+Before any apparel work, read and follow the [Master Standard](../../docs/apparel/NOSMO-STANDARD.md). It is the authoritative consolidated policy for this directory and all subdirectories. It also applies to the storefront, artwork, supplier integrations and catalogue records elsewhere in this repository. Historical instructions remain in Git history; use the master standard for current decisions. Do not reinterpret owner-approved branding or silently override it.
 
-On stock hi-vis garments with small decoration fields, use the NOSMO wordmark on the permitted front position and the compact back identity on the upper back. Arrange the authentic brain + N, the two-digit style number, a small scannable QR and the vertical style name in that order. Leave open fluorescent fabric around the mark. Use the classic 32 × 32 mm QR including its quiet zone on sportswear, including the JC002 long sleeve. Preserve the original encoded destination.
+Non-negotiable rules:
+- Use a real supplier garment and verified decoration zones. Never invent a garment or claim that an AI mockup proves feasibility.
+- Original NOSMO SVG only. Small front wordmark; centred upper-back block directly below collar: brain + N, two-digit style code, compact QR, vertical name. Never put QR on shoulder or sleeve. Preserve the encoded destination. No generated logos, fake QR or white QR box.
+- Preserve the style register and original brand assets. Quantum 09 and Triangular Mesh/Dual Mesh 06 are the current design direction. No arbitrary numbering.
+- Keep print geometry inside verified physical bounds, check minimum strokes/gaps and QR at final size. Do not assume process constraints or certification across different garments. Never print over reflective tapes.
+- Hide unverified decorated designs from customer shopping; stock trousers and footwear need no decoration but their fulfilment and applicable conformity must be confirmed before purchase. No unsupported ready-to-order claims.
+- One NOSMO shop. Single-piece fulfilment preferred. Prototype first-unit price equals verified full cost plus owner-approved markup; no arbitrary price or paid commitment.
+- Never publish supplier secrets or customer data. Test before enabling checkout or live fulfilment.
+- Report actual changes, tests, publication status and blockers. Reuse the existing work instead of repeating plans.
 
-Use the approved style artwork on garments with suitable print fields. The original HH 75113 Vector Lattice 10 board is a separate full-garment concept with fine angular lines and the sleeve wordmark. Treat it as a sample enquiry until panel and sleeve printing are confirmed.
-
-Use the supplier's actual decoration zones. Leave seams, reflective tapes and excluded areas clear. Where dimensions are unknown, identify the mock-up as a placement proposal until the supplier confirms the range by size. For a finished hi-vis product, retain the pending approval status until the exact decorated combination and class are confirmed. Check the digital QR from the final artwork and check the physical sample on its actual fabric before release.
-
-## Product release and prototype pricing
-
-NOSMO-branded garments are the priority. Keep the Quantum target at approximately 50 curated variants on verified base garments; do not invent supplier garments or print capabilities. Original stock trousers and footwear do not require NOSMO decoration, but still require verified supply, price, delivery, returns and applicable product conformity.
-
-Every new decorated listing must have a supplier-specific record identifying the exact manufacturer SKU, colour, size range, print method, permitted position and dimensions, artwork revision, written feasibility confirmation, single-item or minimum-order terms, landed cost, lead time, direct fulfilment and returns. For PPE, require documented conformity of the finished decorated garment; certified materials alone do not establish conformity. Hold unverified designs out of the customer catalogue and disable checkout. A supplier's general decoration service does not approve a particular design.
-
-Two routes:
-- Repeatable made-to-order: price from confirmed garment, decoration, delivery and other applicable costs; release only after the exact design and supply route are approved.
-- Prototype Edition: first unit at the confirmed full cost of the prototype plus NOSMO's approved markup, with applicable tax treatment and fees explicitly accounted for. Quote separately from subsequent production units. Confirm a single finished unit can be purchased without a batch commitment, whether resale is permitted, expected quality and lead time, shipping/import charges and cancellation/refund terms. Clearly identify a made-to-order prototype before purchase. Do not represent an uncertified PPE prototype as suitable protective equipment or offer it for sale before applicable legal and product-safety requirements are satisfied. Do not promise customer-funded development without a supplier-approved specification and customer agreement. No deposit or production without authorisation.
-
-Do not choose a markup percentage without owner approval. Do not publish a numeric prototype selling price based solely on an EXW development fee or a provisional catalogue allowance. Keep unconfirmed products in development; store confidential supplier quotations outside the public repository.
-
-## Immutable NOSMO brand artwork
-
-Never ask a generative image model to redraw the NOSMO brain + N symbol, NOSMO wordmark, style numbers or QR code. Create unbranded garment previews, then composite the original approved vector artwork from the project assets using a deterministic graphics workflow. Preserve the exact outline, proportions and encoded QR destination. Only approved colour variants, uniform scaling and placement are permitted. A generated approximation is not a brand asset. Do not publish mockups containing altered logos, fake QR codes, unapproved certification claims or unverified garment construction. Inspect the composite against the original artwork before catalogue release. Retain the original source SVG separately from the visualisation.
-
-## Fixed upper-back identity placement (owner confirmed)
-
-The NOSMO identity block is always centred on the upper back directly below the rear collar seam. Its order is original brain + N, two-digit design code, compact QR, then vertical model/design name, following the original Quantum 09 reference at details/awdis-jc001-black.html and details/quantum-09.svg. Never relocate the QR to a shoulder, sleeve, chest, side or hem; do not split the identity block. The front has a small original NOSMO wordmark or approved emblem. Do not add a white QR box; preserve the original encoded destination and the approved contrasting quiet zone. Keep the existing compact layout. The 32 mm reference QR remains the visual baseline; use the smallest technically feasible size for each print process, with a 50 mm QR only as a DTF test variant when required by the supplier's minimum module size. Validate scannability, actual dimensions, and decoration clearance before production. No changes to the original logo or arbitrary relocation of the branding to solve print constraints. If a garment cannot accommodate the standard layout, hold it for review rather than inventing a different layout.
+Reference: [original identity](details/quantum-09.svg), [original placement](details/awdis-jc001-black.html), [style register](details/t-shirt-collection.html#style-key).
