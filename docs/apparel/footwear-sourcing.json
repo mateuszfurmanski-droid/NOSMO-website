@@ -1,0 +1,271 @@
+{
+  "updated": "2026-11-30",
+  "scope": "Public sourcing references only. Retail benchmark prices in GBP are not wholesale quotes, stock guarantees or NOSMO selling prices. No approval implied.",
+  "supplierRequests": [
+    {
+      "name": "JRS Industrial",
+      "reference": "https://jrsindustrial.co.uk/collections/safety-boots",
+      "status": "full_catalogue_enquiry_sent_2026-11-30",
+      "terms": "pending"
+    },
+    {
+      "name": "BIG Safety",
+      "reference": "https://www.bigsafety.co.uk/contact-3",
+      "status": "full_catalogue_enquiry_sent_2026-11-30",
+      "terms": "pending"
+    },
+    {
+      "name": "BK Safetywear",
+      "reference": "https://www.bksafetywear.co.uk/trade-accounts.html",
+      "status": "full_catalogue_enquiry_sent_2026-11-30",
+      "terms": "pending"
+    },
+    {
+      "name": "Footwear Industries",
+      "reference": "https://www.footwearindustries.com/",
+      "status": "full_catalogue_enquiry_sent_2026-11-30",
+      "terms": "pending"
+    },
+    {
+      "name": "OAKEYS Safety",
+      "reference": "https://www.oakeyssafety.co.uk/",
+      "status": "full_catalogue_enquiry_sent_2026-11-30",
+      "terms": "pending"
+    },
+    {
+      "name": "Hard Yakka UK",
+      "reference": "https://www.hardyakkaworkwear.co.uk/collections/footwear",
+      "status": "full_catalogue_enquiry_sent_2026-11-30",
+      "terms": "pending"
+    },
+    {
+      "name": "Redback UK",
+      "reference": "https://redbackboots.co.uk/pages/contact-us",
+      "status": "full_catalogue_enquiry_sent_2026-11-30",
+      "terms": "pending"
+    },
+    {
+      "name": "Blundstone UK",
+      "reference": "https://www.blundstone.co.uk/",
+      "status": "full_catalogue_enquiry_sent_2026-11-30",
+      "terms": "pending"
+    },
+    {
+      "name": "BAD Workwear",
+      "reference": "https://badworkwear.co.uk/collections/work-boots-for-men-women",
+      "status": "full_catalogue_enquiry_sent_2026-11-30",
+      "terms": "pending"
+    },
+    {
+      "name": "Strauss UK",
+      "reference": "https://www.strauss.com/uk/en/",
+      "status": "full_catalogue_enquiry_sent_2026-11-30",
+      "terms": "pending"
+    },
+    {
+      "name": "Sterling Safetywear",
+      "reference": "https://www.sterlingsafetywear.co.uk/",
+      "status": "full_catalogue_enquiry_sent_2026-11-30",
+      "terms": "pending"
+    },
+    {
+      "name": "Footsure / Gardiner",
+      "reference": "https://azb2b-footsure.gardinerbros.co.uk/contact.html",
+      "status": "full_catalogue_enquiry_sent_2026-11-30",
+      "terms": "pending"
+    }
+  ],
+  "previousRequest": {
+    "name": "Global Safety",
+    "reference": "https://global-safety.co.uk/",
+    "status": "previous_reseller_enquiry_sent"
+  },
+  "required": [
+    "full UK catalogue and trade prices",
+    "SKU/EAN colour size stock",
+    "single unit and MOQ",
+    "VAT shipping payment terms",
+    "direct neutral dispatch invoice NOSMO tracking returns",
+    "resale and image rights",
+    "applicable GB PPE conformity",
+    "apparel print method zones dimensions cost"
+  ],
+  "products": [
+    {
+      "model": "BAD Signature",
+      "retailBenchmarkGBP": 109,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "BAD Storm",
+      "retailBenchmarkGBP": 89,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "BAD Atlas",
+      "retailBenchmarkGBP": 89,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "BAD Cage",
+      "retailBenchmarkGBP": 77,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "BAD Flash Zip",
+      "retailBenchmarkGBP": 77,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "BAD Play Zip",
+      "retailBenchmarkGBP": 77,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "Strauss 3002 Mid",
+      "retailBenchmarkGBP": 80.28,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "Strauss Omaha Mid",
+      "retailBenchmarkGBP": 89.88,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "Strauss Kastra II Mid",
+      "retailBenchmarkGBP": 140.28,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "Strauss Nembus High",
+      "retailBenchmarkGBP": 131.88,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "Strauss Okomu Mid",
+      "retailBenchmarkGBP": 130.68,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "Strauss Spes II Mid",
+      "retailBenchmarkGBP": 119.88,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "Hard Yakka 3056",
+      "retailBenchmarkGBP": 64.25,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "Hard Yakka Fusion S7S",
+      "retailBenchmarkGBP": 149.99,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "Steel Blue Parkes Zip Scuff",
+      "retailBenchmarkGBP": 97.49,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "Timberland PRO Iconic",
+      "retailBenchmarkGBP": 129.84,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "Timberland PRO Titan",
+      "retailBenchmarkGBP": 138.99,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "CAT Premier Waterproof",
+      "retailBenchmarkGBP": 99.99,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "Puma Conquest",
+      "retailBenchmarkGBP": 90.2,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "HAIX Airpower XR3",
+      "retailBenchmarkGBP": 189.99,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "Carhartt Detroit Reflective Zip",
+      "retailBenchmarkGBP": 80,
+      "styleStatus": "candidate",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "Puma Iconic Low",
+      "retailBenchmarkGBP": 49.99,
+      "styleStatus": "owner_approved_style",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "Puma Frontcourt Low",
+      "retailBenchmarkGBP": 79.99,
+      "styleStatus": "owner_approved_style",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "Reebok BB4500 S3",
+      "retailBenchmarkGBP": 135,
+      "styleStatus": "owner_approved_style",
+      "supplyStatus": "pending",
+      "publicSale": false
+    },
+    {
+      "model": "Reebok Speed TR",
+      "retailBenchmarkGBP": 142.8,
+      "styleStatus": "owner_approved_style",
+      "supplyStatus": "pending",
+      "publicSale": false
+    }
+  ],
+  "badNote": "Official UK-facing retail shipping page states dispatch from Melbourne. Retail terms restrict commercial use; separate authorised reseller arrangement and applicable GB conformity required. https://badworkwear.co.uk/pages/shipping-deliveries ; https://badworkwear.co.uk/pages/trade-terms"
+}
