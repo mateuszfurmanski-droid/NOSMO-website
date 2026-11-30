@@ -5,7 +5,7 @@ Follow [Master Standard V1.1](NOSMO-STANDARD.md). This outfit is a coordinated r
 ## First coordinated outfit
 | Part | Exact model / colour | Route | Release blocker |
 |---|---|---|---|
-| Signature top | AWDis JC001 Jet Black, NOSMO Quantum 09 | Inkthreadable DTF, front and back, up to 320 × 500 mm per side | Exact revised artwork acceptance, final editor total, sample/QR test |
+| Signature top | AWDis JC001 Jet Black, NOSMO Quantum 09 | Inkthreadable DTF, front and back, up to 320 × 500 mm per side | Editor placement/total, tracked shipping and sample/QR test; no pre-order supplier proofs |
 | Bottom | Snickers AllroundWork 6241-0404 Black/Black | Unmodified stock, Hultafors or approved trade reseller | Single-item terms, price, stock, direct delivery, resale and returns |
 | Footwear | Not selected — new streetwear-style candidates in register | Unmodified stock | Owner style selection, then exact supplier and conformity verification |
 | Optional premium layer | MASCOT Customized 22585-608-09 Black zip fleece | MI Supplies, chest and back print | Exact print dimensions, process and commercial approval; no artwork made outside confirmed fields |
@@ -19,7 +19,7 @@ Public references (retail benchmarks only, not approved NOSMO prices):
 ## Print files already sent for exact technical review
 - [JC001 front v2](../../assets/apparel/details/print-review/quantum-09-jc001-front-qr50-v2.svg)
 - [JC001 back v2](../../assets/apparel/details/print-review/quantum-09-jc001-back-qr50-v2.svg)
-- Original identity remains centred below collar: brain + N, 09, compact QR, vertical name. 1.4 mm decorative strokes, 50 mm QR trial; residual logo/QR feature and sample validation pending. No shoulder/sleeve QR. SVG is review source; supplier PNG/export and exact dimensions still to be checked.
+- Original identity remains centred below collar: brain + N, 09, compact QR, vertical name. 1.4 mm decorative strokes, 50 mm QR trial; residual logo/QR feature and sample validation pending. No shoulder/sleeve QR. Separate transparent RGB PNGs were exported from the review vectors at 300 ppi, 3780 × 5906 pixels, and saved in the private product archive. The back PNG digitally decodes to the original Quantum 09 destination. Garment placement and the physical scan remain to be tested.
 
 ## Historical footwear shortlist — rejected
 Retained for traceability only. These options are not part of Q-OUT-001 revision 2 and must not be restored without owner approval.
@@ -33,7 +33,7 @@ Retained for traceability only. These options are not part of Q-OUT-001 revision
 | Albatros Levitate Low | Supplier confirmation requested | Athletic alternative; verify exact model/colour and declaration |
 
 ## Supplier work
-Exact-artwork review request sent to Inkthreadable; SKU-specific requests sent to Hultafors UK, MI Supplies and Footsure. No supplier acceptance inferred from sent enquiries. Confidential correspondence and trade prices must remain in private records. Existing public stock enquiries remain unchanged. No payment or purchase authorised.
+Inkthreadable replied on 30 November. Both sides use the 320 × 500 mm JC001 template. No minimum order or setup fee. White-label dispatch and direct invoicing to NOSMO are available. The supplier does not review artwork or provide proofs before an order; the design editor shows placement and pricing. A sample is still needed for a physical QR and wash test. Commercial details are recorded privately. SKU-specific requests sent to Hultafors UK, MI Supplies and Footsure. No supplier acceptance inferred from sent enquiries. Confidential correspondence and trade prices must remain in private records. Existing public stock enquiries remain unchanged. No payment or purchase authorised.
 
 ## Release gates
 - [ ] Print approval and physical sample for Quantum top.
