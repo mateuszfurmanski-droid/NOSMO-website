@@ -63,6 +63,8 @@ export function mountTrousers(selected, updateBasket) {
   const form = dialog.querySelector('form'), variantField = form.elements.colour;
   const sizeField = form.elements.fit, amountField = form.elements.amount;
   const status = dialog.querySelector('.tr-status'), lines = dialog.querySelector('.fit-lines');
+  const logoFilter = root.querySelector('#tr-logo-only');
+  const logoField = form.elements.logoEnquiry;
   let currentStyle, trigger, activeVariant;
   const chosenColours = new Map(), cardControls = new WeakMap();
 
@@ -72,6 +74,7 @@ export function mountTrousers(selected, updateBasket) {
   function showQuantities() {
     lines.replaceChildren();
     const item = selected.get(activeVariant.id);
+    logoField.checked = Boolean(item?.logoEnquiry);
     for (const [label, n] of Object.entries(item?.sizeBreakdown || {})) {
       const row = node('div','fit-row'), remove = node('button','fit-remove','Remove');
       remove.type = 'button';
@@ -102,13 +105,20 @@ export function mountTrousers(selected, updateBasket) {
     dialog.querySelector('h2').textContent = style.name;
     dialog.querySelector('.fit-brand').textContent = style.brand + ' · ' + style.key;
     dialog.querySelector('.fit-description').textContent = style.description;
+    logoField.parentElement.hidden = !style.logoEnquiry;
+    dialog.querySelector('.fit-note').textContent = style.logoEnquiry
+      ? style.logoEnquiry + ' Ask for the NOSMO artwork, placement and cost to be confirmed for your size. The guide price covers the unbranded pair.'
+      : 'Stock enquiry. We confirm your size, availability, delivery and final price before you order.';
     dialog.querySelector('.fit-price').textContent = money(style.price) + ' estimated per pair, incl. VAT';
     const photo = dialog.querySelector('.brand-gallery');
     const oldPhoto=dialog.querySelector('.fit-product-photo'); if(oldPhoto) oldPhoto.remove();
     const preview=photoElement(style,variant,true); preview.classList.add('fit-product-photo');
-    dialog.querySelector('h2').after(preview);
-    photo.hidden=true;
+    if (picture(style,variant)) dialog.querySelector('h2').after(preview);
+    photo.hidden=false; photo.href=style.url; photo.textContent='View product photos and sizes';
     const oldSource=dialog.querySelector('.fit-photo-source'); if(oldSource) oldSource.remove();
+    const brandingLink = dialog.querySelector('.fit-brand-source');
+    brandingLink.hidden = !style.brandingSource;
+    if (style.brandingSource) brandingLink.href = style.brandingSource;
     variantField.replaceChildren(...list.map(v => option(v.id,v.detail)));
     variantField.value = variant.id;
     dialog.querySelector('.size-label').textContent = style.fit || 'Waist and inside leg (inches)';
@@ -122,6 +132,7 @@ export function mountTrousers(selected, updateBasket) {
     grid.replaceChildren();
     let n = 0;
     for (const style of styles) {
+      if (logoFilter.checked && !style.logoEnquiry) continue;
       if (root.dataset.hiVisOnly === 'true' && style.purpose !== 'Hi-vis') continue;
       if (use.value && use.value !== style.purpose) continue;
       const variants = byStyle(style.key);
@@ -144,6 +155,11 @@ export function mountTrousers(selected, updateBasket) {
       }
       top.append(caption);
       function makeCardPhoto(variant) {
+        if (!picture(style,variant)) {
+          const info = node('span','tr-stock-summary');
+          info.append(node('span','',style.purpose),node('strong','', '~' + money(style.price)));
+          return info;
+        }
         const photo = photoElement(style,variant);
         photo.append(node('span','swatch-price',money(style.price)));
         const zoom = node('span','tr-magnifier'); zoom.setAttribute('aria-hidden','true');
@@ -194,6 +210,10 @@ export function mountTrousers(selected, updateBasket) {
     if(oldPhoto) oldPhoto.replaceWith(preview);
         sizeField.value = ''; status.textContent = ''; showQuantities();
   };
+  logoField.onchange = () => {
+    const item = selected.get(activeVariant.id);
+    if (item) item.logoEnquiry = logoField.checked;
+  };
   form.onsubmit = e => {
     e.preventDefault();
     if (!form.reportValidity()) return;
@@ -203,6 +223,7 @@ export function mountTrousers(selected, updateBasket) {
     if (item.planned + amount > 9999 || (!Object.hasOwn(item.sizeBreakdown,label) && Object.keys(item.sizeBreakdown).length >= 12)) {
       status.textContent = 'Maximum 9,999 pairs and 12 size entries per colour.'; return;
     }
+    item.logoEnquiry = Boolean(currentStyle.logoEnquiry && logoField.checked);
     item.sizeBreakdown[label] = (item.sizeBreakdown[label] || 0) + amount;
     item.planned += amount;
     selected.set(item.id,item); refresh();
@@ -212,13 +233,13 @@ export function mountTrousers(selected, updateBasket) {
   dialog.querySelector('.fit-done').onclick = () => dialog.close();
   dialog.querySelector('.fit-close').onclick = () => dialog.close();
   dialog.addEventListener('close', () => trigger?.focus({preventScroll:true}));
-  tone.onchange = use.onchange = draw;
-  root.querySelector('.range-reset').onclick = () => { tone.value=''; use.value=root.dataset.hiVisOnly==='true'?'Hi-vis':''; draw(); };
+  logoFilter.onchange = tone.onchange = use.onchange = draw;
+  root.querySelector('.range-reset').onclick = () => { logoFilter.checked=false; tone.value=''; use.value=root.dataset.hiVisOnly==='true'?'Hi-vis':''; draw(); };
   draw();
   function openStyle(key, preferredTone = 'black') {
     const style = styles.find(s => s.key === key);
     if (!style) return false;
-    tone.value = ''; use.value = ''; draw();
+    logoFilter.checked=false; tone.value = ''; use.value = ''; draw();
     const card = [...grid.children].find(c => c.dataset.style === key);
     const variants = byStyle(key);
     const variant = variants.find(v => v.tone === preferredTone) || variants[0];
