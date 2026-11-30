@@ -1,6 +1,6 @@
 import { colours, styles, trouserVariants } from './trousers.js';
 
-import {mountProductGallery, showSupplierLinks} from './product-gallery.js';
+import {mountProductGallery, showProductSources} from './product-gallery.js?rev=gallery3';
 import {trouserMedia} from './supplier-media.js';
 
 const money = n => new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP'}).format(n / 100);
@@ -73,11 +73,11 @@ export function mountTrousers(selected, updateBasket) {
   const gallery = mountProductGallery(dialog.querySelector('#trouser-photos'));
   function showPhotos(style, variant) {
     const media = trouserMedia[variant.id] || {};
-    const views = (media.display || []).map(src => ({src,label:variant.detail}));
+    const views = (media.display || []).map((src, i) => ({src,label:variant.detail + ' · view ' + (i + 1)}));
     const fallback = picture(style,variant);
-    if (fallback && !views.some(view => view.src === fallback)) views.push({src:fallback,label:variant.detail,fallbacks:pictureSources(style,variant,fallback).slice(1)});
+    if (fallback && !views.length) views.push({src:fallback,label:variant.detail,fallbacks:pictureSources(style,variant,fallback).slice(1)});
     gallery.set(style.brand + ' ' + style.name,views);
-    showSupplierLinks(dialog.querySelector('.supplier-gallery-links'), media, style.url, views.map(view => view.src), style.sheet);
+    showProductSources(dialog.querySelector('.supplier-gallery-links'), media, style.url, style.sheet);
   }
   const chosenColours = new Map(), cardControls = new WeakMap();
 

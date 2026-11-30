@@ -32,10 +32,10 @@ body:has(:is(#photo-viewer,#supplier-product,#tr-fit)[open]) { overflow:hidden }
   .viewer-head { padding:6px 10px }
 }
 .supplier-gallery-links { margin:12px 0 }
+.supplier-gallery-links:empty { display:none }
 .supplier-gallery-links a { color:var(--lime); text-underline-offset:3px }
-.supplier-gallery-links details { margin:8px 0; border-top:1px solid var(--line) }
-.supplier-gallery-links summary { cursor:pointer; padding:12px 0 }
-.supplier-gallery-links details div { display:flex; flex-wrap:wrap; gap:6px }
-.supplier-gallery-links details a { display:inline-flex; align-items:center; min-height:44px; padding:0 10px; border:1px solid var(--line); border-radius:5px; font-size:.875rem }
-#supplier-product .viewer-body:has(.product-gallery[hidden]) { display:block }
+#supplier-product .viewer-body:has(.product-gallery[hidden]), #tr-fit .viewer-body:has(.product-gallery[hidden]) { display:block }
 .supplier-gallery-links > a { display:inline-flex; align-items:center; min-height:44px; margin-right:12px }
+.footwear-stage .footwear-photo-placeholder { padding:1.6rem .7rem; max-width:27ch; line-height:1.35; font-size:clamp(.85rem,2.3vw,1rem); text-wrap:balance }
+.footwear-stage .supplier-image img { opacity:0 }
+.footwear-stage .supplier-image img[data-loaded] { opacity:1 }
