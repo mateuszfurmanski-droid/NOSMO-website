@@ -121,9 +121,8 @@ body:has(#pattern-guide[open]){overflow:hidden}
 #design-studies{margin:16px 0}#design-studies h3{margin:8px 4px 10px;font-size:clamp(1.15rem,3vw,1.7rem)}.design-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.design-card{position:relative;min-width:0;display:block;background:#f2f3f2;border:0;border-radius:4px;overflow:hidden;padding:0}.design-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}.design-card:focus-visible{outline-offset:-3px}#design-study{width:min(820px,95vw);max-height:92dvh;overflow:auto;background:#151813;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:0}#design-study::backdrop{background:#060805db}#design-title{font-size:1.25rem;margin:0}#design-close{min-height:44px;min-width:44px}.design-detail{padding:12px}.design-detail img{width:100%;height:auto;display:block;margin-bottom:10px;border-radius:4px}.design-detail a{color:var(--lime)}@media(max-width:450px){.design-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .design-menu-link{display:flex;align-items:center;justify-content:space-between;min-height:44px;margin-top:8px;padding:8px 10px;border:1px solid var(--lime);border-radius:5px;color:var(--lime);font-weight:750;text-decoration:none}.design-hero-link{display:inline-flex;align-items:center;min-height:44px;margin:6px 0 0 6px;color:#fff;text-decoration:none;font-weight:750;border-color:#aeb7a9;background:#1118} .verification-banner{display:flex;gap:9px;align-items:flex-start;padding:12px 10px;margin:12px 0;background:#1c211a;border:1px solid var(--line);border-radius:5px}.verification-dot{width:9px;height:9px;background:#d4ac65;border-radius:50%;flex:none;margin-top:6px}.verification-banner strong{font-size:.92rem}.verification-banner p,.verification-empty{font-size:.82rem;color:var(--mute);line-height:1.45;margin-top:4px}.verification-empty{padding:20px 10px}.partner-buy{display:block;text-decoration:none;text-align:center;margin:12px 0}.shop-hero img{object-fit:contain;object-position:right center}.shop-hero:after{background:linear-gradient(90deg,#0e100ef0,#1119 45%,#1111)}
 .photo-zoom .base-review{position:absolute;bottom:.45rem;left:.45rem;padding:.2rem .4rem;border-radius:4px;background:rgba(15,19,18,.88);color:#fff;font:600 .67rem/1.25 system-ui;pointer-events:none}
-.footwear-filters{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}.footwear-filters label{display:grid;gap:3px;font-size:.78rem;color:var(--mute)}.footwear-filters select{font:inherit;padding:.45rem .65rem;background:#1c201a;color:var(--ink);border:1px solid var(--line);border-radius:4px}.footwear-collection{margin:1rem 0}.footwear-collection h4{color:var(--ink);font-size:1rem;margin:0 0 .45rem}.footwear-pending{margin-top:.6rem;color:var(--mute)}.footwear-pending summary{cursor:pointer}.footwear-pending button{margin:4px 4px 0 0}
-</style><link rel="stylesheet" href="./product-gallery.css?rev=1"><link rel="stylesheet" href="./storefront.css?rev=visual1"></head><body><main>
-
+.footwear-filters{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}.footwear-filters label{display:grid;gap:3px;font-size:.78rem;color:var(--mute)}.footwear-filters select{font:inherit;padding:.45rem .65rem;background:#1c201a;color:var(--ink);border:1px solid var(--line);border-radius:4px}.footwear-collection{margin:1rem 0}.footwear-collection h4{color:var(--ink);font-size:1rem;margin:0 0 .45rem}
+</style><link rel="stylesheet" href="./product-gallery.css?rev=2"><link rel="stylesheet" href="./storefront.css?rev=visual1"></head><body><main>
 <h1 class="sr-only">NOSMO Work Apparel</h1>
 <section id="selection" aria-labelledby="choose">
 <h2 id="choose" class="sr-only" tabindex="-1">Garment gallery</h2>
@@ -631,7 +630,7 @@ const seriesOf = m => /^(quantum-09|dual-mesh-06|vector-lattice-10)$/.test(m.id)
 for(const m of models) m.series=seriesOf(m);
 import { styles as trouserStyles, trouserVariants, trouserById } from './trousers.js';
 import { footwearPhotos } from './footwear-photos.js?rev=visual1';
-import { mountTrousers, photoElement as outfitTrouserPhoto } from './trouser-gallery.js?rev=visual1';
+import { mountTrousers, photoElement as outfitTrouserPhoto } from './trouser-gallery.js?rev=gallery3';
 
 const outfitMatches = {
  'quantum-09':['6241','Snickers AllroundWork 6241'],
@@ -669,7 +668,7 @@ const selected=new Map(), cards=new Map();
 let group='All',pendingKey='',lastBody='',busy=false;
 const el=(tag,cls,txt)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(txt)node.textContent=txt;return node};
 import { productViews } from './product-views.js?rev=visual1';
-import {mountProductGallery, showSupplierLinks} from './product-gallery.js';
+import {mountProductGallery, showProductSources} from './product-gallery.js?rev=gallery3';
 import {footwearMedia} from './supplier-media.js';
 const photoViewer = $('photo-viewer');
 const garmentGallery = mountProductGallery($('garment-gallery'));
@@ -854,12 +853,18 @@ const footwearCollections = ['Mandatory', 'Professional', 'Quantum'];
 const footwearTypes = ['Trainers', 'Boots', 'Shoes'];
 const footwearProducts = supplierPreview.filter(item => footwearTypes.includes(item.group));
 
+function tileMagnifier() {
+ const magnifier=el('span','tile-magnifier'); magnifier.setAttribute('aria-hidden','true'); magnifier.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>';
+ return magnifier;
+}
 function footwearCard(item) {
  const card = el('button','supplier-preview-card');
  card.type = 'button';
  card.setAttribute('aria-label', item.name + ' · ' + item.footwearCollection + ' · stock enquiry');
  const stage = el('span','supplier-stage footwear-stage');
- stage.append(supplierImage(item.name,0,false), el('span','tile-price',supplierPrice(item.name)));
+ const photos = supplierImages[item.name] || [];
+ stage.append(footwearTilePhoto(item.name, photos), el('span','tile-price',supplierPrice(item.name)));
+ if (photos.length) stage.append(tileMagnifier());
  card.append(stage);
  card.onclick = () => openSupplier(item);
  return card;
@@ -880,26 +885,8 @@ function renderFootwear() {
    section.setAttribute('aria-label',tier + ' footwear');
    section.append(title);
    const grid = el('div','footwear-grid');
-   const pending = el('details','footwear-pending');
-   const summary = el('summary');
-   pending.append(summary);
-   let pendingCount = 0;
-   for (const item of items) {
-     if (supplierImages[item.name]?.length) {
-       grid.append(footwearCard(item));
-     } else {
-       const button = el('button','ghost',item.name + ' · ' + supplierPrice(item.name));
-       button.type = 'button';
-       button.onclick = () => openSupplier(item);
-       pending.append(button);
-       pendingCount++;
-     }
-   }
-   if (grid.childElementCount) section.append(grid);
-   if (pendingCount) {
-     summary.textContent = 'More styles · supplier galleries (' + pendingCount + ')';
-     section.append(pending);
-   }
+   grid.append(...items.map(footwearCard));
+   section.append(grid);
    root.append(section);
  }
  if (!root.childElementCount) root.append(el('p','estimate-note','No styles match these filters.'));
@@ -914,7 +901,31 @@ for (const [name, media] of Object.entries(footwearMedia)) {
 for (const [name, paths] of Object.entries(footwearPhotos)) supplierImages[name] = paths.map(path => new URL(path, galleryMediaURL).href);
 
 const supplierDetails={"Portwest B304 Hi-Vis Hoodie":["65% polyester / 35% cotton","Brushed lining, kangaroo pocket and ribbed cuffs","Yellow or orange; S–4XL","EN ISO 20471 Class 3"],"Portwest C470 Band and Brace Vest":["Lightweight 100% polyester","Hook-and-loop fastening; generous cut","EN ISO 20471 Class 2","Maximum 50 washes according to manufacturer care instructions"],"Rock Fall RF4500 Titanium":["Black full-grain leather; waterproof membrane","Fibreglass toe cap, penetration-resistant insert, side zip","UK 3–14","EN ISO 20345:2022 S7S CI HI HRO SC FO SR"],"Rock Fall RF910 Surge":["Water-resistant full-grain leather and waterproof construction","Fibreglass protective toe cap and penetration-resistant insert","Nitrile rubber outsole; reinforced heel and toe","UK 3–16; half sizes 6.5 and 10.5","EN ISO 20345:2022+A1:2024 SB CI E HRO PS SC WPA WR FO SR; confirm supplied declaration"],"Apache MOTION":["Waterproof breathable lining","Aluminium toe cap and composite penetration-resistant midsole","Phylon/rubber outsole; cushioned PU insole","Vegan-friendly construction","S3 WR SRC (manufacturer specification)"],"Puma Iconic Low":["Black suede upper; EU 36–49","Fibreglass toe cap and flexible puncture protection","Heat-resistant rubber outsole and cushioned footbed","Dry indoor work; not water-resistant"],"Puma Vivid Green Heart Low":["Sport-knit upper","Composite toe cap and penetration protection; confirm exact declaration"],"Puma Fuse Tech Womens":["Black/pink mesh upper","Steel toe and penetration-resistant midsole","EU 36–42 in distributor catalogue"],"Puma Airtwist Low":["Black leather upper","Fibreglass toe and flexible penetration-resistant insert","Water-resistant upper; not necessarily waterproof"],"DEWALT Krypton":["Lightweight moulded upper and cushioned sole","UK 6–12; dry indoor use"],"DEWALT Cutter":["UK 4–13; synthetic upper and steel toe cap","Not suitable where penetration-resistant soles are required"],"DEWALT Phoenix":["Steel toe cap and steel penetration-resistant midsole","Leather and mesh upper; ankle support","UK 7–12; waterproof"],"DEWALT McLaren Torque BOA":["BOA dial closure; black and orange","Composite toe and penetration-resistant midsole for UK listing","Confirm exact regional model and declaration"],"Skechers Tilido Fletchit CT":["UK 6–13","Slip-in heel design and cushioned memory foam insole","200 J composite toe cap and non-metallic penetration-resistant midsole","EN ISO 20345 S1PL ESD SR"],"Albatros Lift Impulse Low":["UK 7–12 including 10.5","Blue/black textile upper and cushioned sole","200 J fibreglass toe cap, composite penetration-resistant midsole","Not water-resistant; suitable for dry environments","Safety markings: S1 ESD HRO P SRA"]};
-function supplierImage(name,index,eager){const box=el('span','supplier-image'), img=el('img'), msg=el('span','supplier-photo-msg','Loading photo…');const urls=supplierImages[name]||[];img.alt=name;img.loading=eager?'eager':'lazy';img.decoding='async';img.referrerPolicy='no-referrer';let timer;img.onload=()=>{clearTimeout(timer);msg.hidden=true;img.style.opacity='1';};img.onerror=()=>{clearTimeout(timer);msg.textContent='Photo unavailable';img.style.opacity='0';};img.style.opacity='0';box.append(img,msg);if(urls[index]){img.src=urls[index];if(eager)timer=setTimeout(()=>{if(!img.complete)img.onerror();},8000);}return box;}
+function footwearTilePhoto(name, urls) {
+ const box = el('span','supplier-image');
+ const placeholder = el('span','footwear-photo-placeholder',name);
+ box.append(placeholder);
+ if (!urls.length) return box;
+
+ const photo = el('img');
+ photo.alt = '';
+ photo.loading = 'lazy';
+ photo.decoding = 'async';
+ photo.referrerPolicy = 'no-referrer';
+ let next = 0;
+ photo.onload = () => {
+   if (!photo.naturalWidth) return;
+   placeholder.hidden = true;
+   photo.dataset.loaded = '';
+ };
+ const tryNext = () => {
+   if (next < urls.length) photo.src = urls[next++];
+ };
+ photo.onerror = tryNext;
+ box.append(photo);
+ tryNext();
+ return box;
+}
 function openSupplier(item) {
  const dialog = $('supplier-product'), content = $('supplier-product-body');
  content.replaceChildren();
@@ -922,14 +933,14 @@ function openSupplier(item) {
  const media = footwearMedia[item.name] || {};
  const photos = supplierImages[item.name] || [];
  footwearGallery.set(item.name, photos);
- if (!photos.length && !media.photos?.length && !media.spin) content.append(el('p','estimate-note','Photography for this model is pending.'));
+ if (!photos.length) content.append(el('p','estimate-note','Product photos are being verified.'));
  content.append(el('p','estimate-note',item.footwearCollection+' · '+item.group+' · Stock enquiry only'), el('p','',item.spec));
  if (media.variant) content.append(el('p','estimate-note','Pictured variant: '+media.variant));
  const facts = el('ul');
  for (const fact of supplierDetails[item.name] || []) facts.append(el('li','',fact));
  if (facts.childElementCount) content.append(facts);
  const sources = el('div','supplier-gallery-links');
- showSupplierLinks(sources, media, item.url, photos);
+ showProductSources(sources, media, item.url);
  content.append(sources);
  if (Object.hasOwn(footwearGuidePrices,item.name)) content.append(el('p','unit-estimate','Indicative UK retail benchmark: £'+footwearGuidePrices[item.name].toFixed(2)));
  const terms = item.singlePairDirect
@@ -983,8 +994,7 @@ for (const m of models) {
  else if (m.image.endsWith('/tile.webp')) zoom.dataset.frame = 'torso';
  else if (m.collection === 'sweatshirts') zoom.dataset.frame = 'sweatshirt';
  else if (m.id === 'quantum-09') zoom.dataset.frame = 'quantum';
- const magnifier=el('span','tile-magnifier'); magnifier.setAttribute('aria-hidden','true'); magnifier.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>';
- zoom.append(img,amount,magnifier); zoom.onclick = () => openPhoto(m,zoom);
+ zoom.append(img,amount,tileMagnifier()); zoom.onclick = () => openPhoto(m,zoom);
  img.src = new URL(m.image, galleryMediaURL).href; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
  const pick = el('label','pick'), check = el('input');
  check.type = 'checkbox';
