@@ -31,11 +31,11 @@ main { max-width: 1440px; padding: 0 28px 56px; }
 .hero-product strong { font-size: 14px; }
 .hero-product span { font-size: 12px; font-weight: 400; color: #d0d7cb; }
 .nosmo-series { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 0; margin: 0; border-bottom: 1px solid var(--line); }
-.nosmo-series button { padding: 24px 28px; border: 0; border-right: 1px solid var(--line); border-radius: 0; background: #171d17; text-align: left; }
-.nosmo-series button:last-child { border-right: 0; }
+.nosmo-series a { display:block; color:inherit; text-decoration:none; padding: 24px 28px; border: 0; border-right: 1px solid var(--line); border-radius: 0; background: #171d17; text-align: left; }
+.nosmo-series a:last-child { border-right: 0; }
 .nosmo-series strong { color: #f2f4ed; font-size: 20px; }
 .nosmo-series span { display: block; color: var(--mute); font-size: 13px; margin-top: 6px; }
-.nosmo-series button:hover { background: #242e20; }
+.nosmo-series a:hover { background: #242e20; }
 .home-section-title { font-size: 26px; margin: 38px 0 18px; }
 .home-categories { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 10px; margin: 0 0 34px; }
 .home-tile { position: relative; border: 0; border-radius: 0; background: #d8d6ce; }
@@ -54,7 +54,10 @@ main { max-width: 1440px; padding: 0 28px 56px; }
 .photo-zoom[data-frame='campaign'] img { object-position: 90% center; }
 .tile-price { top: 10px; right: 10px; padding: 6px 8px; font-size: 13px; border-radius: 2px; }
 .tile-magnifier { right: 10px; bottom: 10px; border-radius: 2px; }
+.footwear-collection > h4 { position:sticky; top:0; z-index:4; padding:8px 0; background:var(--bg,#111510); }
 .footwear-grid { gap: 8px; }
+.footwear-grid > a { display:block; color:inherit; text-decoration:none; }
+
 .supplier-preview-card { border: 0; border-radius: 0; background: #deded6; }
 .supplier-stage.footwear-stage { background: #deded6; aspect-ratio: 4/3; }
 .footwear-stage .supplier-image { background: transparent; }
@@ -99,7 +102,7 @@ main { max-width: 1440px; padding: 0 28px 56px; }
   .hero-product { top: 15px; bottom: auto; right: 15px; padding: 9px 11px; }
   .hero-product strong { font-size: 12px; }
   .hero-product span { font-size: 10px; }
-  .nosmo-series button { padding: 18px 10px; }
+  .nosmo-series a { padding: 18px 10px; }
   .nosmo-series strong { font-size: 14px; }
   .nosmo-series span { font-size: 11px; line-height: 1.4; }
   .home-section-title { margin-top: 28px; font-size: 23px; }

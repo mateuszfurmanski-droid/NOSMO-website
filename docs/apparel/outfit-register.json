@@ -4,7 +4,7 @@
   "outfits": [
     {
       "id": "Q-OUT-001",
-      "revision": 3,
+      "revision": 4,
       "name": "Quantum 09 — Carbon",
       "collection": "Quantum",
       "status": "under_verification",
@@ -41,9 +41,10 @@
       ],
       "footwearCandidates": [
         {
-          "model": "Puma Safety Iconic Low Black/White",
-          "reference": "https://www.safety-giant.com/collections/puma-safety-trainers/products/mens-puma-safety-iconic-low-suede-safety-shoe-black-white",
-          "status": "owner_style_approved_supply_pending"
+          "model": "Puma Safety Airtwist Low Black",
+          "reference": "https://puma-safety.com/en/products/puma-safety-airtwist-low-safety-shoe-s3s-esd",
+          "status": "owner_style_approved_supply_pending",
+          "footwearCollection": "Quantum"
         },
         {
           "model": "Puma Safety Frontcourt Low Black/White/Red",
@@ -78,7 +79,14 @@
       {
         "model": "Puma Safety Iconic Low Black/White",
         "reference": "https://www.safety-giant.com/collections/puma-safety-trainers/products/mens-puma-safety-iconic-low-suede-safety-shoe-black-white",
-        "status": "owner_style_approved_supply_pending"
+        "status": "owner_style_approved_supply_pending",
+        "footwearCollection": "Professional"
+      },
+      {
+        "model": "Puma Safety Airtwist Low Black",
+        "reference": "https://puma-safety.com/en/products/puma-safety-airtwist-low-safety-shoe-s3s-esd",
+        "status": "owner_style_approved_supply_pending",
+        "footwearCollection": "Quantum"
       },
       {
         "model": "Puma Safety Frontcourt Low Black/White/Red",
