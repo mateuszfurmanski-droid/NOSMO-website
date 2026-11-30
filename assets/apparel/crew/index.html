@@ -207,6 +207,27 @@ body:has(#pattern-guide[open]){overflow:hidden}
     "printCode": "09"
   },
   {
+    "id": "nosmo-mandatory-09-carbon-flow-tee",
+    "slug": "m09",
+    "name": "NOSMO Mandatory 09 \u2014 Carbon Flow Tee",
+    "group": "T-shirts",
+    "hiVis": false,
+    "detail": "Black \u00b7 regular unisex fit \u00b7 Carbon Flow front, numbered back and printed inside label.",
+    "image": "photos/mandatory-09-carbon-flow/1.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "collection": "mandatory"
+  },
+  {
     "id": "nosmo-core-tee-black",
     "name": "NOSMO Core Tee",
     "group": "T-shirts",
@@ -578,13 +599,14 @@ import { priceQuote, rateVersion, companyLogoPence } from "./crew-prices-v1.js?r
 const money = pence => new Intl.NumberFormat("en-GB",{style:"currency",currency:"GBP"}).format(pence / 100);
 // Public release gate: exact artwork/SKU and an existing partner purchase route only.
 const partnerCheckout = Object.freeze({
+ 'nosmo-mandatory-09-carbon-flow-tee':'nosmo-mandatory-09-carbon-flow-tee',
  'nosmo-core-tee-black':'nosmo-core-tee-black',
  'worksuit-heavy-tee-black':'worksuit-heavy-tee-black',
  'nosmo-long-sleeve-black':'nosmo-long-sleeve-black',
  'nosmo-system-hoodie-black':'nosmo-system-hoodie-black',
  'nosmo-zip-hoodie-black':'nosmo-zip-hoodie-black'
 });
-const verifiedPartnerBase = {"nosmo-core-tee-black":{"base":"Bella+Canvas 3001","sizes":"XS–5XL","fabric":"100% cotton · 4.2 oz"},"worksuit-heavy-tee-black":{"base":"Comfort Colors 1717","sizes":"S–4XL","fabric":"100% ring-spun cotton · 6.1 oz"},"nosmo-long-sleeve-black":{"base":"Bella+Canvas 3501","sizes":"XS–2XL","fabric":"100% combed ring-spun cotton · 4.2 oz"},"nosmo-system-hoodie-black":{"base":"Cotton Heritage M2580","sizes":"S–3XL","fabric":"65% cotton / 35% polyester · 8.5 oz"},"nosmo-zip-hoodie-black":{"base":"Gildan 18600","sizes":"S–5XL","fabric":"50% cotton / 50% polyester · 8 oz"}};
+const verifiedPartnerBase = {"nosmo-mandatory-09-carbon-flow-tee":{"base":"Bella+Canvas 3001","sizes":"XS–5XL","fabric":"100% Airlume combed and ring-spun cotton · 4.2 oz"},"nosmo-core-tee-black":{"base":"Bella+Canvas 3001","sizes":"XS–5XL","fabric":"100% cotton · 4.2 oz"},"worksuit-heavy-tee-black":{"base":"Comfort Colors 1717","sizes":"S–4XL","fabric":"100% ring-spun cotton · 6.1 oz"},"nosmo-long-sleeve-black":{"base":"Bella+Canvas 3501","sizes":"XS–2XL","fabric":"100% combed ring-spun cotton · 4.2 oz"},"nosmo-system-hoodie-black":{"base":"Cotton Heritage M2580","sizes":"S–3XL","fabric":"65% cotton / 35% polyester · 8.5 oz"},"nosmo-zip-hoodie-black":{"base":"Gildan 18600","sizes":"S–5XL","fabric":"50% cotton / 50% polyester · 8 oz"}};
 const allModels = JSON.parse(document.getElementById('catalogue').textContent);
 const models = allModels.filter(m=>Object.hasOwn(partnerCheckout,m.id));
 const seriesOf = m => /^(quantum-09|dual-mesh-06|vector-lattice-10)$/.test(m.id) ? 'quantum' : (m.collection === 'professional' || m.collection === 'sweatshirts' || /^awdis-/.test(m.id)) ? 'professional' : 'mandatory';
@@ -611,13 +633,22 @@ const outfitMatches = {
  'awdis-jc001-yellow':['711','TuffStuff Pro Work'],
  'awdis-jc001-yellow-06a':['711','TuffStuff Pro Work']
 };
-const standardPrice = model => priceQuote(model.id, 1).unitPence ?? Infinity;
+// Public GBP starting prices verified on each Fourthwall product page, 30 November 2026.
+const retailPence = {
+ 'nosmo-mandatory-09-carbon-flow-tee': 1949,
+ 'nosmo-core-tee-black': 2339,
+ 'worksuit-heavy-tee-black': 2885,
+ 'nosmo-long-sleeve-black': 3119,
+ 'nosmo-system-hoodie-black': 4679,
+ 'nosmo-zip-hoodie-black': 5069
+};
+const standardPrice = model => retailPence[model.id] ?? Infinity;
 models.sort((a, b) => standardPrice(a) - standardPrice(b) || a.name.localeCompare(b.name));
 const $=id=>document.getElementById(id);
 const selected=new Map(), cards=new Map();
 let group='All',pendingKey='',lastBody='',busy=false;
 const el=(tag,cls,txt)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(txt)node.textContent=txt;return node};
-import { productViews } from './product-views.js?rev=collar1';
+import { productViews } from './product-views.js?rev=mandatory09';
 import { attachPhotoZoom } from './photo-zoom.js';
 const photoViewer = $('photo-viewer'), photoStage = $('photo-stage'), large = $('photo-large');
 const resetZoom = attachPhotoZoom(photoStage, large, $('photo-scale'));
@@ -747,7 +778,15 @@ function makeCounter(label, accessibleName, onChange) {
  return {row, set};
 }
 function showRate(id, companyLogo, quantity) {
- const c = cards.get(id), quote = priceQuote(id, quantity, companyLogo);
+ const c = cards.get(id);
+ if (!selected.has(id)) {
+   const price = money(retailPence[id]);
+   c.amount.textContent = price;
+   c.unitPrice.textContent = 'From ' + price + ' before tax and shipping. Larger sizes may cost more.';
+   c.trigger.setAttribute('aria-label', c.modelLabel + ', from ' + price + '. View garment details');
+   return;
+ }
+ const quote = priceQuote(id, quantity, companyLogo);
  const byRequest = quote.unitPence === null;
  const unitPrice = byRequest ? 'Price on request' : money(quote.unitPence);
  c.amount.textContent = byRequest ? 'Quote' : unitPrice;
@@ -908,7 +947,7 @@ for (const m of models) {
    panel.append(fields);
  } else if (m.id === 'dual-mesh-06') {
    panel.append(el('p','estimate-note','Includes one prototype with the NOSMO print. Delivery is confirmed in your quote.'));
- } else {
+ } else if (!Object.hasOwn(partnerCheckout, m.id)) {
    const note = {
      'quantum-09': 'Delivery, prototype development and setup are confirmed in your quote.',
      'vector-lattice-10': 'Delivery, prototype development and setup are confirmed in your quote.',
@@ -1004,6 +1043,11 @@ openLinkedGuide();
 if (query.get('collection') === 'trousers' && query.get('trouser') && !guide.open) trousersUI.openStyle?.(query.get('trouser'));
 const requestedModel = new URLSearchParams(location.search).get('model');
 const initial = models.find(model => model.id === requestedModel || model.slug === requestedModel)?.id;
+if (requestedModel === 'm06' && !initial) {
+ filter('Mandatory');
+ const notice = el('p','estimate-note','Mandatory 06 Dual Mesh is in preparation.');
+ $('selection').querySelector('.collection[data-tier="mandatory"]').before(notice);
+}
 if (cards.has(initial) && !guide.open) {
  cards.get(initial).trigger.click();
 }

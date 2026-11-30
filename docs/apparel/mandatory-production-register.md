@@ -4,9 +4,13 @@ Canonical binary masters: existing private NOSMO Google Drive product archive, f
 
 | Product | Base | Front | Back | Inside label | Release |
 |---|---|---|---|---|---|
-| M09 Carbon Flow Black | Bella+Canvas 3001 | M09_FRONT.png | M09_BACK_V3_HIGH_RES.png | M09_INSIDE_LABEL_HORIZONTAL.png | Public in user admin screenshot; exact public URL, GBP price, physical QR proof and NOSMO checkout link pending |
-| M06 Dual Mesh Black | Bella+Canvas 3001 | M06_FRONT.png | M06_BACK.png | M06_INSIDE_LABEL.png | Artwork prepared; Fourthwall publication not confirmed |
+| M09 Carbon Flow Black | Bella+Canvas 3001 | M09_FRONT.png | M09_BACK_V3_HIGH_RES.png | M09_INSIDE_LABEL_HORIZONTAL.png | Public; Black / M added to Fourthwall cart at £19.49 before tax and shipping (30 Nov). Six original listing images. |
+| M06 Dual Mesh Black | Bella+Canvas 3001 | M06_FRONT.png | M06_BACK.png | M06_INSIDE_LABEL.png | Hidden Fourthwall listing created. New art files are staged; copied M09 design must be replaced and checked before release. |
 
-M09 back master SVG is M09_BACK_V2.svg. M09 horizontal inside label supersedes vertical label. The back QR decodes to the existing Fourthwall shop URL with `#quantum-09` fragment; M09 label and both M06 QR codes decode to shop root. Digital decoding verified 30 November; physical print/wash scan remains unverified. Do not change the already uploaded M09 QR without review. M09_PREVIEW_V2.png is historical with the earlier label; separate horizontal label preview is current.
+The currently listed M09 uses the original Carbon Flow front, M09_BACK_V3_HIGH_RES.png and M09_INSIDE_LABEL_HORIZONTAL.png. Fourthwall rated the three uploads Good at 197, 688 and 523 DPI. Only black is selected; XS–5XL. No sleeve layers. [Customer listing](https://nosmo-technology-limited-shop.fourthwall.com/en-gbp/products/nosmo-mandatory-09-carbon-flow-tee) and [NOSMO gallery](https://nosmotechnology.co.uk/assets/apparel/crew/?model=m09).
 
-Current masters: `NOSMO_M09_CURRENT_MASTER.zip`, `NOSMO_M06_CURRENT_MASTER.zip`. No new purchases or paid tools. Do not activate new NOSMO shop purchase links until actual public product URLs and prices verified. Active lines only 06 and 09.
+Original approved vectors and historical R1 files remain in the existing product folders. The R1 M09 back QR decodes to the Fourthwall GBP storefront with the fragment #quantum-09. Its inside label and the two R1 M06 codes open the Fourthwall storefront root. Those codes are still in the existing M09 configuration.
+
+The R2 back and inside-label PNGs and SVGs are a **staged revision**. The four exported PNGs were separately decoded on 30 November. Both M09 codes point to https://nosmotechnology.co.uk/assets/apparel/crew/?model=m09 and both M06 codes to https://nosmotechnology.co.uk/assets/apparel/crew/?model=m06. Original logo vectors and digit shapes retained. Target back canvas 60 × 163 mm (QR 50 × 50 mm including quiet zone); inside label canvas 65 × 25 mm (QR 25 × 25 mm). These are file specifications. Actual placement in the designer must be measured separately. Physical sample and wash scans are pending.
+
+M06 is not released for purchase. Its R2 files have not been applied to the hidden listing. The NOSMO m06 URL shows the preparation status until release. The R1 master ZIPs remain as historical production references. Replacement proofs, print costs and pricing details are tracked in the private product archive.

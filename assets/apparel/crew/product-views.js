@@ -1,4 +1,36 @@
 export const productViews = {
+  "nosmo-mandatory-09-carbon-flow-tee": [
+  {
+    "label": "Front",
+    "src": "photos/mandatory-09-carbon-flow/1.webp",
+    "note": "Fourthwall product mock-up \u00b7 Black"
+  },
+  {
+    "label": "Back",
+    "src": "photos/mandatory-09-carbon-flow/4.webp",
+    "note": "Fourthwall product mock-up \u00b7 Black"
+  },
+  {
+    "label": "Front flat lay",
+    "src": "photos/mandatory-09-carbon-flow/5.webp",
+    "note": "Fourthwall product mock-up \u00b7 Black"
+  },
+  {
+    "label": "Back flat lay",
+    "src": "photos/mandatory-09-carbon-flow/6.webp",
+    "note": "Fourthwall product mock-up \u00b7 Black"
+  },
+  {
+    "label": "Side view",
+    "src": "photos/mandatory-09-carbon-flow/2.webp",
+    "note": "Fourthwall product mock-up \u00b7 Black"
+  },
+  {
+    "label": "Opposite side",
+    "src": "photos/mandatory-09-carbon-flow/3.webp",
+    "note": "Fourthwall product mock-up \u00b7 Black"
+  }
+],
   "nosmo-core-tee-black": [
     {
       "label": "Front",

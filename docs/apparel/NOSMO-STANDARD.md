@@ -1,13 +1,13 @@
 # NOSMO WORK APPAREL — Master Standard
-Version 1.3 · 30 November 2026 · Owner decisions consolidated
+Version 1.4 · 30 November 2026 · Owner decisions consolidated
 Scope: every NOSMO apparel design, catalogue entry, supplier enquiry, quotation, order, integration and release. This is the primary policy, not a claim that any particular supplier or SKU is approved.
 
 ## Current owner decisions — 30 November 2026 (supersedes conflicting older rules)
 - Campaign slogan: **FIT. SLIM. DADDY. — BUILT FOR EVERY BODY.** Use FIT for athletic fit (shoulders/chest with tapered waist), SLIM for narrow fitted cut, and DADDY for a genuinely roomier torso. These are fit options, not size labels; only advertise a fit when the supplier's actual cut supports it.
 - Professional: premium fitted/athletic garments by default; SLIM and DADDY options where genuine cuts are available. Quantum is the full creative/technical design; Professional is adapted from it; Mandatory is the lowest-cost production route, not a low-quality graphic. Eco claims require supplier evidence.
 - Active design lines for current launch: 06 Dual Mesh and 09 Carbon Flow only. Other lines deferred. Existing app logos and original NOSMO wordmark only; preserve all source vectors. New apparel-only emblems archived.
-- First economical Mandatory tee (latest owner revision): one front graphic, one compact upper-back identity block, and inside label; no sleeve or outside-label prints. Back order: original app brain + N, two-digit code, 50 × 50 mm QR including quiet zone as trial size, vertical model name. Inside label: small original NOSMO wordmark above QR, subject to actual printable space and preserving all required manufacturer, sizing, fibre and care information. Use sufficient QR contrast and quiet zone, verify digital decoding and physical printed sample before claiming scan reliability. Use black base first; other colours only with suitable contrast. Strong artwork even at economical price.
-- No paid automation, new subscriptions or paid sample orders without separate owner authorization. Existing Fourthwall listings remain untouched; new listings are separate products, and publish only after verified print preview/cost/availability.
+- First economical Mandatory tee (latest owner revision): one front graphic, one compact upper-back identity block, and inside label; no sleeve or outside-label prints. Back order: original app brain + N, two-digit code, 50 × 50 mm QR including quiet zone as trial size, vertical model name. Back number matches the width of the original brain + N. Inside label: original app brain + N on the left and a compact QR on the right, subject to actual printable space and preserving all required manufacturer, sizing, fibre and care information. Use sufficient QR contrast and quiet zone, verify digital decoding and physical printed sample before claiming scan reliability. Use black base first; other colours only with suitable contrast. Strong artwork even at economical price.
+- No paid automation, new subscriptions or paid sample orders without separate owner authorization. Maintain the existing Fourthwall listings and sync verified public offers to the NOSMO shop. Create new styles as separate products and verify preview, configured cost and availability before publishing.
 
 ## 0. Mandatory product-to-shop workflow (owner instruction)
 
