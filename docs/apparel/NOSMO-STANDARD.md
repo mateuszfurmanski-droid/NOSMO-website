@@ -36,6 +36,7 @@ Run this workflow continuously per SKU. Unmodified stock trousers and footwear s
 - Original stock trousers, footwear and selected workwear can be offered unchanged. NOSMO decoration is optional for trousers and is not a prerequisite for stock footwear. Do not misrepresent another manufacturer's product as NOSMO-manufactured.
 - Owner's footwear selection: Puma Iconic Low belongs to Professional and Puma Airtwist Low belongs to Quantum.
 - Supplier dispatch update, 30 November 2026 (owner): Strauss can send one item directly to the UK customer. Confirm variant stock, the NOSMO price and delivery charge before accepting payment. BAD does not dispatch single items; retain its models in the sourcing register and exclude them from the active shop.
+- Keep original-brand products under their own manufacturer in the NOSMO store. Before opening sales for a stock product, confirm repeat single-unit delivery directly to the customer and that the supplier sends its invoice to NOSMO only, with no invoice, retail prices or promotions in the parcel. Existing stock enquiries can remain visible with their terms pending.
 - No assumption that a collection name or a design code denotes PPE certification.
 
 ## 2. Immutable identity and placement — mandatory
