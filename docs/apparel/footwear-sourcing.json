@@ -53,14 +53,18 @@
     {
       "name": "BAD Workwear",
       "reference": "https://badworkwear.co.uk/collections/work-boots-for-men-women",
-      "status": "full_catalogue_enquiry_sent_2026-11-30",
-      "terms": "pending"
+      "status": "excluded_single_unit_dispatch_unavailable",
+      "terms": "wholesale_only_not_current_single_unit_route",
+      "singleUnitDirectToCustomer": false,
+      "dispatchEvidence": "Owner update, 30 November 2026"
     },
     {
       "name": "Strauss UK",
       "reference": "https://www.strauss.com/uk/en/",
-      "status": "full_catalogue_enquiry_sent_2026-11-30",
-      "terms": "pending"
+      "status": "single_unit_dispatch_available",
+      "terms": "trade_price_stock_and_other_terms_pending",
+      "singleUnitDirectToCustomer": true,
+      "dispatchEvidence": "Owner update, 30 November 2026"
     },
     {
       "name": "Sterling Safetywear",
@@ -95,7 +99,7 @@
       "model": "BAD Signature",
       "retailBenchmarkGBP": 109,
       "styleStatus": "candidate",
-      "supplyStatus": "pending",
+      "supplyStatus": "excluded_no_single_unit_direct_dispatch",
       "publicSale": false,
       "footwearCollection": "Quantum"
     },
@@ -103,7 +107,7 @@
       "model": "BAD Storm",
       "retailBenchmarkGBP": 89,
       "styleStatus": "candidate",
-      "supplyStatus": "pending",
+      "supplyStatus": "excluded_no_single_unit_direct_dispatch",
       "publicSale": false,
       "footwearCollection": "Professional"
     },
@@ -111,7 +115,7 @@
       "model": "BAD Atlas",
       "retailBenchmarkGBP": 89,
       "styleStatus": "candidate",
-      "supplyStatus": "pending",
+      "supplyStatus": "excluded_no_single_unit_direct_dispatch",
       "publicSale": false,
       "footwearCollection": "Professional"
     },
@@ -119,7 +123,7 @@
       "model": "BAD Cage",
       "retailBenchmarkGBP": 77,
       "styleStatus": "candidate",
-      "supplyStatus": "pending",
+      "supplyStatus": "excluded_no_single_unit_direct_dispatch",
       "publicSale": false,
       "footwearCollection": "Mandatory"
     },
@@ -127,7 +131,7 @@
       "model": "BAD Flash Zip",
       "retailBenchmarkGBP": 77,
       "styleStatus": "candidate",
-      "supplyStatus": "pending",
+      "supplyStatus": "excluded_no_single_unit_direct_dispatch",
       "publicSale": false,
       "footwearCollection": "Mandatory"
     },
@@ -135,7 +139,7 @@
       "model": "BAD Play Zip",
       "retailBenchmarkGBP": 77,
       "styleStatus": "candidate",
-      "supplyStatus": "pending",
+      "supplyStatus": "excluded_no_single_unit_direct_dispatch",
       "publicSale": false,
       "footwearCollection": "Mandatory"
     },
@@ -143,7 +147,7 @@
       "model": "Strauss 3002 Mid",
       "retailBenchmarkGBP": 80.28,
       "styleStatus": "candidate",
-      "supplyStatus": "pending",
+      "supplyStatus": "single_unit_direct_dispatch_owner_confirmed_price_and_stock_pending",
       "publicSale": false,
       "footwearCollection": "Mandatory"
     },
@@ -151,7 +155,7 @@
       "model": "Strauss Omaha Mid",
       "retailBenchmarkGBP": 89.88,
       "styleStatus": "candidate",
-      "supplyStatus": "pending",
+      "supplyStatus": "single_unit_direct_dispatch_owner_confirmed_price_and_stock_pending",
       "publicSale": false,
       "footwearCollection": "Professional"
     },
@@ -159,7 +163,7 @@
       "model": "Strauss Kastra II Mid",
       "retailBenchmarkGBP": 140.28,
       "styleStatus": "candidate",
-      "supplyStatus": "pending",
+      "supplyStatus": "single_unit_direct_dispatch_owner_confirmed_price_and_stock_pending",
       "publicSale": false,
       "footwearCollection": "Quantum"
     },
@@ -167,7 +171,7 @@
       "model": "Strauss Nembus High",
       "retailBenchmarkGBP": 131.88,
       "styleStatus": "candidate",
-      "supplyStatus": "pending",
+      "supplyStatus": "single_unit_direct_dispatch_owner_confirmed_price_and_stock_pending",
       "publicSale": false,
       "footwearCollection": "Quantum"
     },
@@ -175,7 +179,7 @@
       "model": "Strauss Okomu Mid",
       "retailBenchmarkGBP": 130.68,
       "styleStatus": "candidate",
-      "supplyStatus": "pending",
+      "supplyStatus": "single_unit_direct_dispatch_owner_confirmed_price_and_stock_pending",
       "publicSale": false,
       "footwearCollection": "Professional"
     },
@@ -183,7 +187,7 @@
       "model": "Strauss Spes II Mid",
       "retailBenchmarkGBP": 119.88,
       "styleStatus": "candidate",
-      "supplyStatus": "pending",
+      "supplyStatus": "single_unit_direct_dispatch_owner_confirmed_price_and_stock_pending",
       "publicSale": false,
       "footwearCollection": "Professional"
     },

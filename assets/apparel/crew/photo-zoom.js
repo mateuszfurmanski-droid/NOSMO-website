@@ -1,6 +1,6 @@
 // All coordinates are CSS pixels relative to the centre of the stage.
 // Constrain the painted image, including the letterboxing from object-fit:contain.
-export function attachPhotoZoom(stage, image, toggle) {
+export function attachPhotoZoom(stage, image, toggle, navigate) {
   const pointers = new Map();
   const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
   const distance = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
@@ -51,11 +51,11 @@ export function attachPhotoZoom(stage, image, toggle) {
   stage.addEventListener('pointerdown', event => {
     if (event.button !== 0 || !image.naturalWidth) return;
     const point = {x: event.clientX, y: event.clientY};
-    pointers.set(event.pointerId, {...point, start: point, time: event.timeStamp, tap: true});
+    pointers.set(event.pointerId, {...point, start: point, time: event.timeStamp, tap: true, swipe: scale === 1});
     stage.setPointerCapture(event.pointerId);
     if (pointers.size > 1) {
       previousTap = null;
-      for (const pointer of pointers.values()) pointer.tap = false;
+      for (const pointer of pointers.values()) { pointer.tap = false; pointer.swipe = false; }
     }
   });
 
@@ -84,6 +84,14 @@ export function attachPhotoZoom(stage, image, toggle) {
     const pointer = pointers.get(event.pointerId);
     pointers.delete(event.pointerId);
     const point = {x: event.clientX, y: event.clientY};
+    if (pointer?.swipe && navigate && scale === 1) {
+      const dx = point.x - pointer.start.x, dy = point.y - pointer.start.y;
+      if (Math.abs(dx) >= 45 && Math.abs(dx) > 1.5 * Math.abs(dy)) {
+        previousTap = null;
+        navigate(dx < 0 ? 1 : -1);
+        return;
+      }
+    }
     if (!pointer?.tap || event.timeStamp - pointer.time > 300 || distance(pointer.start, point) > 10) {
       previousTap = null;
       return;
