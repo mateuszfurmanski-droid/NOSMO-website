@@ -1,4 +1,4 @@
-import { colours, styles, trouserVariants } from './trousers.js';
+import { colours, styles, trouserVariants, printedOffers } from './trousers.js?rev=singlepair1';
 
 const money = n => new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP'}).format(n / 100);
 const node = (tag, name, value) => {
@@ -24,6 +24,27 @@ const productPhotos = {
  'ATS-FLEX': {black:'https://cdn11.bigcommerce.com/s-jgbxwr3554/images/stencil/608x608/products/121390/116862/APAATSFLEX__80869.1657533818.jpg?c=1'},
  'T501': {'yellow-black':'https://www.iomaclothing.co.uk/cdn/shop/files/hi-vis-holster-pocket-work-trouser-yl-bl.jpg?v=1741351879&width=1080','yellow-navy':'https://www.iomaclothing.co.uk/cdn/shop/files/hi-vis-holster-pocket-work-trouser-yl-ny.jpg?v=1741351879&width=1080','orange-navy':'https://www.iomaclothing.co.uk/cdn/shop/files/hi-vis-holster-pocket-work-trouser-or-ny.jpg?v=1741351879&width=1080','orange-black':'https://www.iomaclothing.co.uk/cdn/shop/files/hi-vis-holster-pocket-work-trouser-or-bl.jpg?v=1741351879&width=1080'}
 };
+Object.assign(productPhotos, {
+  "T803": {
+    "black": "./footwear-assets/trouser-t803-black.webp",
+    "grey": "./footwear-assets/trouser-t803-grey.webp"
+  },
+  "1459-1845": {
+    "stone": "./footwear-assets/trouser-1459-1845-stone.webp",
+    "black": "./footwear-assets/trouser-1459-1845-black.webp"
+  },
+  "17179-311": {
+    "black": "./footwear-assets/trouser-17179-311-black.webp"
+  },
+  "6251": {
+    "black": "./footwear-assets/trouser-6251-black.webp",
+    "grey": "./footwear-assets/trouser-6251-grey.webp",
+    "navy": "./footwear-assets/trouser-6251-navy.webp"
+  },
+  "77441": {
+    "navy": "./footwear-assets/trouser-77441-navy.webp"
+  }
+});
 function picture(style,variant) {
  const k=style.key==='T501'?variant.tone+'-'+variant.trim:variant.tone;
  return productPhotos[style.key]?.[k] || '';
@@ -55,6 +76,21 @@ export function photoElement(style,variant,eager=false) {
 const byStyle = key => trouserVariants.filter(v => v.styleKey === key);
 function option(value, label) { return new Option(label, value); }
 
+function renderPrintedOffers(root) {
+  const list = root.querySelector('[data-print-offers]');
+  list.replaceChildren();
+  for (const offer of printedOffers) {
+    const card = node('article', 'tr-print-card');
+    card.append(node('h4', '', offer.name), node('strong', '', money(offer.deliveredPence)),
+      node('p', '', offer.variant + ' · One pair with NOSMO print and UK mainland delivery'));
+    const buy = node('a', 'cta', 'Choose size and buy');
+    buy.href = offer.productUrl;
+    card.append(buy);
+    list.append(card);
+  }
+  root.querySelector('[data-print-pending]').hidden = list.childElementCount > 0;
+}
+
 export function mountTrousers(selected, updateBasket) {
   const root = document.querySelector('#trouser-range');
   const grid = root.querySelector('.range-grid'), count = root.querySelector('.range-count');
@@ -63,6 +99,7 @@ export function mountTrousers(selected, updateBasket) {
   const form = dialog.querySelector('form'), variantField = form.elements.colour;
   const sizeField = form.elements.fit, amountField = form.elements.amount;
   const status = dialog.querySelector('.tr-status'), lines = dialog.querySelector('.fit-lines');
+  renderPrintedOffers(root);
   let currentStyle, trigger, activeVariant;
   const chosenColours = new Map(), cardControls = new WeakMap();
 
@@ -102,13 +139,17 @@ export function mountTrousers(selected, updateBasket) {
     dialog.querySelector('h2').textContent = style.name;
     dialog.querySelector('.fit-brand').textContent = style.brand + ' · ' + style.key;
     dialog.querySelector('.fit-description').textContent = style.description;
+    dialog.querySelector('.fit-note').textContent = 'We confirm size, availability, delivery and the final price for your crew enquiry.';
     dialog.querySelector('.fit-price').textContent = money(style.price) + ' estimated per pair, incl. VAT';
     const photo = dialog.querySelector('.brand-gallery');
     const oldPhoto=dialog.querySelector('.fit-product-photo'); if(oldPhoto) oldPhoto.remove();
     const preview=photoElement(style,variant,true); preview.classList.add('fit-product-photo');
-    dialog.querySelector('h2').after(preview);
-    photo.hidden=true;
+    if (picture(style,variant)) dialog.querySelector('h2').after(preview);
+    photo.hidden=false; photo.href=style.url; photo.textContent='View product photos and sizes';
     const oldSource=dialog.querySelector('.fit-photo-source'); if(oldSource) oldSource.remove();
+    const brandingLink = dialog.querySelector('.fit-brand-source');
+    brandingLink.hidden = !style.brandingSource;
+    if (style.brandingSource) brandingLink.href = style.brandingSource;
     variantField.replaceChildren(...list.map(v => option(v.id,v.detail)));
     variantField.value = variant.id;
     dialog.querySelector('.size-label').textContent = style.fit || 'Waist and inside leg (inches)';
@@ -144,6 +185,11 @@ export function mountTrousers(selected, updateBasket) {
       }
       top.append(caption);
       function makeCardPhoto(variant) {
+        if (!picture(style,variant)) {
+          const info = node('span','tr-stock-summary');
+          info.append(node('span','',style.purpose),node('strong','', '~' + money(style.price)));
+          return info;
+        }
         const photo = photoElement(style,variant);
         photo.append(node('span','swatch-price',money(style.price)));
         const zoom = node('span','tr-magnifier'); zoom.setAttribute('aria-hidden','true');
@@ -218,6 +264,7 @@ export function mountTrousers(selected, updateBasket) {
   function openStyle(key, preferredTone = 'black') {
     const style = styles.find(s => s.key === key);
     if (!style) return false;
+    root.querySelector('.tr-stock-catalogue').open = true;
     tone.value = ''; use.value = ''; draw();
     const card = [...grid.children].find(c => c.dataset.style === key);
     const variants = byStyle(key);

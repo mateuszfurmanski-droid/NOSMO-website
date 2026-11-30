@@ -1,0 +1,212 @@
+{
+  "T803": {
+    "brand": "Portwest",
+    "name": "KX3 Flexi Joggers",
+    "source_product_url": "https://www.portwest.co.uk/products/view/T803/BKR",
+    "variants": {
+      "black": {
+        "path": "assets/apparel/crew/footwear-assets/trouser-t803-black.webp",
+        "original_image_url": "https://d11ak7fd9ypfb7.cloudfront.net/styles1100px/T803BKR.jpg",
+        "width": 1100,
+        "height": 1100,
+        "bytes": 28578,
+        "format": "WEBP",
+        "sha256": "a23456a8676da781a164d253d3703859cf3eff8dcd93303c881f2dd36c744324",
+        "source_file": {
+          "width": 1100,
+          "height": 1100,
+          "bytes": 61360,
+          "format": "JPEG",
+          "sha256": "ffb794738b45502d264ef4de92a7b1d77c2bcb41e08c3c6cb0b1a0a9847696fd"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      "grey": {
+        "path": "assets/apparel/crew/footwear-assets/trouser-t803-grey.webp",
+        "original_image_url": "https://d11ak7fd9ypfb7.cloudfront.net/styles1100px/T803MGR.jpg",
+        "width": 1100,
+        "height": 1100,
+        "bytes": 33882,
+        "format": "WEBP",
+        "sha256": "58f49f2537f709f701babbd11c6e654d1e0dbb9f872e675ae1e740ed88170d24",
+        "source_file": {
+          "width": 1100,
+          "height": 1100,
+          "bytes": 67692,
+          "format": "JPEG",
+          "sha256": "30a77170b210f8d32da881aa351fab4c2a7caced1421b3673e3c29092e2c2d21"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    },
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact product and colour; clean original product photograph without model or retailer watermark.",
+    "limitations": [],
+    "path": "assets/apparel/crew/footwear-assets/trouser-t803-black.webp"
+  },
+  "1459-1845": {
+    "brand": "Bl\u00e5kl\u00e4der",
+    "name": "Service Trousers Stretch",
+    "source_product_url": "https://www.blaklader.uk/en/product/14591845-service-trousers-stretch",
+    "variants": {
+      "stone": {
+        "path": "assets/apparel/crew/footwear-assets/trouser-1459-1845-stone.webp",
+        "original_image_url": "https://cdn.blaklader.com/d3b3e87e-b402-4690-9977-54640c6737da.jpg",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 34550,
+        "format": "WEBP",
+        "sha256": "c9fca3ede015444b54ab236b31afef59da544d370621729f84c97648749049ff",
+        "source_file": {
+          "width": 1600,
+          "height": 2000,
+          "bytes": 625728,
+          "format": "JPEG",
+          "sha256": "4c8bfc73e7c5a51a4cf31ea0370c1423df3307a4a8502ab56f06fda7001f4d54"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      "black": {
+        "path": "assets/apparel/crew/footwear-assets/trouser-1459-1845-black.webp",
+        "original_image_url": "https://cdn.blaklader.com/3d70edb2-dcff-4b18-abc5-a8353b7312f5.jpg",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 25638,
+        "format": "WEBP",
+        "sha256": "7ef0edee28607389409daeba26dd831c5709663c4b364f641a2bfaeb2b5eca90",
+        "source_file": {
+          "width": 1600,
+          "height": 2000,
+          "bytes": 568662,
+          "format": "JPEG",
+          "sha256": "1ee2ea8db9bdc5a241b6e6e6f1d5044e85180cd586bcd69b64eb388b0e9bc384"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    },
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact product and colour; clean original product photograph without model or retailer watermark.",
+    "limitations": [],
+    "path": "assets/apparel/crew/footwear-assets/trouser-1459-1845-stone.webp"
+  },
+  "17179-311": {
+    "brand": "MASCOT",
+    "name": "ADVANCED Stretch",
+    "source_product_url": "https://www.misupplies.co.uk/products/17179-advanced-trousers-with-kneepad-pockets-with-stretch-material17179-311",
+    "variants": {
+      "black": {
+        "path": "assets/apparel/crew/footwear-assets/trouser-17179-311-black.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0957/7273/7879/files/1655474874-96700100.jpg?v=1771939580",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 21126,
+        "format": "WEBP",
+        "sha256": "0b6be094f6f96accc0dfb282316954ee2f064da618561a914b62cac43da3caad",
+        "source_file": {
+          "width": 1000,
+          "height": 1000,
+          "bytes": 23196,
+          "format": "WEBP",
+          "sha256": "11c3f7b6549290ceff4eb681e426d1f4bf5df6d6712a803ff4a6a69b46836ea7"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    },
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact product and colour; clean original product photograph without model or retailer watermark.",
+    "limitations": [],
+    "path": "assets/apparel/crew/footwear-assets/trouser-17179-311-black.webp"
+  },
+  "6251": {
+    "brand": "Snickers Workwear",
+    "name": "AllroundWork 6251 Loose Fit",
+    "source_product_url": "https://www.snickersworkwear.co.uk/products/trousers/work-trousers/62510404",
+    "variants": {
+      "black": {
+        "path": "assets/apparel/crew/footwear-assets/trouser-6251-black.webp",
+        "original_image_url": "https://hultaforsgroup.bynder.com/transform/PIM_Asset/0ffd08c5-8971-4d9c-af77-283761ff6240/6251-0404-U6251-0404",
+        "width": 607,
+        "height": 1400,
+        "bytes": 31772,
+        "format": "WEBP",
+        "sha256": "e87f85db6b33666c541c84ef9f1ebeabed1563bde88b0b46a076194b7a9a283e",
+        "source_file": {
+          "width": 867,
+          "height": 2000,
+          "bytes": 93959,
+          "format": "JPEG",
+          "sha256": "82216143731ec19ba7c394351999131d4aab78d6dbae2ebb69ad104584657c94"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      },
+      "grey": {
+        "path": "assets/apparel/crew/footwear-assets/trouser-6251-grey.webp",
+        "original_image_url": "https://hultaforsgroup.bynder.com/transform/PIM_Asset/fd0dfb73-f841-4dfb-b577-2b5f720e0bf6/6251-1804",
+        "width": 1400,
+        "height": 1400,
+        "bytes": 54266,
+        "format": "WEBP",
+        "sha256": "2f153b786e34bf7d8e22616a502729ba80b427dc42fd236bb65f24fdd17194e5",
+        "source_file": {
+          "width": 2000,
+          "height": 2000,
+          "bytes": 170044,
+          "format": "JPEG",
+          "sha256": "8064555b0b5ee7b80be4b1b9d5eaad3b910c013c8d192714e1b25673a72b276b"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch",
+        "background": "Manufacturer original grey studio background; exact 1804 colour, no retouch."
+      },
+      "navy": {
+        "path": "assets/apparel/crew/footwear-assets/trouser-6251-navy.webp",
+        "original_image_url": "https://hultaforsgroup.bynder.com/transform/PIM_Asset/ffdbc5fa-bf9e-4364-95da-22aa2191642f/6251-9504-U6251-9504",
+        "width": 607,
+        "height": 1400,
+        "bytes": 40880,
+        "format": "WEBP",
+        "sha256": "1d8442526433ca012418778d86c268a8d1a12b9ab1d8be05d6735f5ca7f42c49",
+        "source_file": {
+          "width": 867,
+          "height": 2000,
+          "bytes": 111680,
+          "format": "JPEG",
+          "sha256": "edfa9f063dd82c7f8425924736a4e4cce51a11c84acc18afec6451834cf8b061"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    },
+    "checked_at": "2026-11-30",
+    "visual_review": "Exact product and colour; clean original product photograph without model or retailer watermark.",
+    "limitations": [],
+    "path": "assets/apparel/crew/footwear-assets/trouser-6251-black.webp"
+  },
+  "77441": {
+    "brand": "Helly Hansen",
+    "name": "Chelsea Evolution Construction",
+    "source_product_url": "https://www.misupplies.co.uk/products/77441-chelsea-evolution-construction-trouser77441?variant=52862593335639",
+    "variants": {
+      "navy": {
+        "path": "assets/apparel/crew/footwear-assets/trouser-77441-navy.webp",
+        "original_image_url": "https://cdn.shopify.com/s/files/1/0957/7273/7879/files/1582804987-88692900.jpg?v=1771915109",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 20560,
+        "format": "WEBP",
+        "sha256": "7ef3cb920f986b7d9aee1957c22ed5e866a03b80a552829005e5df383f398d10",
+        "source_file": {
+          "width": 1000,
+          "height": 1000,
+          "bytes": 23476,
+          "format": "WEBP",
+          "sha256": "2d94916978aaba9c03f3a39bfcd7619f43d9d923ee7a8c50921a1db9981a57c8"
+        },
+        "processing": "WebP quality 85, maximum 1400px; proportional resize only, no retouch"
+      }
+    },
+    "checked_at": "2026-11-30",
+    "variant_evidence": "Navy 77441 front product photo; linked source variant 52862593335639 is Navy / 31 inch / 30 inch.",
+    "visual_review": "Exact product and colour; clean original product photograph without model or retailer watermark.",
+    "limitations": [],
+    "path": "assets/apparel/crew/footwear-assets/trouser-77441-navy.webp"
+  }
+}
