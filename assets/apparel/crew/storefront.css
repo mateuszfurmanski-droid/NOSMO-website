@@ -184,3 +184,38 @@ main { max-width: 1440px; padding: 0 28px 56px; }
   .shop-hero h2 { font-size: clamp(58px, 16vw, 86px); }
   .home-crew { flex-direction: column; align-items: start; gap: 14px; }
 }
+
+/* Browsing and filtering the stock footwear range. */
+.footwear-filters { align-items: end; gap: 8px 12px; }
+.footwear-search-field { flex: 1 1 235px; min-width: 0; }
+.footwear-filters input, .footwear-filters select {
+  font: inherit;
+  min-height: 44px;
+  color: var(--ink);
+  background: #1c201a;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: .45rem .65rem;
+}
+.footwear-filters input { width: 100%; }
+.footwear-filters label { font-size: .84rem; }
+.footwear-filters label[hidden] { display: none; }
+.footwear-results {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 38px;
+  color: var(--mute);
+  font-size: .88rem;
+}
+.footwear-results button {
+  min-height: 42px;
+  padding: 6px 12px;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--line);
+}
+@media (max-width: 620px) {
+  .footwear-search-field { flex-basis: 100%; }
+}
