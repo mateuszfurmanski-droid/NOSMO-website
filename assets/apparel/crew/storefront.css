@@ -219,3 +219,14 @@ main { max-width: 1440px; padding: 0 28px 56px; }
 @media (max-width: 620px) {
   .footwear-search-field { flex-basis: 100%; }
 }
+
+.stock-copy-panel {
+  display: grid;
+  gap: 8px;
+  margin-top: 18px;
+  padding: 14px;
+  border: 1px solid var(--line);
+}
+.stock-copy-panel a { color: var(--lime); }
+.stock-copy-panel textarea { width: 100%; min-height: 140px; resize: vertical; }
+.stock-copy-panel p { color: var(--mute); font-size: .88rem; }
