@@ -119,3 +119,68 @@ main { max-width: 1440px; padding: 0 28px 56px; }
 @media (prefers-reduced-motion: reduce) {
   .home-tile img { transition: none; }
 }
+
+/* Storefront home and crew ordering links. */
+.hero-actions a { text-decoration: none; }
+.hero-actions .cta, .home-crew .cta {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+.shop-hero { min-height: clamp(470px, 55vw, 650px); }
+.shop-hero > img { object-position: center 26%; }
+.hero-product span span { color: var(--lime); }
+.home-shop-heading { padding-top: clamp(28px, 5vw, 58px); scroll-margin-top: 16px; }
+.home-shop-heading h2, .home-crew h2 {
+  font-size: clamp(28px, 4vw, 44px);
+  line-height: 1.05;
+  margin: 0 0 8px;
+}
+.home-shop-heading p, .home-crew p { color: var(--mute); line-height: 1.5; }
+.home-shop-heading + #cards { margin-top: 14px; }
+.home-shop-heading:not([hidden]) + #cards .collection > h3 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+.shop-menu-panel .range-switch a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 9px 8px;
+  border-radius: 4px;
+  border: 1px solid var(--line);
+  color: var(--lime);
+  font-size: .83rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.home-browse { margin-top: clamp(34px, 5vw, 68px); }
+.home-browse .home-section-title { margin-top: 0; }
+.home-crew {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin: clamp(24px, 4vw, 48px) 0 0;
+  padding: clamp(20px, 4vw, 36px);
+  border: 1px solid #414938;
+  background: #1b221a;
+}
+.home-crew .cta { flex: 0 0 auto; margin: 0; }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: 18px; }
+.site-footer nav a, .verification-empty a { color: var(--ink); }
+@media (max-width: 620px) {
+  .shop-hero { min-height: clamp(440px, 131vw, 555px); padding: 20px; }
+  .shop-hero > img { height: 100%; object-position: 70% center; }
+  .shop-hero:after { background: linear-gradient(0deg,#101610f7,#101610a6 27%,#10161000 68%); }
+  .shop-hero h2 { font-size: clamp(58px, 16vw, 86px); }
+  .home-crew { flex-direction: column; align-items: start; gap: 14px; }
+}
