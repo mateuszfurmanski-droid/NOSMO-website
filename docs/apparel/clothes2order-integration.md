@@ -1,5 +1,5 @@
 # Clothes2Order — NOSMO fulfilment integration
-Status: pending supplier account approval. No live ordering enabled.
+Status: trade fulfilment enquiry and product quote sent. The API application requires separate submission and supplier review. Live ordering remains disabled.
 
 ## Onboarding
 - Application: https://www.clothes2order.com/api_login.php
@@ -24,7 +24,9 @@ Status: pending supplier account approval. No live ordering enabled.
 | Quantum 09 non-PPE tee | Pending | Artwork proof pending | Quote only |
 | NOSMO zip hoodie | Pending | Artwork proof pending | Quote only |
 | Black work trousers | Pending | Exact garment, position and artwork pending | Quote only |
-| Black softshell | Pending | Exact garment, position and artwork pending | Quote only |
+| Black PRO RTX Quarter Neck Zip Sweatshirt | RX305 (catalogue model) | Print or embroidery; confirm positions and sizes | Trade quote requested |
+| Black Result Core Printable Softshell Bodywarmer | R232M (catalogue model) | Print or embroidery; confirm positions and sizes | Trade quote requested |
+| Black Under Armour Storm SweaterFleece Quarter Zip | 1383256 (catalogue model) | Confirm co-branding, resale, and usable positions | Trade quote requested |
 | LEO Newport Comfort EcoViz PB | Pending | Written post-decoration conformity and proof pending | Quote only |
 | Portwest T501/PW370 or equivalent | Pending | Written post-decoration conformity and proof pending | Quote only |
 
