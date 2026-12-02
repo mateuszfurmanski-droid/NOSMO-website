@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Build a NOSMO crew pack of 5 or 10 garments. Mix sizes and request a UK quote with your company logo.">
+<title>Outfit your crew | NOSMO Work Apparel</title>
+<link rel="icon" href="./brand/nosmo-emblem.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:dark;--bg:#101310;--panel:#191e18;--ink:#f4f5ed;--mute:#bbc3b6;--line:#40483c;--lime:#deff22;--danger:#ffb3a8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+a{color:inherit}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+[hidden]{display:none!important}
+.top,main{width:min(100% - 32px,1080px);margin-inline:auto}
+.top{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:74px}
+.top a:first-child{display:inline-flex;align-items:center;min-height:44px}
+.top img{width:123px;height:auto}
+.top a:last-child{font-size:.9rem;color:var(--mute);text-underline-offset:4px}
+.hero{border:1px solid var(--line);background:linear-gradient(115deg,#1d2b1e,#161b16);padding:clamp(24px,6vw,56px);margin:0 0 clamp(24px,4vw,42px)}
+.hero h1{font-size:clamp(2.1rem,7vw,4.3rem);line-height:.99;letter-spacing:-.045em;margin:0 0 .44em}
+.hero p{max-width:46ch;margin:0;color:var(--mute);font-size:clamp(1rem,2.2vw,1.13rem)}
+form{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(275px,1fr);gap:clamp(18px,3vw,32px)}
+.form-main,.summary{min-width:0}
+.form-main{display:grid;gap:24px}
+fieldset{min-width:0;padding:0;border:0;margin:0}
+legend{font-weight:750;font-size:1.2rem;margin-bottom:12px;padding:0}
+.choices{display:grid;gap:7px}
+.garments{grid-template-columns:repeat(3,minmax(0,1fr))}
+.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.choice{position:relative;min-width:0;cursor:pointer;min-height:52px;display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line);padding:12px;font-weight:650}
+.choice:has(input:checked){background:#293820;border-color:var(--lime)}
+.choice input{accent-color:var(--lime);margin:0;flex:none}
+.size-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--line)}
+.size-row label{font-weight:700}
+.counter{display:grid;grid-template-columns:44px 52px 44px;gap:4px}
+.counter button,input,textarea{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:2px}
+.counter button{min-height:44px;font-size:1.2rem}
+.counter input{text-align:center;width:100%;padding:5px;appearance:textfield}
+.counter input::-webkit-inner-spin-button,.counter input::-webkit-outer-spin-button{appearance:none;margin:0}
+.counter button:hover{border-color:var(--lime)}
+.field{display:grid;gap:5px;font-size:.92rem;font-weight:650}
+.field input,.field textarea{width:100%;min-height:45px;padding:10px 12px}
+.field small{color:var(--mute);font-weight:500}
+.field textarea{min-height:90px;resize:vertical}
+.summary{align-self:start;position:sticky;top:14px;background:var(--panel);border:1px solid var(--line);padding:clamp(18px,3vw,25px)}
+.summary h2{font-size:1.38rem;margin:0 0 8px}
+.summary p{margin:0 0 12px}
+#size-status{color:var(--lime);font-weight:720}
+#size-status[data-invalid]{color:var(--danger)}
+.summary .summary-note{color:var(--mute);font-size:.92rem}
+.action,.copy{min-height:48px;width:100%;padding:10px 14px;border-radius:2px;border:1px solid var(--lime);font-weight:780}
+.action{color:#141711;background:var(--lime)}
+.copy{color:var(--ink);background:transparent;margin-top:8px;border-color:var(--line)}
+#email-copy{margin-top:14px;display:grid;gap:7px}
+#email-copy textarea{width:100%;min-height:160px;padding:8px}
+#form-feedback{font-size:.9rem;margin-top:10px}
+footer{margin:30px 0 44px;font-size:.92rem;color:var(--mute)}
+footer a{text-underline-offset:3px}
+@media(max-width:720px){form{grid-template-columns:1fr}.summary{position:static}.garments{grid-template-columns:1fr}.top{min-height:62px}}
+</style>
+</head>
+<body>
+<header class="top">
+ <a href="./" aria-label="NOSMO Work Apparel home"><img src="./brand/nosmo-wordmark.svg" alt="NOSMO"></a>
+ <a href="./">Back to the shop</a>
+</header>
+<main>
+ <section class="hero" aria-labelledby="crew-title">
+  <h1 id="crew-title">Outfit your crew</h1>
+  <p>Choose 5 or 10 black garments, mix sizes and add your company logo. We confirm the price, delivery and artwork before you order.</p>
+ </section>
+ <form id="crew-request">
+  <div class="form-main">
+   <fieldset>
+    <legend>Garment</legend>
+    <div class="choices garments">
+     <label class="choice"><input type="radio" name="garment" value="tee" checked> Cotton T-shirts</label>
+     <label class="choice"><input type="radio" name="garment" value="polo"> Piqué polos</label>
+     <label class="choice"><input type="radio" name="garment" value="sweatshirt"> Crewneck sweatshirts</label>
+    </div>
+   </fieldset>
+   <fieldset>
+    <legend>Pack size</legend>
+    <div class="choices two">
+     <label class="choice"><input type="radio" name="pack" value="5" checked> 5 garments</label>
+     <label class="choice"><input type="radio" name="pack" value="10"> 10 garments</label>
+    </div>
+   </fieldset>
+   <fieldset>
+    <legend>Sizes and quantities</legend>
+    <div id="size-rows"></div>
+   </fieldset>
+   <fieldset>
+    <legend>Logo placement</legend>
+    <div class="choices two">
+     <label class="choice"><input type="radio" name="placement" value="Left chest" checked> Left chest</label>
+     <label class="choice"><input type="radio" name="placement" value="Left chest and back"> Chest and back</label>
+    </div>
+   </fieldset>
+   <label class="field">UK delivery postcode <input name="postcode" autocomplete="postal-code" maxlength="12" required></label>
+   <label class="field">Anything else? <small>Optional</small><textarea name="notes" rows="3" maxlength="500"></textarea></label>
+  </div>
+  <aside class="summary" aria-labelledby="summary-title">
+   <h2 id="summary-title">Your crew pack</h2>
+   <p id="pack-summary"></p>
+   <p id="size-status" aria-live="polite"></p>
+   <p class="summary-note">Your email opens with the pack details filled in. Attach your logo if you have it.</p>
+   <button type="submit" class="action">Open quote email</button>
+   <button type="button" class="copy" id="copy-request">Copy request</button>
+   <div id="email-copy" hidden><label for="request-text">Email to <a href="mailto:hello@nosmo.tech">hello@nosmo.tech</a></label><textarea id="request-text" readonly></textarea></div>
+   <p id="form-feedback" aria-live="polite"></p>
+  </aside>
+ </form>
+ <noscript><p>To request a crew pack by email, <a href="mailto:hello@nosmo.tech?subject=NOSMO%20crew%20pack%20quote">contact NOSMO</a> with your sizes, logo position and UK postcode.</p></noscript>
+ <footer>Need work trousers? <a href="./?collection=trousers">Browse the trousers range</a>.</footer>
+</main>
+<script>
+const form = document.getElementById('crew-request');
+const sizes = ['S','M','L','XL','2XL'];
+const garments = { tee:'Cotton T-shirts', polo:'Piqué polos', sweatshirt:'Crewneck sweatshirts' };
+const status = document.getElementById('size-status');
+const feedback = document.getElementById('form-feedback');
+const requestText = document.getElementById('request-text');
+const query = new URLSearchParams(location.search);
+if (Object.hasOwn(garments, query.get('garment'))) form.elements.garment.value = query.get('garment');
+if (['5','10'].includes(query.get('pack'))) form.elements.pack.value = query.get('pack');
+
+const inputs = sizes.map(size => {
+ const row = document.createElement('div');
+ const label = document.createElement('label');
+ const group = document.createElement('div');
+ const input = document.createElement('input');
+ row.className = 'size-row';
+ group.className = 'counter';
+ label.textContent = size;
+ label.htmlFor = input.id = 'size-' + size;
+ input.type = 'number';
+ input.value = '0';
+ input.min = '0';
+ input.max = '10';
+ input.step = '1';
+ input.required = true;
+ function changeButton(symbol, action, change) {
+   const button = document.createElement('button');
+   button.type = 'button';
+   button.textContent = symbol;
+   button.setAttribute('aria-label', action + ' size ' + size);
+   button.addEventListener('click', () => {
+     input.value = String(Math.min(10, Math.max(0,(Number(input.value) || 0) + change)));
+     update();
+   });
+   return button;
+ }
+ group.append(changeButton('−','Remove one',-1),input,changeButton('+','Add one',1));
+ row.append(label,group);
+ document.getElementById('size-rows').append(row);
+ return input;
+});
+
+function packSelection() {
+ const pack = Number(form.elements.pack.value);
+ const counts = inputs.map(input => Number(input.value));
+ return {pack, counts, total:counts.reduce((sum, count) => sum + count, 0)};
+}
+function update() {
+ const {pack, total} = packSelection();
+ document.getElementById('pack-summary').textContent = pack + ' × ' + garments[form.elements.garment.value].toLowerCase() + ' · Black';
+ status.textContent = total === pack
+   ? total + ' of ' + pack + ' garments assigned'
+   : total > pack ? 'Remove ' + (total - pack) + ' from your sizes'
+   : 'Assign ' + (pack - total) + ' more to sizes';
+ status.toggleAttribute('data-invalid',total > pack);
+ feedback.textContent = '';
+ document.getElementById('email-copy').hidden = true;
+}
+function request() {
+ if (!form.reportValidity()) return null;
+ const {pack, counts, total} = packSelection();
+ if (total !== pack) {
+   feedback.textContent = 'The size quantities must add up to ' + pack + '.';
+   inputs[0].focus();
+   return null;
+ }
+ const postcode = form.elements.postcode.value.trim().toUpperCase();
+ if (!postcode) {
+   feedback.textContent = 'Enter your delivery postcode.';
+   form.elements.postcode.focus();
+   return null;
+ }
+ const garment = garments[form.elements.garment.value];
+ const breakdown = sizes.map((size,index) => counts[index] ? size + ' × ' + counts[index] : '').filter(Boolean);
+ const notes = form.elements.notes.value.trim();
+ return {
+   subject:'NOSMO crew pack quote · ' + pack + ' ' + garment.toLowerCase(),
+   body:['Hello NOSMO,','','Please quote the following crew pack.','',
+     'Garment: ' + garment + ' (black)','Quantity: ' + pack,
+     'Sizes: ' + breakdown.join(', '),'Logo: ' + form.elements.placement.value,
+     'UK delivery postcode: ' + postcode, ...(notes ? ['','Notes: ' + notes] : [])
+   ].join('\n')
+ };
+}
+form.addEventListener('input',update);
+form.addEventListener('submit',event => {
+ event.preventDefault();
+ const message = request();
+ if (message) location.href = 'mailto:hello@nosmo.tech?subject=' + encodeURIComponent(message.subject) + '&body=' + encodeURIComponent(message.body);
+});
+document.getElementById('copy-request').addEventListener('click',async () => {
+ const message = request();
+ if (!message) return;
+ const plain = 'To: hello@nosmo.tech\nSubject: ' + message.subject + '\n\n' + message.body;
+ requestText.value = plain;
+ document.getElementById('email-copy').hidden = false;
+ try {
+   await navigator.clipboard.writeText(plain);
+   feedback.textContent = 'Request copied. Paste it into your email app.';
+ } catch {
+   requestText.focus();
+   requestText.select();
+   feedback.textContent = 'Your request is selected. Copy it into your email app.';
+ }
+});
+update();
+</script>
+</body>
+</html>
