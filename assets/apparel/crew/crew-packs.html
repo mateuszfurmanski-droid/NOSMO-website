@@ -35,12 +35,16 @@ legend{font-weight:750;font-size:1.2rem;margin-bottom:12px;padding:0}
 .choice:has(input:checked){background:#293820;border-color:var(--lime)}
 .choice input{accent-color:var(--lime);margin:0;flex:none}
 .choice small{display:block;color:var(--mute);font-size:.82rem;font-weight:500}
+.garment-choice{display:grid;grid-template-columns:auto 1fr;align-content:start}
+.garment-choice img{grid-column:1/-1;display:block;width:100%;height:clamp(105px,15vw,175px);object-fit:contain;background:#fff}
 .size-guide{margin-top:12px;color:var(--mute)}
 .size-guide summary{min-height:44px;display:list-item;padding-block:9px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .size-guide p{margin:0 0 10px}
 .size-guide table{width:100%;border-collapse:collapse;text-align:left;color:var(--ink)}
 .size-guide th,.size-guide td{border-bottom:1px solid var(--line);padding:7px 5px}
 .size-guide td{font-variant-numeric:tabular-nums}
+.extended-sizes{margin-top:10px}
+.extended-sizes summary{min-height:44px;padding-block:9px;cursor:pointer}
 .size-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--line)}
 .size-row label{font-weight:700}
 .counter{display:grid;grid-template-columns:44px 52px 44px;gap:4px}
@@ -67,7 +71,7 @@ legend{font-weight:750;font-size:1.2rem;margin-bottom:12px;padding:0}
 #form-feedback{font-size:.9rem;margin-top:10px}
 footer{margin:30px 0 44px;font-size:.92rem;color:var(--mute)}
 footer a{text-underline-offset:3px}
-@media(max-width:720px){form{grid-template-columns:1fr}.summary{position:static}.garments{grid-template-columns:1fr}.top{min-height:62px}}
+@media(max-width:720px){form{grid-template-columns:1fr}.summary{position:static}.top{min-height:62px}.garment-choice{grid-template-columns:1fr;padding:6px;gap:5px}.garment-choice img{grid-column:auto}.garment-choice small{font-size:.75rem}}
 </style>
 </head>
 <body>
@@ -85,9 +89,9 @@ footer a{text-underline-offset:3px}
    <fieldset>
     <legend>Garment</legend>
     <div class="choices garments">
-     <label class="choice"><input type="radio" name="garment" value="tee" checked><span>Cotton T-shirts<small>Classic crew neck · UC301</small></span></label>
-     <label class="choice"><input type="radio" name="garment" value="polo"><span>Piqué polos<small>Button collar · UC101</small></span></label>
-     <label class="choice"><input type="radio" name="garment" value="sweatshirt"><span>Crewneck sweatshirts<small>Ribbed cuffs and hem · UC203</small></span></label>
+     <label class="choice garment-choice"><img src="./photos/crew-packs/uneek-uc301-black.webp" width="720" height="960" alt=""><input type="radio" name="garment" value="tee" checked><span>Cotton T-shirts<small>Uneek UC301</small></span></label>
+     <label class="choice garment-choice"><img src="./photos/crew-packs/uneek-uc101-black.webp" width="720" height="960" alt=""><input type="radio" name="garment" value="polo"><span>Piqué polos<small>Uneek UC101</small></span></label>
+     <label class="choice garment-choice"><img src="./photos/crew-packs/uneek-uc203-black.webp" width="720" height="960" alt=""><input type="radio" name="garment" value="sweatshirt"><span>Crewneck sweatshirts<small>Uneek UC203</small></span></label>
     </div>
    </fieldset>
    <fieldset>
@@ -101,10 +105,14 @@ footer a{text-underline-offset:3px}
     <legend>Sizes and quantities</legend>
     <details class="size-guide">
      <summary>Garment measurements</summary>
-     <p>Lay a similar garment flat. Measure its width just below the armholes and its length from shoulder to hem.</p>
+     <p>Lay a similar garment flat. Measure across the chest 2.5 cm below the armholes and from the neck point at the shoulder to the hem.</p>
      <table><caption id="size-caption"></caption><thead><tr><th scope="col">Size</th><th scope="col">Chest width</th><th scope="col">Length</th></tr></thead><tbody id="size-measurements"></tbody></table>
     </details>
     <div id="size-rows"></div>
+    <details class="extended-sizes">
+     <summary>More sizes · XS and 3XL–6XL</summary>
+     <div id="extended-size-rows"></div>
+    </details>
    </fieldset>
    <fieldset>
     <legend>Logo placement</legend>
@@ -120,7 +128,7 @@ footer a{text-underline-offset:3px}
    <h2 id="summary-title">Your crew pack</h2>
    <p id="pack-summary"></p>
    <p id="size-status" aria-live="polite"></p>
-   <p class="summary-note">Your email opens with the pack details filled in. Attach your logo if you have it.</p>
+   <p class="summary-note">Your email opens with the pack details filled in. Attach your logo if you have it. We’ll confirm the price and send a proof before production.</p>
    <button type="submit" class="action">Open quote email</button>
    <button type="button" class="copy" id="copy-request">Copy request</button>
    <div id="email-copy" hidden><label for="request-text">Email to <a href="mailto:hello@nosmo.tech">hello@nosmo.tech</a></label><textarea id="request-text" readonly></textarea></div>
@@ -132,11 +140,11 @@ footer a{text-underline-offset:3px}
 </main>
 <script>
 const form = document.getElementById('crew-request');
-const sizes = ['S','M','L','XL','2XL'];
+const sizes = ['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL'];
 const garments = {
- tee: {name:'Cotton T-shirts', code:'UC301', measurements:[[49.5,68.5],[53,71],[57,73.5],[61,76],[65,79]]},
- polo: {name:'Piqué polos', code:'UC101', measurements:[[51,68.5],[53,71],[58.5,73.5],[61,76],[63.5,76]]},
- sweatshirt: {name:'Crewneck sweatshirts', code:'UC203', measurements:[[52,68.5],[56,71],[60,73.5],[63.5,76],[66,79]]}
+ tee: {name:'Cotton T-shirts', code:'UC301', measurements:[[46,66],[49.5,68.5],[53,71],[57,73.5],[61,76],[65,79],[68.5,81],[72,84],[76,86],[80,89]]},
+ polo: {name:'Piqué polos', code:'UC101', measurements:[[48,63.5],[51,68.5],[53,71],[58.5,73.5],[61,76],[63.5,76],[68.5,78.5],[73.5,81],[78.5,86],[84,89]]},
+ sweatshirt: {name:'Crewneck sweatshirts', code:'UC203', measurements:[[49.5,63.5],[52,68.5],[56,71],[60,73.5],[63.5,76],[66,76],[71,79],[76,81],[81,84],[86,86]]}
 };
 const status = document.getElementById('size-status');
 const feedback = document.getElementById('form-feedback');
@@ -145,7 +153,7 @@ const query = new URLSearchParams(location.search);
 if (Object.hasOwn(garments, query.get('garment'))) form.elements.garment.value = query.get('garment');
 if (['5','10'].includes(query.get('pack'))) form.elements.pack.value = query.get('pack');
 
-const inputs = sizes.map(size => {
+const inputs = sizes.map((size,index) => {
  const row = document.createElement('div');
  const label = document.createElement('label');
  const group = document.createElement('div');
@@ -155,6 +163,7 @@ const inputs = sizes.map(size => {
  label.textContent = size;
  label.htmlFor = input.id = 'size-' + size;
  input.type = 'number';
+ input.inputMode = 'numeric';
  input.value = '0';
  input.min = '0';
  input.max = '10';
@@ -173,7 +182,7 @@ const inputs = sizes.map(size => {
  }
  group.append(changeButton('−','Remove one',-1),input,changeButton('+','Add one',1));
  row.append(label,group);
- document.getElementById('size-rows').append(row);
+ document.getElementById(index >= 1 && index <= 5 ? 'size-rows' : 'extended-size-rows').append(row);
  return input;
 });
 
@@ -217,7 +226,7 @@ function request() {
  const {pack, counts, total} = packSelection();
  if (total !== pack) {
    feedback.textContent = 'The size quantities must add up to ' + pack + '.';
-   inputs[0].focus();
+   inputs[1].focus();
    return null;
  }
  const postcode = form.elements.postcode.value.trim().toUpperCase();
@@ -233,7 +242,7 @@ function request() {
    subject:'NOSMO crew pack quote · ' + pack + ' ' + garment.name.toLowerCase(),
    body:['Hello NOSMO,','','Please quote the following crew pack.','',
      'Garment: Uneek ' + garment.code + ' · ' + garment.name + ' (black)','Quantity: ' + pack,
-     'Sizes: ' + breakdown.join(', '),'Logo: ' + form.elements.placement.value,
+     'Sizes: ' + breakdown.join(', '),'Logo print: ' + form.elements.placement.value,
      'UK delivery postcode: ' + postcode, ...(notes ? ['','Notes: ' + notes] : [])
    ].join('\n')
  };
@@ -245,14 +254,20 @@ form.addEventListener('input',event => {
 form.addEventListener('submit',event => {
  event.preventDefault();
  const message = request();
- if (message) location.href = 'mailto:hello@nosmo.tech?subject=' + encodeURIComponent(message.subject) + '&body=' + encodeURIComponent(message.body);
-});
-document.getElementById('copy-request').addEventListener('click',async () => {
- const message = request();
  if (!message) return;
+ showRequest(message);
+ location.href = 'mailto:hello@nosmo.tech?subject=' + encodeURIComponent(message.subject) + '&body=' + encodeURIComponent(message.body);
+});
+function showRequest(message) {
  const plain = 'To: hello@nosmo.tech\nSubject: ' + message.subject + '\n\n' + message.body;
  requestText.value = plain;
  document.getElementById('email-copy').hidden = false;
+ return plain;
+}
+document.getElementById('copy-request').addEventListener('click',async () => {
+ const message = request();
+ if (!message) return;
+ const plain = showRequest(message);
  try {
    await navigator.clipboard.writeText(plain);
    feedback.textContent = 'Request copied. Paste it into your email app.';

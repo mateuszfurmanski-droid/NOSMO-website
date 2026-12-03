@@ -121,13 +121,14 @@ body:has(#pattern-guide[open]){overflow:hidden}
 #design-studies{margin:16px 0}#design-studies h3{margin:8px 4px 10px;font-size:clamp(1.15rem,3vw,1.7rem)}.design-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.design-card{position:relative;min-width:0;display:block;background:#f2f3f2;border:0;border-radius:4px;overflow:hidden;padding:0}.design-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}.design-card:focus-visible{outline-offset:-3px}#design-study{width:min(820px,95vw);max-height:92dvh;overflow:auto;background:#151813;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:0}#design-study::backdrop{background:#060805db}#design-title{font-size:1.25rem;margin:0}#design-close{min-height:44px;min-width:44px}.design-detail{padding:12px}.design-detail img{width:100%;height:auto;display:block;margin-bottom:10px;border-radius:4px}.design-detail a{color:var(--lime)}@media(max-width:450px){.design-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .design-menu-link{display:flex;align-items:center;justify-content:space-between;min-height:44px;margin-top:8px;padding:8px 10px;border:1px solid var(--lime);border-radius:5px;color:var(--lime);font-weight:750;text-decoration:none}.design-hero-link{display:inline-flex;align-items:center;min-height:44px;margin:6px 0 0 6px;color:#fff;text-decoration:none;font-weight:750;border-color:#aeb7a9;background:#1118} .verification-banner{display:flex;gap:9px;align-items:flex-start;padding:12px 10px;margin:12px 0;background:#1c211a;border:1px solid var(--line);border-radius:5px}.verification-dot{width:9px;height:9px;background:#d4ac65;border-radius:50%;flex:none;margin-top:6px}.verification-banner strong{font-size:.92rem}.verification-banner p,.verification-empty{font-size:.82rem;color:var(--mute);line-height:1.45;margin-top:4px}.verification-empty{padding:20px 10px}.partner-buy{display:block;text-decoration:none;text-align:center;margin:12px 0}.shop-hero img{object-fit:contain;object-position:right center}.shop-hero:after{background:linear-gradient(90deg,#0e100ef0,#1119 45%,#1111)}
 .photo-zoom .base-review{position:absolute;bottom:.45rem;left:.45rem;padding:.2rem .4rem;border-radius:4px;background:rgba(15,19,18,.88);color:#fff;font:600 .67rem/1.25 system-ui;pointer-events:none}
+.photo-purchase{display:flex;flex:none;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px calc(8px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:#151813}.photo-purchase .unit-estimate{margin:0;font-size:.94rem}.photo-purchase .partner-buy{display:grid;place-items:center;min-height:44px;margin:0;padding:8px 12px;font-size:.94rem}
 .footwear-filters{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}.footwear-filters label{display:grid;gap:3px;font-size:.78rem;color:var(--mute)}.footwear-filters select{font:inherit;padding:.45rem .65rem;background:#1c201a;color:var(--ink);border:1px solid var(--line);border-radius:4px}.footwear-collection{margin:1rem 0}.footwear-collection h4{color:var(--ink);font-size:1rem;margin:0 0 .45rem}
 .tee-comparison{margin:clamp(24px,5vw,60px) 0}.tee-comparison h2{margin:0 0 10px}.tee-comparison>p{margin:10px 0;color:var(--mute);line-height:1.5}.tee-compare-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tee-compare-grid article{display:flex;flex-direction:column;min-width:0;gap:12px;padding:clamp(14px,2vw,24px);background:#191e18;border:1px solid var(--line)}.tee-compare-grid h3{font-size:1.15rem;line-height:1.2}.tee-compare-grid dl{display:grid;gap:7px;margin:0 0 3px}.tee-compare-grid dl div{display:grid;grid-template-columns:5.4rem minmax(0,1fr);gap:8px}.tee-compare-grid dt{color:var(--mute)}.tee-compare-grid dd{margin:0}.tee-compare-grid a{display:inline-flex;align-items:center;min-height:44px;margin-top:auto;color:var(--lime);text-underline-offset:.22em}.tee-compare-price{font-weight:750;color:var(--lime)}@media(max-width:780px){.tee-compare-grid{grid-template-columns:1fr}}
 </style><link rel="stylesheet" href="./product-gallery.css?rev=2"><link rel="stylesheet" href="./storefront.css?rev=shopfront3"></head><body><main>
 <h1 class="sr-only">NOSMO Work Apparel</h1>
 <section id="selection" aria-labelledby="choose">
 <h2 id="choose" class="sr-only" tabindex="-1">Garment gallery</h2>
-<header class="shop-nav"><button type="button" class="shop-brand" data-range="Home" aria-pressed="true" aria-label="NOSMO Work Apparel home"><img class="brand-emblem" src="./brand/nosmo-emblem.svg" alt=""><span class="brand-type"><img class="brand-wordmark" src="./brand/nosmo-wordmark.svg" alt="NOSMO"><span>WORK APPAREL</span></span></button><nav class="shop-quick-nav" aria-label="Shop categories"><button type="button" data-shop-jump="T-shirts">Clothing</button><button type="button" data-shop-jump="Work trousers">Trousers</button><button type="button" data-shop-jump="Footwear">Footwear</button></nav><details class="browse-menu" id="browse-menu"><summary aria-label="Browse collections and pattern guide"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menu</span></summary><div class="shop-menu-panel"><nav class="range-switch" aria-label="Browse collections"><button type="button" id="browse-clothing" data-range="All" aria-pressed="false">All</button><button type="button" data-range="Mandatory" aria-pressed="false">Mandatory</button><button type="button" data-range="Professional" aria-pressed="false">Professional</button><button type="button" data-range="Quantum" aria-pressed="false">Quantum</button><a href="./crew-packs.html">Outfit your crew</a><button type="button" data-range="T-shirts" aria-pressed="false">T-shirts</button><button type="button" data-range="Polos" aria-pressed="false">Polos</button><button type="button" data-range="Long sleeves" aria-pressed="false">Long sleeves</button><button type="button" data-range="Hoodies" aria-pressed="false">Hoodies</button><button type="button" id="browse-sweatshirts" data-range="Sweatshirts" aria-pressed="false">Sweatshirts</button><button type="button" id="browse-trousers" data-range="Work trousers" aria-pressed="false">Trousers</button><button type="button" data-range="Jackets" aria-pressed="false">Jackets</button><button type="button" data-range="Vests" aria-pressed="false">Vests</button><button type="button" data-range="Footwear" aria-pressed="false">Shoes &amp; boots</button><button type="button" data-range="PPE" aria-pressed="false">PPE &amp; accessories</button><button type="button" data-range="Hi-vis" aria-pressed="false">Hi-Vis</button></nav><a class="design-menu-link" href="./designer/" hidden>Design your own <span aria-hidden="true">↗</span></a><button type="button" id="open-guide" hidden aria-haspopup="dialog" aria-controls="pattern-guide">View the NOSMO pattern guide</button></div></details></header>
+<header class="shop-nav"><button type="button" class="shop-brand" data-range="Home" aria-pressed="true" aria-label="NOSMO Work Apparel home"><img class="brand-emblem" src="./brand/nosmo-emblem.svg" alt=""><span class="brand-type"><img class="brand-wordmark" src="./brand/nosmo-wordmark.svg" alt="NOSMO"><span>WORK APPAREL</span></span></button><nav class="shop-quick-nav" aria-label="Shop categories"><button type="button" data-shop-jump="Clothing">Clothing</button><button type="button" data-shop-jump="Work trousers">Trousers</button><button type="button" data-shop-jump="Footwear">Footwear</button></nav><details class="browse-menu" id="browse-menu"><summary aria-label="Browse collections and pattern guide"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menu</span></summary><div class="shop-menu-panel"><nav class="range-switch" aria-label="Browse collections"><button type="button" id="browse-clothing" data-range="All" aria-pressed="false">All</button><button type="button" data-range="Clothing" aria-pressed="false">Clothing</button><button type="button" data-range="Mandatory" aria-pressed="false">Mandatory</button><button type="button" data-range="Professional" aria-pressed="false">Professional</button><button type="button" data-range="Quantum" aria-pressed="false">Quantum</button><a href="./crew-packs.html">Outfit your crew</a><button type="button" data-range="T-shirts" aria-pressed="false">T-shirts</button><button type="button" data-range="Polos" aria-pressed="false">Polos</button><button type="button" data-range="Long sleeves" aria-pressed="false">Long sleeves</button><button type="button" data-range="Hoodies" aria-pressed="false">Hoodies</button><button type="button" id="browse-sweatshirts" data-range="Sweatshirts" aria-pressed="false">Sweatshirts</button><button type="button" id="browse-trousers" data-range="Work trousers" aria-pressed="false">Trousers</button><button type="button" data-range="Jackets" aria-pressed="false">Jackets</button><button type="button" data-range="Vests" aria-pressed="false">Vests</button><button type="button" data-range="Footwear" aria-pressed="false">Shoes &amp; boots</button><button type="button" data-range="PPE" aria-pressed="false">PPE &amp; accessories</button><button type="button" data-range="Hi-vis" aria-pressed="false">Hi-Vis</button></nav><a class="design-menu-link" href="./designer/" hidden>Design your own <span aria-hidden="true">↗</span></a><button type="button" id="open-guide" hidden aria-haspopup="dialog" aria-controls="pattern-guide">View the NOSMO pattern guide</button></div></details></header>
 <section id="shop-home" hidden aria-labelledby="shop-home-title">
  <div class="shop-hero">
   <img src="./photos/mandatory-09-carbon-flow/campaign.webp" alt="" fetchpriority="high" decoding="async">
@@ -162,7 +163,7 @@ body:has(#pattern-guide[open]){overflow:hidden}
 <section class="tee-comparison" id="compare-tees" hidden aria-labelledby="compare-tees-title">
  <h2 id="compare-tees-title">Compare T-shirts</h2>
  <div class="tee-compare-grid" id="tee-compare-grid"></div>
- <p>Starting prices are approximate. Fourthwall shows your size, applicable taxes and delivery at checkout.</p>
+ <p>Starting prices are approximate. Fourthwall shows the current price for your size, with applicable tax and delivery at checkout.</p>
 </section>
 <section class="home-browse" id="home-browse" hidden aria-labelledby="home-browse-title">
  <h2 class="home-section-title" id="home-browse-title">Find your workwear</h2>
@@ -233,6 +234,7 @@ body:has(#pattern-guide[open]){overflow:hidden}
 <dialog id="photo-viewer" aria-labelledby="photo-title">
  <div class="viewer-head"><h2 id="photo-title"></h2><button id="photo-close" type="button" aria-label="Close product details" autofocus>×</button></div>
  <div class="viewer-body"><div id="garment-gallery" class="product-gallery"></div><div id="photo-details"></div></div>
+ <div class="photo-purchase" id="photo-purchase"></div>
 </dialog>
 <dialog id="tr-fit" aria-labelledby="fit-title"><div class="viewer-head"><h2 id="fit-title"></h2><button type="button" class="fit-close" aria-label="Close product details" autofocus>×</button></div>
 <div class="viewer-body"><div id="trouser-photos" class="product-gallery"></div><div class="product-sidebar"><p class="fit-brand"></p><p class="fit-description"></p><strong class="fit-price"></strong><div class="supplier-gallery-links"></div>
@@ -702,14 +704,14 @@ const outfitMatches = {
  'awdis-jc001-yellow':['711','TuffStuff Pro Work'],
  'awdis-jc001-yellow-06a':['711','TuffStuff Pro Work']
 };
-// Public GBP starting prices verified on each Fourthwall product page, 2 December 2026.
+// Public GBP starting prices verified on each Fourthwall product page, 3 December 2026.
 const retailPence = {
- 'nosmo-mandatory-09-carbon-flow-tee': 1958,
- 'nosmo-core-tee-black': 2350,
- 'worksuit-heavy-tee-black': 2898,
- 'nosmo-long-sleeve-black': 3133,
- 'nosmo-system-hoodie-black': 4700,
- 'nosmo-zip-hoodie-black': 5092
+ 'nosmo-mandatory-09-carbon-flow-tee': 1963,
+ 'nosmo-core-tee-black': 2356,
+ 'worksuit-heavy-tee-black': 2905,
+ 'nosmo-long-sleeve-black': 3141,
+ 'nosmo-system-hoodie-black': 4712,
+ 'nosmo-zip-hoodie-black': 5105
 };
 const standardPrice = model => retailPence[model.id] ?? Infinity;
 models.sort((a, b) => standardPrice(a) - standardPrice(b) || a.name.localeCompare(b.name));
@@ -776,7 +778,9 @@ guide.addEventListener('close', () => {
 function openPhoto(model, trigger) {
  activePhotoButton = trigger;
  $('photo-title').textContent = model.name;
- $('photo-details').replaceChildren(cards.get(model.id).panel);
+ const {panel, unitPrice, buy} = cards.get(model.id);
+ $('photo-details').replaceChildren(panel);
+ $('photo-purchase').replaceChildren(unitPrice,buy);
  photoViewer.showModal();
  photoViewer.querySelector('.viewer-body').scrollTop = 0;
  garmentGallery.set(model.name, (productViews[model.id] || [{src:model.image,label:model.name}]).map(view => ({...view, src:new URL(view.src,galleryMediaURL).href})));
@@ -861,7 +865,7 @@ function showRate(id, companyLogo, quantity) {
  if (!selected.has(id)) {
    const price = money(retailPence[id]);
    c.amount.textContent = '≈ ' + price;
-   c.unitPrice.textContent = 'Approx. ' + price + ' before tax and shipping. Fourthwall converts the price to GBP at checkout. Larger sizes may cost more.';
+   c.unitPrice.textContent = 'From ' + price;
    c.trigger.setAttribute('aria-label', c.modelLabel + ', from ' + price + '. View garment details');
    return;
  }
@@ -1087,7 +1091,8 @@ function filter(name) {
  const showFootwear = footwearRange || collectionRange || name === 'All';
  $('trouser-range').hidden=!(trousers||name==='All');
  $('cards').hidden=false;
- const categoryReady=home||name==='All'||trousers||showFootwear||models.some(m=>m.group===name||m.series===name.toLowerCase());
+ const clothing = name === 'Clothing';
+ const categoryReady=home||clothing||name==='All'||trousers||showFootwear||models.some(m=>m.group===name||m.series===name.toLowerCase());
  const clothingUnderVerification = ['Professional','Quantum'].includes(name)
    && !models.some(model => model.series === name.toLowerCase());
  $('verification-empty').hidden = categoryReady && !clothingUnderVerification;
@@ -1106,7 +1111,7 @@ function filter(name) {
  }
  $('design-studies').hidden=true;
  $('browse-menu').open = false;
- for (const m of models) cards.get(m.id).card.hidden = !(group === 'Home' || group === 'All' || m.group === group || m.series === group.toLowerCase());
+ for (const m of models) cards.get(m.id).card.hidden = !(home || clothing || group === 'All' || m.group === group || m.series === group.toLowerCase());
  for (const section of document.querySelectorAll('.collection')) section.hidden = !section.querySelector('.card:not([hidden])');
 }
 for (const m of models) {
@@ -1149,7 +1154,7 @@ for (const m of models) {
  }
  edit.append(balance,linePrice); edit.hidden = true;
  const panel = el('div');
- panel.append(el('p','',m.detail),unitPrice,sizes);const baseInfo=verifiedPartnerBase[m.id];if(baseInfo)panel.append(el('p','estimate-note',baseInfo.base+' · '+baseInfo.fabric+' · supplier size guide '+baseInfo.sizes+' · non-PPE.'));
+ panel.append(el('p','',m.detail),sizes);const baseInfo=verifiedPartnerBase[m.id];if(baseInfo)panel.append(el('p','estimate-note',baseInfo.base+' · '+baseInfo.fabric+' · supplier size guide '+baseInfo.sizes+' · non-PPE.'));
  const review = baseReviews[baseInfo?.base];
  if (review) {
    const [score, count, source] = review;
@@ -1162,7 +1167,7 @@ for (const m of models) {
  }
  const buy=el('a','cta partner-buy','Choose size & buy');
  buy.href='https://nosmo-technology-limited-shop.fourthwall.com/en-gbp/products/'+partnerCheckout[m.id];
- panel.append(buy,el('p','estimate-note','Existing printed design only. Checkout, production and delivery are handled by our current fulfilment partner. Final price and delivery terms are shown at checkout.'));
+ panel.append(el('p','estimate-note','Larger sizes may cost more. Fourthwall shows applicable tax and delivery at checkout.'));
  if (m.supplierModel) {
    const fields = el('section','print-fields');
    const source = el('a','','Manufacturer specification');
@@ -1218,7 +1223,7 @@ for (const m of models) {
  }
  card.append(zoom);
  document.querySelector('[data-tier="' + m.series + '"] .grid').append(card);
- cards.set(m.id, {card,check,edit,total,rows,balance,amount,logo,linePrice,panel,unitPrice,sizes,modelLabel,trigger:zoom});
+ cards.set(m.id, {card,check,edit,total,rows,balance,amount,logo,linePrice,panel,unitPrice,buy,sizes,modelLabel,trigger:zoom});
  showRate(m.id,false,1);
  check.onchange = () => activate(m.id,check.checked);
 }
@@ -1234,7 +1239,7 @@ function chooseRange(trousers) {
 }
 $('browse-trousers').onclick = () => chooseRange(true);
 $('browse-clothing').onclick = () => chooseRange(false);
-const rangeKeys={'Mandatory':'mandatory','Professional':'professional','Quantum':'quantum','All':'all','Home':'home','Outfits':'outfits','T-shirts':'t-shirts','Polos':'polos','Long sleeves':'long-sleeves','Hoodies':'hoodies','Sweatshirts':'sweatshirts','Jackets':'jackets','Vests':'vests','Footwear':'footwear','PPE':'ppe','Boots':'boots','Trainers':'trainers','Shoes':'shoes','Hi-vis':'hi-vis'};
+const rangeKeys={'Mandatory':'mandatory','Professional':'professional','Quantum':'quantum','All':'all','Clothing':'clothing','Home':'home','Outfits':'outfits','T-shirts':'t-shirts','Polos':'polos','Long sleeves':'long-sleeves','Hoodies':'hoodies','Sweatshirts':'sweatshirts','Jackets':'jackets','Vests':'vests','Footwear':'footwear','PPE':'ppe','Boots':'boots','Trainers':'trainers','Shoes':'shoes','Hi-vis':'hi-vis'};
 for(const b of document.querySelectorAll('[data-range]')) {if(['All','Work trousers'].includes(b.dataset.range))continue;b.onclick=()=>{const url=new URL(location.href);url.searchParams.set('collection',rangeKeys[b.dataset.range]);url.searchParams.delete('model');url.searchParams.delete('trouser');history.replaceState(null,'',url);filter(b.dataset.range);};}
 const packs=[
  {name:'Mandatory Joiner Pack',ids:['nosmo-core-tee-black'],trouser:'711',tone:'black',extras:['DEWALT Krypton'],description:'NOSMO Core Tee · TuffStuff Pro Work trousers · DEWALT Krypton safety trainers on request.'},
