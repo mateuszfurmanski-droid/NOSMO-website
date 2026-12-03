@@ -48,6 +48,14 @@ main { max-width: 1440px; padding: 0 28px 56px; }
 .verification-banner p { max-width: 95ch; font-size: 13px; }
 .verification-dot { display: none; }
 .collection h3 { padding: 12px 0 18px; font-size: 28px; }
+.crew-workwear { margin-top: 28px; scroll-margin-top: 16px; }
+.crew-workwear header { margin-bottom: 14px; }
+.crew-workwear header p { color: var(--mute); margin-top: 5px; }
+.crew-product { min-width: 0; }
+.crew-product-photo { display: block; background: #fff; aspect-ratio: 4/3; }
+.crew-product .crew-product-photo img { object-fit: contain; padding: 4px; }
+.crew-product-details { display: grid; gap: 10px; }
+.crew-product-details p { margin: 0; }
 .grid { gap: 8px; }
 .photo-zoom { background: #dedbd3; border-radius: 0; }
 .photo-zoom img { object-fit: cover; }
