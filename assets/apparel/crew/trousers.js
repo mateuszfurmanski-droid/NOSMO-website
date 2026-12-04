@@ -1,7 +1,7 @@
 // Catalogue prices are indicative UK garment prices in pence, including VAT.
 export const colours = {
-  black: ['Black', '#35383a'], navy: ['Navy', '#344961'], grey: ['Grey', '#848681'],
-  stone: ['Stone', '#b7ab8e'], white: ['White', '#e6e3da'], green: ['Forest green', '#526443'],
+  black: ['Black', '#353535'], navy: ['Navy', '#344961'], grey: ['Grey', '#858585'],
+  stone: ['Stone', '#b7ab8e'], white: ['White', '#e6e6e6'], green: ['Forest green', '#526443'],
   yellow: ['Hi-vis yellow', '#d9e733'], orange: ['Hi-vis orange', '#f97c38']
 };
 const black = ['black', 'Black'], navy = ['navy', 'Navy'], grey = ['grey', 'Grey'];
@@ -62,7 +62,9 @@ export const styles = [
 export const trouserVariants = styles.flatMap(style => style.colours.map(([tone, label, trim]) => ({
   id:'tr-' + style.key.toLowerCase() + '-' + label.toLowerCase().replaceAll(' / ','-').replaceAll(' ','-'),
   styleKey:style.key, name:style.brand + ' ' + style.name, detail:label, group:'Work trousers',
-  price:style.price, tone, trim, sizes:[], printCode:'', acceptsLogoEnquiry:Boolean(style.logoEnquiry)
+  price:style.price, tone, trim,
+  status: style.purpose === 'Hi-vis' || ['black','grey','white'].includes(tone) ? 'public' : 'hidden',
+  sizes:[], printCode:'', acceptsLogoEnquiry:Boolean(style.logoEnquiry)
 })));
 export const trouserById = new Map(trouserVariants.map(v => [v.id, v]));
 

@@ -1,4 +1,4 @@
-import { colours, styles, trouserVariants, printedOffers } from './trousers.js?rev=singlepair1';
+import { colours, styles, trouserVariants, printedOffers } from './trousers.js?rev=lines1';
 
 import {mountProductGallery, showProductSources} from './product-gallery.js?rev=gallery3';
 import {trouserMedia} from './supplier-media.js';
@@ -79,7 +79,7 @@ export function photoElement(style,variant,eager=false) {
  return stage;
 }
 
-const byStyle = key => trouserVariants.filter(v => v.styleKey === key);
+const byStyle = key => trouserVariants.filter(v => v.styleKey === key && v.status !== 'hidden');
 function option(value, label) { return new Option(label, value); }
 
 function renderPrintedOffers(root) {
@@ -118,8 +118,8 @@ export function mountTrousers(selected, updateBasket) {
   }
   const chosenColours = new Map(), cardControls = new WeakMap();
 
-  for (const [id,[label]] of Object.entries(colours)) tone.add(option(id,label));
-  for (const category of new Set(styles.map(s => s.purpose))) use.add(option(category,category));
+  for (const category of new Set(styles.filter(style => style.purpose !== 'Hi-vis' && byStyle(style.key).length).map(style => style.purpose))) use.add(option(category,category));
+  use.add(option('Hi-vis','Hi-vis'));
 
   function showQuantities() {
     lines.replaceChildren();
@@ -175,7 +175,7 @@ export function mountTrousers(selected, updateBasket) {
     grid.replaceChildren();
     let n = 0;
     for (const style of styles) {
-      if (root.dataset.hiVisOnly === 'true' && style.purpose !== 'Hi-vis') continue;
+      if ((style.purpose === 'Hi-vis') !== (root.dataset.hiVisOnly === 'true')) continue;
       if (use.value && use.value !== style.purpose) continue;
       const variants = byStyle(style.key);
       const matched = variants.filter(v => !tone.value || v.tone === tone.value);
@@ -270,7 +270,15 @@ export function mountTrousers(selected, updateBasket) {
   dialog.addEventListener('close', () => trigger?.focus({preventScroll:true}));
   tone.onchange = use.onchange = draw;
   root.querySelector('.range-reset').onclick = () => { tone.value=''; use.value=root.dataset.hiVisOnly==='true'?'Hi-vis':''; draw(); };
-  draw();
+
+  function updateFilters() {
+    const hiVis = root.dataset.hiVisOnly === 'true';
+    const available = new Set(styles.filter(style => (style.purpose === 'Hi-vis') === hiVis)
+      .flatMap(style => byStyle(style.key).map(variant => variant.tone)));
+    tone.replaceChildren(option('','All colours'), ...[...available].map(id => option(id,colours[id][0])));
+    use.querySelector('option[value="Hi-vis"]').hidden = !hiVis;
+    draw();
+  }
   function openStyle(key, preferredTone = 'black') {
     const style = styles.find(s => s.key === key);
     if (!style) return false;
@@ -285,5 +293,6 @@ export function mountTrousers(selected, updateBasket) {
     open(style, variant, controls.main);
     return true;
   }
-  return { updateCards, openStyle };
+  updateFilters();
+  return { updateCards, openStyle, updateFilters };
 }

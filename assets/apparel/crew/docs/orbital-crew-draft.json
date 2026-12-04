@@ -1,0 +1,22 @@
+{
+  "id": "orbital-crew-deep-mine-unit",
+  "collectionName": "Orbital Crew",
+  "patternName": "Deep Mine Unit",
+  "requestedPatternCode": "07",
+  "patternCode": "22",
+  "qualityLine": null,
+  "status": "draft",
+  "reviewStatus": "under-verification",
+  "concept": "An original NOSMO crew maintains the workshops of an orbital station and works the mine below it.",
+  "garmentConcepts": ["Work coveralls", "Modular garment panels", "Unit numbers"],
+  "originalNames": {
+    "station": "Relay Foundry",
+    "mine": "Basalt Drift",
+    "unit": "Deep Mine Unit"
+  },
+  "releaseRequirements": [
+    "Record pattern 22 in the master style register before release.",
+    "Use only original NOSMO names, marks and characters.",
+    "Verify the base garment, print areas and artwork before listing."
+  ]
+}

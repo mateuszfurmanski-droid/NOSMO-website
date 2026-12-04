@@ -6,8 +6,8 @@
 <meta name="description" content="Build a NOSMO crew pack of 5 or 10 garments. Mix sizes and request a UK quote with your company logo.">
 <title>Outfit your crew | NOSMO Work Apparel</title>
 <link rel="icon" href="./brand/nosmo-emblem.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./storefront.css?rev=lines1">
 <style>
-:root{color-scheme:dark;--bg:#101310;--panel:#191e18;--ink:#f4f5ed;--mute:#bbc3b6;--line:#40483c;--lime:#deff22;--danger:#ffb3a8}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
 a{color:inherit}
@@ -15,12 +15,13 @@ button,input,textarea{font:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--lime);outline-offset:3px}
 [hidden]{display:none!important}
+main{padding:0}
 .top,main{width:min(100% - 32px,1080px);margin-inline:auto}
 .top{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:74px}
 .top a:first-child{display:inline-flex;align-items:center;min-height:44px}
 .top img{width:123px;height:auto}
 .top a:last-child{font-size:.9rem;color:var(--mute);text-underline-offset:4px}
-.hero{border:1px solid var(--line);background:linear-gradient(115deg,#1d2b1e,#161b16);padding:clamp(24px,6vw,56px);margin:0 0 clamp(24px,4vw,42px)}
+.hero{border:1px solid var(--line);background:linear-gradient(115deg,var(--panel),var(--panel));padding:clamp(24px,6vw,56px);margin:0 0 clamp(24px,4vw,42px)}
 .hero h1{font-size:clamp(2.1rem,7vw,4.3rem);line-height:.99;letter-spacing:-.045em;margin:0 0 .44em}
 .hero p{max-width:46ch;margin:0;color:var(--mute);font-size:clamp(1rem,2.2vw,1.13rem)}
 form{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(275px,1fr);gap:clamp(18px,3vw,32px)}
@@ -32,11 +33,11 @@ legend{font-weight:750;font-size:1.2rem;margin-bottom:12px;padding:0}
 .garments{grid-template-columns:repeat(3,minmax(0,1fr))}
 .two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .choice{position:relative;min-width:0;cursor:pointer;min-height:52px;display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line);padding:12px;font-weight:650}
-.choice:has(input:checked){background:#293820;border-color:var(--lime)}
+.choice:has(input:checked){background:var(--raised);border-color:var(--lime)}
 .choice input{accent-color:var(--lime);margin:0;flex:none}
 .choice small{display:block;color:var(--mute);font-size:.82rem;font-weight:500}
 .garment-choice{display:grid;grid-template-columns:auto 1fr;align-content:start}
-.garment-choice img{grid-column:1/-1;display:block;width:100%;height:clamp(105px,15vw,175px);object-fit:contain;background:#fff}
+.garment-choice img{grid-column:1/-1;display:block;width:100%;height:clamp(105px,15vw,175px);object-fit:contain;background:var(--white)}
 .size-guide{margin-top:12px;color:var(--mute)}
 .size-guide summary{min-height:44px;display:list-item;padding-block:9px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .size-guide p{margin:0 0 10px}
@@ -61,10 +62,11 @@ legend{font-weight:750;font-size:1.2rem;margin-bottom:12px;padding:0}
 .summary h2{font-size:1.38rem;margin:0 0 8px}
 .summary p{margin:0 0 12px}
 #size-status{color:var(--lime);font-weight:720}
-#size-status[data-invalid]{color:var(--danger)}
+#size-status[data-invalid]{color:var(--ink)}
+#pack-price strong{font-size:1.15rem}
 .summary .summary-note{color:var(--mute);font-size:.92rem}
 .action,.copy{min-height:48px;width:100%;padding:10px 14px;border-radius:2px;border:1px solid var(--lime);font-weight:780}
-.action{color:#141711;background:var(--lime)}
+.action{color:var(--on-lime);background:var(--lime)}
 .copy{color:var(--ink);background:transparent;margin-top:8px;border-color:var(--line)}
 #email-copy{margin-top:14px;display:grid;gap:7px}
 #email-copy textarea{width:100%;min-height:160px;padding:8px}
@@ -82,7 +84,7 @@ footer a{text-underline-offset:3px}
 <main>
  <section class="hero" aria-labelledby="crew-title">
   <h1 id="crew-title">Outfit your crew</h1>
-  <p>Choose 5 or 10 black garments, mix sizes and add your company logo. We confirm the price, delivery and artwork before you order.</p>
+  <p>Choose 5 or 10 black garments, mix sizes and add your company logo. Standard pack prices cover sizes S–2XL and delivery to one UK mainland address.</p>
  </section>
  <form id="crew-request">
   <div class="form-main">
@@ -110,7 +112,7 @@ footer a{text-underline-offset:3px}
     </details>
     <div id="size-rows"></div>
     <details class="extended-sizes">
-     <summary>More sizes · XS and 3XL–6XL</summary>
+     <summary>Sizes quoted separately · XS and 3XL–6XL</summary>
      <div id="extended-size-rows"></div>
     </details>
    </fieldset>
@@ -118,7 +120,7 @@ footer a{text-underline-offset:3px}
     <legend>Logo placement</legend>
     <div class="choices two">
      <label class="choice"><input type="radio" name="placement" value="Left chest" checked> Left chest</label>
-     <label class="choice"><input type="radio" name="placement" value="Left chest and back"> Chest and back</label>
+     <label class="choice"><input type="radio" name="placement" value="Left chest and back"><span>Chest and back<small id="back-quote-note" hidden>Individual quote</small></span></label>
     </div>
    </fieldset>
    <label class="field">UK delivery postcode <input name="postcode" autocomplete="postal-code" maxlength="12" required></label>
@@ -127,8 +129,9 @@ footer a{text-underline-offset:3px}
   <aside class="summary" aria-labelledby="summary-title">
    <h2 id="summary-title">Your crew pack</h2>
    <p id="pack-summary"></p>
+   <p id="pack-price" aria-live="polite"></p>
    <p id="size-status" aria-live="polite"></p>
-   <p class="summary-note">Your email opens with the pack details filled in. Attach your logo if you have it. We’ll confirm the price and send a proof before production.</p>
+   <p class="summary-note">Attach your logo to the quote email. We’ll confirm the total and lead time and send a free artwork proof. Production starts once you approve the proof and pay.</p>
    <button type="submit" class="action">Open quote email</button>
    <button type="button" class="copy" id="copy-request">Copy request</button>
    <div id="email-copy" hidden><label for="request-text">Email to <a href="mailto:hello@nosmo.tech">hello@nosmo.tech</a></label><textarea id="request-text" readonly></textarea></div>
@@ -145,11 +148,21 @@ const form = document.getElementById('crew-request');
 const status = document.getElementById('size-status');
 const feedback = document.getElementById('form-feedback');
 const requestText = document.getElementById('request-text');
+const packPrice = document.getElementById('pack-price');
+const backQuoteNote = document.getElementById('back-quote-note');
+const standardSizes = new Set(['S', 'M', 'L', 'XL', '2XL']);
+const placement = {chest:'Left chest', chestAndBack:'Left chest and back'};
+const packPricesExVat = {
+ tee: {[placement.chest]: {5:62, 10:114}, [placement.chestAndBack]: {5:97, 10:185}},
+ polo: {[placement.chest]: {5:75, 10:139}},
+ sweatshirt: {[placement.chest]: {5:103, 10:197}}
+};
+const pounds = new Intl.NumberFormat('en-GB', {style:'currency', currency:'GBP'});
 const query = new URLSearchParams(location.search);
 if (Object.hasOwn(garments, query.get('garment'))) form.elements.garment.value = query.get('garment');
 if (['5','10'].includes(query.get('pack'))) form.elements.pack.value = query.get('pack');
 
-const inputs = sizes.map((size,index) => {
+const inputs = sizes.map(size => {
  const row = document.createElement('div');
  const label = document.createElement('label');
  const group = document.createElement('div');
@@ -178,14 +191,18 @@ const inputs = sizes.map((size,index) => {
  }
  group.append(changeButton('−','Remove one',-1),input,changeButton('+','Add one',1));
  row.append(label,group);
- document.getElementById(index >= 1 && index <= 5 ? 'size-rows' : 'extended-size-rows').append(row);
+ document.getElementById(standardSizes.has(size) ? 'size-rows' : 'extended-size-rows').append(row);
  return input;
 });
 
 function packSelection() {
  const pack = Number(form.elements.pack.value);
  const counts = inputs.map(input => Number(input.value));
- return {pack, counts, total:counts.reduce((sum, count) => sum + count, 0)};
+ const garment = form.elements.garment.value;
+ const printPosition = form.elements.placement.value;
+ const hasSeparateQuoteSize = counts.some((count, index) => count > 0 && !standardSizes.has(sizes[index]));
+ const estimate = hasSeparateQuoteSize ? undefined : packPricesExVat[garment][printPosition]?.[pack];
+ return {pack, counts, garment, printPosition, estimate, total:counts.reduce((sum, count) => sum + count, 0)};
 }
 function updateSizeGuide() {
  const garment = garments[form.elements.garment.value];
@@ -206,9 +223,18 @@ function updateSizeGuide() {
  }));
 }
 function update() {
- const {pack, total} = packSelection();
- const garment = garments[form.elements.garment.value];
+ const {pack, total, garment:garmentKey, estimate} = packSelection();
+ const garment = garments[garmentKey];
  document.getElementById('pack-summary').textContent = pack + ' × ' + garment.name.toLowerCase() + ' · Black';
+ backQuoteNote.hidden = Object.hasOwn(packPricesExVat[garmentKey], placement.chestAndBack);
+ if (estimate === undefined) {
+   packPrice.textContent = 'Price confirmed by individual quote.';
+ } else {
+   const net = document.createElement('strong');
+   net.textContent = pounds.format(estimate);
+   const gross = pounds.format(estimate * 1.2);
+   packPrice.replaceChildren('Guide price ', net, ' ex VAT · ' + gross + ' inc VAT');
+ }
  status.textContent = total === pack
    ? total + ' of ' + pack + ' garments assigned'
    : total > pack ? 'Remove ' + (total - pack) + ' from your sizes'
@@ -219,10 +245,10 @@ function update() {
 }
 function request() {
  if (!form.reportValidity()) return null;
- const {pack, counts, total} = packSelection();
+ const {pack, counts, total, garment:garmentKey, printPosition} = packSelection();
  if (total !== pack) {
    feedback.textContent = 'The size quantities must add up to ' + pack + '.';
-   inputs[1].focus();
+   inputs[sizes.indexOf('S')].focus();
    return null;
  }
  const postcode = form.elements.postcode.value.trim().toUpperCase();
@@ -231,14 +257,14 @@ function request() {
    form.elements.postcode.focus();
    return null;
  }
- const garment = garments[form.elements.garment.value];
+ const garment = garments[garmentKey];
  const breakdown = sizes.map((size,index) => counts[index] ? size + ' × ' + counts[index] : '').filter(Boolean);
  const notes = form.elements.notes.value.trim();
  return {
    subject:'NOSMO crew pack quote · ' + pack + ' ' + garment.name.toLowerCase(),
    body:['Hello NOSMO,','','Please quote the following crew pack.','',
      'Garment: Uneek ' + garment.code + ' · ' + garment.name + ' (black)','Quantity: ' + pack,
-     'Sizes: ' + breakdown.join(', '),'Logo print: ' + form.elements.placement.value,
+     'Sizes: ' + breakdown.join(', '),'Logo print: ' + printPosition + ' (DTF)',
      'UK delivery postcode: ' + postcode, ...(notes ? ['','Notes: ' + notes] : [])
    ].join('\n')
  };
