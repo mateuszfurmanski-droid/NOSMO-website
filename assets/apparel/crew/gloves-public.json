@@ -1,0 +1,893 @@
+[
+  {
+    "model": "Portwest A340",
+    "brand": "Portwest",
+    "colour": "Fluorescent yellow / black",
+    "line": "Mandatory",
+    "application": "General grip",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Portwest A140",
+    "brand": "Portwest",
+    "colour": "Black",
+    "line": "Mandatory",
+    "application": "Cold weather",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Superfit Eco PU SFE2",
+    "brand": "Supertouch",
+    "colour": "Black",
+    "line": "Mandatory",
+    "application": "Precision handling",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Supertouch Deflector ND G251",
+    "brand": "Supertouch",
+    "colour": "Grey / black",
+    "line": "Professional",
+    "application": "Cut protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Pawa PG562",
+    "brand": "Pawa",
+    "colour": "Black / grey",
+    "line": "Professional",
+    "application": "Precision cut protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Pawa PG540",
+    "brand": "Pawa",
+    "colour": "Grey",
+    "line": "Professional",
+    "application": "Thermal cut protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Portwest A722",
+    "brand": "Portwest",
+    "colour": "Grey / black",
+    "line": "Professional",
+    "application": "Impact protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Pawa PG550",
+    "brand": "Pawa",
+    "colour": "Grey / black",
+    "line": "Professional",
+    "application": "Heavy-duty cut protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Pawa PG555",
+    "brand": "Pawa",
+    "colour": "Grey / black",
+    "line": "Professional",
+    "application": "Heavy-duty cut protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Pawa PG251",
+    "brand": "Pawa",
+    "colour": "Black",
+    "line": "Professional",
+    "application": "Water-resistant cut protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Portwest A120",
+    "brand": "Portwest",
+    "colour": "Grey",
+    "line": "Mandatory",
+    "application": "Precision handling",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Portwest A625",
+    "brand": "Portwest",
+    "colour": "Fluorescent yellow / black",
+    "line": "Professional",
+    "application": "Cut protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Portwest A637",
+    "brand": "Portwest",
+    "colour": "Grey / black",
+    "line": "Professional",
+    "application": "Precision cut protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Portwest A649",
+    "brand": "Portwest",
+    "colour": "Grey / black",
+    "line": "Professional",
+    "application": "Precision cut protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Portwest A718",
+    "brand": "Portwest",
+    "colour": "Grey / black",
+    "line": "Professional",
+    "application": "Impact protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Portwest A732",
+    "brand": "Portwest",
+    "colour": "Grey / black",
+    "line": "Professional",
+    "application": "Heavy-duty impact and cut protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Portwest AP54",
+    "brand": "Portwest",
+    "colour": "Grey / black",
+    "line": "Professional",
+    "application": "Waterproof impact protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Portwest AP55",
+    "brand": "Portwest",
+    "colour": "Grey / black",
+    "line": "Professional",
+    "application": "Oil and water barrier / impact protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Portwest A753",
+    "brand": "Portwest",
+    "colour": "Black",
+    "line": "Professional",
+    "application": "Waterproof cold-weather handling",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Portwest A790",
+    "brand": "Portwest",
+    "colour": "Black",
+    "line": "Professional",
+    "application": "Anti-vibration",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Snickers 9586 Power Open",
+    "brand": "Snickers",
+    "colour": "Black / grey",
+    "line": "Professional",
+    "application": "Fingerless precision work",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Snickers 9585 Power Core",
+    "brand": "Snickers",
+    "colour": "Black / grey",
+    "line": "Professional",
+    "application": "Reinforced mechanical handling",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Snickers 9579 Weather Dry",
+    "brand": "Snickers",
+    "colour": "Black",
+    "line": "Professional",
+    "application": "Wet-weather handling",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Snickers 9321 Precision Flex Light",
+    "brand": "Snickers",
+    "colour": "Black / grey",
+    "line": "Mandatory",
+    "application": "Light precision handling",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Snickers 9330 Precision Cut C",
+    "brand": "Snickers",
+    "colour": "Black / grey",
+    "line": "Professional",
+    "application": "Precision cut protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "EWM Powershield TIG",
+    "brand": "EWM",
+    "colour": "Black",
+    "line": "Professional",
+    "application": "TIG welding",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Parweld Panther P3832",
+    "brand": "Parweld",
+    "colour": "Black",
+    "line": "Professional",
+    "application": "TIG welding",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Guide 1342",
+    "brand": "Guide",
+    "colour": "Black / grey",
+    "line": "Professional",
+    "application": "TIG welding",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Mechanix FastFit",
+    "brand": "Mechanix",
+    "colour": "Black",
+    "line": "Mandatory",
+    "application": "General grip",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Mechanix The Original",
+    "brand": "Mechanix",
+    "colour": "Black",
+    "line": "Professional",
+    "application": "General mechanical handling",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Mechanix M-Pact",
+    "brand": "Mechanix",
+    "colour": "Black / grey",
+    "line": "Professional",
+    "application": "Impact protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Mechanix The Original Hi-Viz",
+    "brand": "Mechanix",
+    "colour": "Fluorescent yellow",
+    "line": "Professional",
+    "application": "General mechanical handling",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Mechanix SpeedKnit Utility Hi-Viz",
+    "brand": "Mechanix",
+    "colour": "Fluorescent yellow",
+    "line": "Mandatory",
+    "application": "General grip",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Mechanix Hi-Viz M-Pact 2",
+    "brand": "Mechanix",
+    "colour": "Fluorescent yellow",
+    "line": "Professional",
+    "application": "Impact protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Mechanix Hi-Viz M-Pact D5",
+    "brand": "Mechanix",
+    "colour": "Fluorescent yellow",
+    "line": "Professional",
+    "application": "Heavy-duty impact and cut protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Mechanix Hi-Viz M-Pact",
+    "brand": "Mechanix",
+    "colour": "Fluorescent yellow",
+    "line": "Professional",
+    "application": "Impact protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Mechanix Hi-Viz Original F6",
+    "brand": "Mechanix",
+    "colour": "Fluorescent yellow",
+    "line": "Professional",
+    "application": "Cut protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Mechanix FastFit F6",
+    "brand": "Mechanix",
+    "colour": "Fluorescent yellow",
+    "line": "Professional",
+    "application": "Cut protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Mechanix M-Pact Fingerless Covert",
+    "brand": "Mechanix",
+    "colour": "Black",
+    "line": "Professional",
+    "application": "Fingerless precision work",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Mechanix Specialty 0.5mm",
+    "brand": "Mechanix",
+    "colour": "Grey / black",
+    "line": "Professional",
+    "application": "Precision handling",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Mechanix ColdWork FastFit Covert",
+    "brand": "Mechanix",
+    "colour": "Black",
+    "line": "Professional",
+    "application": "Cold weather",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Mechanix M-Pact 2 Covert",
+    "brand": "Mechanix",
+    "colour": "Black",
+    "line": "Professional",
+    "application": "Impact protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "ATG MaxiFlex Ultimate 42-874",
+    "brand": "ATG",
+    "colour": "Grey / black",
+    "line": "Mandatory",
+    "application": "Precision handling",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "ATG MaxiFlex Ultimate 42-875",
+    "brand": "ATG",
+    "colour": "Grey / black",
+    "line": "Mandatory",
+    "application": "Precision handling",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "ATG MaxiFlex Endurance 42-848",
+    "brand": "ATG",
+    "colour": "Grey / black",
+    "line": "Mandatory",
+    "application": "General grip",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "ATG MaxiFlex Elite 42-274",
+    "brand": "ATG",
+    "colour": "Grey / black",
+    "line": "Mandatory",
+    "application": "Precision handling",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "uvex unilite 7700",
+    "brand": "uvex",
+    "colour": "Grey / black",
+    "line": "Mandatory",
+    "application": "Precision handling",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "uvex phynomic allround",
+    "brand": "uvex",
+    "colour": "Grey / black",
+    "line": "Mandatory",
+    "application": "General grip",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "uvex unidur 6643",
+    "brand": "uvex",
+    "colour": "Grey / black",
+    "line": "Professional",
+    "application": "Cut protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "uvex unidur 6659 foam",
+    "brand": "uvex",
+    "colour": "Grey / black",
+    "line": "Professional",
+    "application": "Precision cut protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "uvex unipur 6634",
+    "brand": "uvex",
+    "colour": "Grey / black",
+    "line": "Mandatory",
+    "application": "General grip",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "DEWALT Padded Powertool Grip",
+    "brand": "DEWALT",
+    "colour": "Black / grey",
+    "line": "Professional",
+    "application": "Power tool handling",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Milwaukee Winter Cut Level 5",
+    "brand": "Milwaukee",
+    "colour": "Grey / black",
+    "line": "Professional",
+    "application": "Thermal cut protection",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Ansell HyFlex 11-840",
+    "brand": "Ansell",
+    "colour": "Grey / black",
+    "line": "Mandatory",
+    "application": "General grip",
+    "availability": "Coming soon",
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "HexArmor Helix 1095",
+    "brand": "HexArmor",
+    "colour": "Grey / black",
+    "line": "Professional",
+    "application": "Impact protection",
+    "availability": "Coming soon",
+    "colourPending": true,
+    "packUnit": "pairs",
+    "packOptions": [
+      1,
+      5,
+      10
+    ]
+  },
+  {
+    "model": "Aurelia Bold",
+    "brand": "Aurelia",
+    "colour": "Black",
+    "line": "Mandatory",
+    "application": "Disposable nitrile",
+    "availability": "Coming soon",
+    "packUnit": "boxes",
+    "packOptions": [
+      1,
+      5,
+      10
+    ],
+    "unitsPerBox": 100
+  },
+  {
+    "model": "Unigloves Black Pearl GP003",
+    "brand": "Unigloves",
+    "colour": "Black",
+    "line": "Mandatory",
+    "application": "Disposable nitrile",
+    "availability": "Coming soon",
+    "packUnit": "boxes",
+    "packOptions": [
+      1,
+      5,
+      10
+    ],
+    "unitsPerBox": 100
+  },
+  {
+    "model": "Grippaz Black",
+    "brand": "Grippaz",
+    "colour": "Black",
+    "line": "Professional",
+    "application": "Disposable nitrile",
+    "availability": "Coming soon",
+    "packUnit": "boxes",
+    "packOptions": [
+      1,
+      5,
+      10
+    ],
+    "unitsPerBox": 50
+  },
+  {
+    "model": "Black Mamba BX-BMG",
+    "brand": "Black Mamba",
+    "colour": "Black",
+    "line": "Professional",
+    "application": "Disposable nitrile",
+    "availability": "Coming soon",
+    "packUnit": "boxes",
+    "packOptions": [
+      1,
+      5,
+      10
+    ],
+    "unitsPerBox": 100
+  },
+  {
+    "model": "Polyco Bodyguards GL896",
+    "brand": "Polyco",
+    "colour": "Black",
+    "line": "Professional",
+    "application": "Disposable nitrile",
+    "availability": "Coming soon",
+    "packUnit": "boxes",
+    "packOptions": [
+      1,
+      5,
+      10
+    ],
+    "unitsPerBox": 100
+  },
+  {
+    "model": "Skytec TX924",
+    "brand": "Skytec",
+    "colour": "Black",
+    "line": "Professional",
+    "application": "Disposable nitrile",
+    "availability": "Coming soon",
+    "packUnit": "boxes",
+    "packOptions": [
+      1,
+      5,
+      10
+    ],
+    "unitsPerBox": 100
+  },
+  {
+    "model": "Meditrade Nitril Vanta",
+    "brand": "Meditrade",
+    "colour": "Black",
+    "line": "Mandatory",
+    "application": "Disposable nitrile",
+    "availability": "Coming soon",
+    "packUnit": "boxes",
+    "packOptions": [
+      1,
+      5,
+      10
+    ],
+    "unitsPerBox": 100
+  },
+  {
+    "model": "Meditrade StellarGrip Black",
+    "brand": "Meditrade",
+    "colour": "Black",
+    "line": "Professional",
+    "application": "Disposable nitrile",
+    "availability": "Coming soon",
+    "packUnit": "boxes",
+    "packOptions": [
+      1,
+      5,
+      10
+    ],
+    "unitsPerBox": 50
+  }
+]
