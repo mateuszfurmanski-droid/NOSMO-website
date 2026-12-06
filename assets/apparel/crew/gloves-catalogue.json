@@ -591,6 +591,86 @@
         10
       ],
       "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed"
+    },
+    {
+      "model": "EWM Powershield TIG",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "TIG welding",
+      "spec": "EN 12477 Type B · EN 388 2121X",
+      "source": "https://tbws.co.uk/shop/ewm-powershield-tig-glove-black-size-10/",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "TBWS",
+        "priceExVat": 8.1,
+        "source": "https://tbws.co.uk/shop/ewm-powershield-tig-glove-black-size-10/",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only, not a NOSMO selling price; delivery and size availability may differ."
+      }
+    },
+    {
+      "model": "Parweld Panther P3832",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "TIG welding",
+      "spec": "EN 12477 · exact type and declaration to confirm",
+      "source": "https://www.ukweldingsupplies.co.uk/product-page/parweld-panther-black-tig-gloves",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "UK Welding Supplies",
+        "priceExVat": 14,
+        "source": "https://www.ukweldingsupplies.co.uk/product-page/parweld-panther-black-tig-gloves",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only, not a NOSMO selling price; delivery and size availability may differ."
+      }
+    },
+    {
+      "model": "Guide 1342",
+      "line": "Professional",
+      "colour": "Black / grey",
+      "use": "TIG welding",
+      "spec": "EN 12477 Type B · EN 388 3X32C",
+      "source": "https://www.klium.com/en/25431-guide-1342-welding-gloves-black-grey-223590848-152578",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed"
     }
   ]
 }
