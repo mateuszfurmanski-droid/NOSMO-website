@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en-GB">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>NOSMO | Work gloves catalogue review</title><style>
+:root{color-scheme:dark;--bg:#151719;--panel:#202326;--line:#3b4145;--ink:#f2f3f3;--muted:#b8bfc2;--lime:#deff22;font:16px system-ui,sans-serif}*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);margin:0}main{max-width:1100px;margin:auto;padding:24px}header{border-bottom:1px solid var(--line);padding-bottom:18px}h1{margin:8px 0;font-size:clamp(28px,5vw,46px)}p{line-height:1.5}a{color:var(--lime)}.muted{color:var(--muted)}.filters{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}label{display:grid;gap:5px;font-size:.85rem}select,input{background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:10px;color:var(--ink);font:inherit;max-width:100%}input:focus,select:focus,a:focus{outline:2px solid var(--lime);outline-offset:3px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}article{background:var(--panel);border:1px solid var(--line);padding:18px;border-radius:8px}article h2{font-size:1.2rem;margin:10px 0}.tier{font-size:.8rem;color:var(--lime);font-weight:bold}.swatches{display:flex;gap:5px}.swatch{width:22px;height:22px;border-radius:50%;border:1px solid #7c8387}footer{margin-top:24px;color:var(--muted)}
+</style></head><body><main><header><a href="./">NOSMO WORK APPAREL</a><h1>Work gloves</h1><p class="muted">Internal catalogue review — not available to order. Prices, supply terms and product imagery await confirmation.</p></header>
+<div class="filters"><label>Search<input id="search" type="search" placeholder="Model or use"></label><label>Quality line<select id="line"><option value="">All lines</option><option>Mandatory</option><option>Professional</option></select></label><label>Colour<select id="colour"><option value="">All colours</option><option>Black</option><option>Grey</option><option>Fluorescent yellow</option></select></label></div><p id="count" role="status"></p><div class="grid" id="grid"></div><footer>Original manufacturer protection claims must be checked against the supplied variant and declaration of conformity. Select PPE for the task-specific risk assessment.</footer></main><script type="module">
+const $=id=>document.getElementById(id);
+const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e};
+try {
+ const response=await fetch('./gloves-catalogue.json');if(!response.ok)throw Error('catalogue');
+ const data=await response.json();
+ function render(){
+ const q=$('search').value.trim().toLowerCase(),line=$('line').value,colour=$('colour').value.toLowerCase();
+ const items=data.products.filter(p=>(!line||p.line===line)&&(!colour||p.colour.toLowerCase().includes(colour))&&[p.model,p.use,p.spec].join(' ').toLowerCase().includes(q));
+ $('count').textContent=items.length+' models under review';$('grid').replaceChildren();
+ for(const p of items){const a=node('article');const sw=node('div','','swatches');sw.setAttribute('aria-label',p.colour);for(const c of ['black','grey','fluorescent yellow'])if(p.colour.toLowerCase().includes(c)){const s=node('span','','swatch');s.style.background={black:'#101010',grey:'#81888c','fluorescent yellow':'#deff22'}[c];s.setAttribute('aria-hidden','true');sw.append(s)}
+ const source=node('a','Supplier specification');source.href=p.source;source.target='_blank';source.rel='noopener noreferrer';
+ a.append(node('span',p.line,'tier'),node('h2',p.model),sw,node('p',p.colour,'muted'),node('p',p.use),node('p',p.spec,'muted'),node('p','Price pending · target margin '+p.marginPercent.min+'–'+p.marginPercent.max+'%','muted'),source);$('grid').append(a)}
+ }
+ for(const id of ['search','line','colour'])$(id).addEventListener(id==='search'?'input':'change',render);render();
+}catch(e){$('count').textContent='Catalogue unavailable. Please try again later.';}
+</script></body></html>
