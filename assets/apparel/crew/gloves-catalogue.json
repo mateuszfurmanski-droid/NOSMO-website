@@ -671,6 +671,708 @@
         10
       ],
       "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed"
+    },
+    {
+      "model": "Mechanix FastFit",
+      "line": "Mandatory",
+      "colour": "Black",
+      "use": "General grip",
+      "spec": "EN 388 2111X; touchscreen synthetic leather",
+      "source": "https://www.mechanix.com/gb-en/gloves/all-work-gloves/MFF-05.html",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 17.99,
+        "priceExVat": 14.99,
+        "source": "https://www.mechanix.com/gb-en/gloves/all-work-gloves/MFF-05.html",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      }
+    },
+    {
+      "model": "Mechanix The Original",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "General mechanical handling",
+      "spec": "Synthetic leather; verify current declaration",
+      "source": "https://www.mechanix.com/gb-en/gloves/collections/the-original/",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 26.99,
+        "priceExVat": 22.49,
+        "source": "https://www.mechanix.com/gb-en/gloves/collections/the-original/",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      }
+    },
+    {
+      "model": "Mechanix M-Pact",
+      "line": "Professional",
+      "colour": "Black / grey",
+      "use": "Impact protection",
+      "spec": "EN 388 2121XP; TPR knuckle protection",
+      "source": "https://www.mechanix.com/gb-en/gloves/all-work-gloves/MPT-58.html?dwvar_MPT-58_color=black-grey",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 37.99,
+        "priceExVat": 31.66,
+        "source": "https://www.mechanix.com/gb-en/gloves/all-work-gloves/MPT-58.html?dwvar_MPT-58_color=black-grey",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      }
+    },
+    {
+      "model": "Mechanix The Original Hi-Viz",
+      "line": "Professional",
+      "colour": "Fluorescent yellow",
+      "use": "General mechanical handling",
+      "spec": "EN 388 2121X; touchscreen",
+      "source": "https://www.mechanix.com/gb-en/gloves/collections/best-sellers/SMG-91.html?dwvar_SMG-91_color=fluorescent-yellow",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 29.99,
+        "priceExVat": 24.99,
+        "source": "https://www.mechanix.com/gb-en/gloves/collections/best-sellers/SMG-91.html?dwvar_SMG-91_color=fluorescent-yellow",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      }
+    },
+    {
+      "model": "Mechanix SpeedKnit Utility Hi-Viz",
+      "line": "Mandatory",
+      "colour": "Fluorescent yellow",
+      "use": "General grip",
+      "spec": "EN 388 4121X; microfoam grip",
+      "source": "https://www.mechanix.com/gb-en/gloves/all-work-gloves/S1DE-91.html?dwvar_S1DE-91_color=fluorescent-yellow",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 3.99,
+        "priceExVat": 3.33,
+        "source": "https://www.mechanix.com/gb-en/gloves/all-work-gloves/S1DE-91.html?dwvar_S1DE-91_color=fluorescent-yellow",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      }
+    },
+    {
+      "model": "Mechanix Hi-Viz M-Pact 2",
+      "line": "Professional",
+      "colour": "Fluorescent yellow",
+      "use": "Impact protection",
+      "spec": "EN 388 2111XP; padded palm",
+      "source": "https://www.mechanix.com/gb-en/gloves/oil-gas/SP2.html?dwvar_SP2_color=fluorescent-yellow",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 47.99,
+        "priceExVat": 39.99,
+        "source": "https://www.mechanix.com/gb-en/gloves/oil-gas/SP2.html?dwvar_SP2_color=fluorescent-yellow",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      }
+    },
+    {
+      "model": "Mechanix Hi-Viz M-Pact D5",
+      "line": "Professional",
+      "colour": "Fluorescent yellow",
+      "use": "Heavy-duty impact and cut protection",
+      "spec": "EN 388 2X43DP",
+      "source": "https://www.mechanix.com/gb-en/gloves/oil-gas/SMP-C91.html?dwvar_SMP-C91_color=fluorescent-yellow",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 43.99,
+        "priceExVat": 36.66,
+        "source": "https://www.mechanix.com/gb-en/gloves/oil-gas/SMP-C91.html?dwvar_SMP-C91_color=fluorescent-yellow",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      }
+    },
+    {
+      "model": "Mechanix Hi-Viz M-Pact",
+      "line": "Professional",
+      "colour": "Fluorescent yellow",
+      "use": "Impact protection",
+      "spec": "EN 388 2121XP",
+      "source": "https://www.mechanix.com/gb-en/gloves/oil-gas/SMP.html?dwvar_SMP_color=fluorescent-yellow",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 38.99,
+        "priceExVat": 32.49,
+        "source": "https://www.mechanix.com/gb-en/gloves/oil-gas/SMP.html?dwvar_SMP_color=fluorescent-yellow",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      }
+    },
+    {
+      "model": "Mechanix Hi-Viz Original F6",
+      "line": "Professional",
+      "colour": "Fluorescent yellow",
+      "use": "Cut protection",
+      "spec": "Listed EN 388 2X43D; verify declaration and model naming",
+      "source": "https://www.mechanix.com/gb-en/gloves/collections/the-original/SMG-C.html?dwvar_SMG-C_color=fluorescent-yellow",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 34.99,
+        "priceExVat": 29.16,
+        "source": "https://www.mechanix.com/gb-en/gloves/collections/the-original/SMG-C.html?dwvar_SMG-C_color=fluorescent-yellow",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      }
+    },
+    {
+      "model": "Mechanix FastFit F6",
+      "line": "Professional",
+      "colour": "Fluorescent yellow",
+      "use": "Cut protection",
+      "spec": "Manufacturer page has conflicting cut ratings; withhold rating until declaration checked",
+      "source": "https://www.mechanix.com/gb-en/gloves/industrial-gloves/SFF-C.html",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed"
+    },
+    {
+      "model": "Mechanix M-Pact Fingerless Covert",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "Fingerless precision work",
+      "spec": "Exposed fingers unprotected; declaration pending",
+      "source": "https://www.mechanix.com/gb-en/gloves/collections/m-pact/",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 29.99,
+        "priceExVat": 24.99,
+        "source": "https://www.mechanix.com/gb-en/gloves/collections/m-pact/",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      }
+    },
+    {
+      "model": "Mechanix Specialty 0.5mm",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Precision handling",
+      "spec": "Thin palm; exact declaration pending",
+      "source": "https://www.decathlon.co.uk/brands/mechanix",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Decathlon marketplace",
+        "priceIncVat": 29.99,
+        "priceExVat": 24.99,
+        "source": "https://www.decathlon.co.uk/brands/mechanix",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      }
+    },
+    {
+      "model": "Mechanix ColdWork FastFit Covert",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "Cold weather",
+      "spec": "Winter glove; exact declaration pending",
+      "source": "https://www.mechanix.com/gb-en/gloves/collections/fastfit/",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 26.99,
+        "priceExVat": 22.49,
+        "source": "https://www.mechanix.com/gb-en/gloves/collections/fastfit/",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      }
+    },
+    {
+      "model": "Mechanix M-Pact 2 Covert",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "Impact protection",
+      "spec": "Impact design; exact declaration pending",
+      "source": "https://www.mechanix.com/gb-en/gloves/collections/m-pact/",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 44.99,
+        "priceExVat": 37.49,
+        "source": "https://www.mechanix.com/gb-en/gloves/collections/m-pact/",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      }
+    },
+    {
+      "model": "ATG MaxiFlex Ultimate 42-874",
+      "line": "Mandatory",
+      "colour": "Grey / black",
+      "use": "Precision handling",
+      "spec": "Nitrile microfoam palm; AD-APT",
+      "source": "https://www.safetygloves.co.uk/maxiflex-atg-gloves.html",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Workwear.co.uk",
+        "priceIncVat": 3.66,
+        "priceExVat": 3.05,
+        "source": "https://www.workwear.co.uk/maxiflex-gloves.html",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      }
+    },
+    {
+      "model": "ATG MaxiFlex Ultimate 42-875",
+      "line": "Mandatory",
+      "colour": "Grey / black",
+      "use": "Precision handling",
+      "spec": "Three-quarter nitrile microfoam coating",
+      "source": "https://www.safetygloves.co.uk/maxiflex-atg-gloves.html",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "SafetyGloves.co.uk",
+        "priceIncVat": 4.92,
+        "priceExVat": 4.1,
+        "source": "https://www.safetygloves.co.uk/maxiflex-atg-gloves.html",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      }
+    },
+    {
+      "model": "ATG MaxiFlex Endurance 42-848",
+      "line": "Mandatory",
+      "colour": "Grey / black",
+      "use": "General grip",
+      "spec": "Dotted palm; exact colour and declaration to confirm",
+      "source": "https://www.safetygloves.co.uk/maxiflex-atg-gloves.html",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Workwear.co.uk",
+        "priceIncVat": 5.06,
+        "priceExVat": 4.22,
+        "source": "https://www.workwear.co.uk/maxiflex-gloves.html",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      }
+    },
+    {
+      "model": "ATG MaxiFlex Elite 42-274",
+      "line": "Mandatory",
+      "colour": "Grey / black",
+      "use": "Precision handling",
+      "spec": "Light palm-coated glove; exact colour and declaration to confirm",
+      "source": "https://www.workwear.co.uk/maxiflex-gloves.html",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Workwear.co.uk",
+        "priceIncVat": 4.62,
+        "priceExVat": 3.85,
+        "source": "https://www.workwear.co.uk/maxiflex-gloves.html",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      }
+    },
+    {
+      "model": "uvex unilite 7700",
+      "line": "Mandatory",
+      "colour": "Grey / black",
+      "use": "Precision handling",
+      "spec": "EN 388 4121X; NBR/PU coating",
+      "source": "https://www.uvex-safety.co.uk/en/products/safety-gloves/uvex-unilite-7700-60585-UK/",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed"
+    },
+    {
+      "model": "uvex phynomic allround",
+      "line": "Mandatory",
+      "colour": "Grey / black",
+      "use": "General grip",
+      "spec": "EN 388 3121X; aqua-polymer foam",
+      "source": "https://www.uvex-safety.co.uk/en/products/safety-gloves/uvex-phynomic-allround-60049-UK/",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed"
+    },
+    {
+      "model": "uvex unidur 6643",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Cut protection",
+      "spec": "EN 388 4344B; NBR coated",
+      "source": "https://www.uvex-safety.co.uk/en/products/safety-gloves/uvex-unidur-6643-60314-UK/",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed"
+    },
+    {
+      "model": "uvex unidur 6659 foam",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Precision cut protection",
+      "spec": "EN 388 4X44C; nitrile foam",
+      "source": "https://www.uvex-safety.co.uk/en/products/safety-gloves/uvex-unidur-6659-foam-60938-UK/",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed"
+    },
+    {
+      "model": "uvex unipur 6634",
+      "line": "Mandatory",
+      "colour": "Grey / black",
+      "use": "General grip",
+      "spec": "EN 388 4131X; NBR coating",
+      "source": "https://www.uvex-safety.co.uk/en/products/safety-gloves/uvex-unipur-6634-60321-UK/",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed"
+    },
+    {
+      "model": "DEWALT Padded Powertool Grip",
+      "line": "Professional",
+      "colour": "Black / grey",
+      "use": "Power tool handling",
+      "spec": "Padded palm; not a certified anti-vibration claim",
+      "source": "https://www.screwfix.com/c/safety-workwear/work-gloves/cat850338?brand=dewalt&producttype=gloves",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Screwfix",
+        "priceIncVat": 16.29,
+        "priceExVat": 13.58,
+        "source": "https://www.screwfix.com/c/safety-workwear/work-gloves/cat850338?brand=dewalt&producttype=gloves",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      }
+    },
+    {
+      "model": "Milwaukee Winter Cut Level 5",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Thermal cut protection",
+      "spec": "UK retailer description; exact EN 388 and EN 511 declaration pending",
+      "source": "https://www.screwfix.com/c/work-gloves/cat850338?brand=milwaukee&parentcolour=black",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Screwfix",
+        "priceIncVat": 15.99,
+        "priceExVat": 13.33,
+        "source": "https://www.screwfix.com/c/work-gloves/cat850338?brand=milwaukee&parentcolour=black",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      }
     }
   ]
 }
