@@ -1,0 +1,174 @@
+{
+  "currency": "GBP",
+  "market": "UK",
+  "status": "draft",
+  "allowedColours": [
+    "Black",
+    "Grey",
+    "Fluorescent yellow"
+  ],
+  "pricing": "Gross margin based on net landed cost including delivery and payment fees; no price until confirmed. Popularity not verified; Mandatory entries are proposed price leaders.",
+  "releaseGate": "Confirm UK dropshipping, resale permission, stock, delivered trade cost, exact variant conformity and image rights. Do not publish or enable ordering until confirmed.",
+  "products": [
+    {
+      "model": "Portwest A340",
+      "line": "Mandatory",
+      "colour": "Fluorescent yellow / black",
+      "use": "General grip",
+      "spec": "Latex foam · EN 388 2121X",
+      "source": "https://www.portwest.com/products/view/A340/YER",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed"
+    },
+    {
+      "model": "Portwest A140",
+      "line": "Mandatory",
+      "colour": "Black",
+      "use": "Cold weather",
+      "spec": "Thermal liner · EN 388 1141X; EN 511 X1X",
+      "source": "https://www.portwest.co.uk/products/view/A140/BKR",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed"
+    },
+    {
+      "model": "Superfit Eco PU SFE2",
+      "line": "Mandatory",
+      "colour": "Black",
+      "use": "Precision handling",
+      "spec": "PU coated · EN 388 3121A · supplier bundle of 12",
+      "source": "https://www.supertouch.com/gloves/superfit-eco-pu-gloves",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed"
+    },
+    {
+      "model": "Supertouch Deflector ND G251",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Cut protection",
+      "spec": "EN 388 4X42D · nitrile palm",
+      "source": "https://www.supertouch.com/gloves/supertouch-deflector-nd",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed"
+    },
+    {
+      "model": "Pawa PG562",
+      "line": "Professional",
+      "colour": "Black / grey",
+      "use": "Precision cut protection",
+      "spec": "EN 388 4X42E · 21 gauge · touchscreen",
+      "source": "https://www.supertouch.com/gloves/pawa-pg562-cut-resistant-nitrile-gloves",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed"
+    },
+    {
+      "model": "Pawa PG540",
+      "line": "Professional",
+      "colour": "Grey",
+      "use": "Thermal cut protection",
+      "spec": "EN 388 2X42D · contact cold rating 2",
+      "source": "https://www.supertouch.com/gloves/pawa-pg540-cut-resistant-thermal-gloves",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed"
+    },
+    {
+      "model": "Portwest A722",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Impact protection",
+      "spec": "EN 388 4X43CP · impact and cut C",
+      "source": "https://www.pps-ppe.com/catalogue/ppe/personal-protection-equipment/hand-protection/A722G8RM/?item_id=725",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed"
+    },
+    {
+      "model": "Pawa PG550",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Heavy-duty cut protection",
+      "spec": "EN 388 4543F · nitrile palm",
+      "source": "https://www.supertouch.com/gloves/pawa-pg550-level-f-cut-resistant-gloves",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed"
+    },
+    {
+      "model": "Pawa PG555",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Heavy-duty cut protection",
+      "spec": "EN 388 4X42F · sandy nitrile · touchscreen",
+      "source": "https://www.supertouch.com/gloves/pawa-pg555-level-f-cut-resistant-gloves",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed"
+    },
+    {
+      "model": "Pawa PG251",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "Water-resistant cut protection",
+      "spec": "Water-resistant; exact protection rating to confirm",
+      "source": "https://www.supertouch.com/products/pawa-winter-gloves-collection",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed"
+    }
+  ]
+}
