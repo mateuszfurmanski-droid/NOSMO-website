@@ -1,0 +1,44 @@
+# NOSMO Growth & Marketing — working queue
+
+Updated: 2026-12-07. Budget: GBP 0 unless separately authorised. This is a shared working branch, not a release. Public repository: no credentials, customer data, private correspondence or confidential material.
+
+## Operating rules
+- Prioritise UK construction crews and a first legitimate apparel sale; then expand NOSMO software discovery.
+- Read this queue and latest commits before picking one task. Claim the task with owner, UTC timestamp, scope and separate feature branch; avoid overlapping files. Record evidence, test status, blocker and next action. If blocked, mark BLOCKED and pick the next READY task.
+- Preserve main, PR #52 and its prices; no merge, deployment, DNS change, paid advertising or unverified product activation without approval. Keep private previews out of sitemap; robots.txt is not access control.
+- Publish only verified availability, price, delivery, branding rights and applicable safety certification. Never advertise a quote-only or draft SKU as purchasable. No spam, fake reviews, bought backlinks or scraped contact lists.
+- Role proposals: GPT = technical SEO and web changes; Claude = commercial research, fulfilment and competition; Muse = approved creative assets; Dot = coordination and verification. External agents must read/accept tasks themselves; no claim they have been notified.
+- Daily review: select one highest priority unblocked task, make a tangible draft or isolated patch, verify, record handoff. Weekly: compare impressions, clicks, CTR, indexed public URLs, qualified enquiries and confirmed sales. Unknown values remain unknown, not zero.
+
+## Queue
+| ID | Priority | Owner proposal | Status | Deliverable / acceptance |
+|---|---|---|---|---|
+| SEO-01 | P0 | GPT | REVIEW | Add self-canonical and og:url to public shop and Crew Packs; sitemap 17 unique public URLs. Static check passed; live deployment and crawl not tested. |
+| SEO-02 | P0 | GPT | READY | Check HTTP/HTTPS and www/non-www for both domains, root and shop paths. Record actual status and Location headers; propose single-hop HTTPS path-preserving redirects. No DNS edits. |
+| SEO-03 | P0 | Dot/GPT | BLOCKED | Obtain Search Console URL inspection/Pages data for both properties and shop; verify indexing, canonical selected by Google and sitemap submission after approved release. |
+| SALES-01 | P0 | Claude | READY | Verify sellable UK SKUs, landed costs, returns, direct dispatch and branding/certification evidence; separate confirmed and draft. |
+| SEO-04 | P1 | GPT | READY | Map UK buyer intent: personalised workwear UK, branded workwear for construction crews, joiner work trousers, safety footwear, crew workwear packs. Validate demand and competition; create distinct useful landing-page drafts, no doorway pages. |
+| SEO-05 | P1 | GPT | READY | Audit mobile speed, titles, H1, alt text, navigation, crawlable product links and structured data; do not invent Offer/price/availability. |
+| FREE-01 | P1 | GPT/Claude | READY | Google Merchant Center free listings UK: audit actual checkout, returns, shipping, accurate SKU/price/stock and unique landing pages. Only eligible purchasable offers; no account changes or feed submission without review. |
+| FREE-02 | P1 | Dot | READY | Set up read-only checklist for Bing Webmaster Tools and Google Search Console; verify ownership and submit approved sitemap only after permission. |
+| SOCIAL-01 | P1 | Muse | READY | Draft three English organic posts + reusable vertical and square designs for LinkedIn, Instagram and relevant permitted UK trade groups; use approved product images and truthful CTA. No posting without approval. |
+| SOCIAL-02 | P2 | Claude | READY | Identify relevant free UK trade directories, partners and associations; verify listing terms and eligibility. Draft useful outreach, no mass messaging. |
+| GBP-01 | P2 | Dot | READY | Check Business Profile eligibility for real in-person customer contact; online-only shop does not qualify on its own. No fictitious locations. |
+| KPI-01 | P1 | Dot | READY | Establish weekly baseline of public page status, Search Console clicks/impressions, enquiries and sales; define UTM convention and privacy-safe measurement. |
+
+## First content drafts (English, review only)
+- LinkedIn: "Outfit your crew with NOSMO Work Apparel. Explore work trousers, printed workwear and selected safety footwear, or request a crew-pack quote for your team. UK enquiries welcome." Link: https://nosmotechnology.co.uk/assets/apparel/crew/
+- Crew packs: "Planning workwear for a team of five or ten? Tell us your sizes and branding requirements. Request a tailored quote; final availability and prices are confirmed before ordering." Link: https://nosmotechnology.co.uk/assets/apparel/crew/crew-packs.html
+- Search snippet proposal: "Explore NOSMO Work Apparel for UK trades: workwear, work trousers and selected safety footwear. Request a personalised crew-pack quote." Review only; no claim of certification or stock.
+
+## Measurement
+Record week ending | indexed public pages | clicks | impressions | CTR | qualified enquiries | confirmed sales | changes | blockers. Baseline not yet available. Use utm_source, utm_medium and utm_campaign for approved links; no personal data in URL.
+
+## References
+- https://developers.google.com/search/docs/crawling-indexing/301-redirects
+- https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls
+- https://support.google.com/merchants/answer/13889434?hl=en-GB
+- https://support.google.com/business/answer/13763036?hl=en-GB
+
+## Handoff format
+Task ID / owner / status / branch & commit / files / verification evidence / blocker / next action. Keep commercial-sensitive details outside this public repo.
