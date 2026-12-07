@@ -123,11 +123,13 @@ body:has(#pattern-guide[open]){overflow:hidden}
 .photo-purchase{display:flex;flex:none;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px calc(8px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--panel)}.photo-purchase .unit-estimate{margin:0;font-size:.94rem}.photo-purchase .partner-buy{display:grid;place-items:center;min-height:44px;margin:0;padding:8px 12px;font-size:.94rem}
 .footwear-filters{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}.footwear-filters label{display:grid;gap:3px;font-size:.78rem;color:var(--mute)}.footwear-filters select{font:inherit;padding:.45rem .65rem;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:4px}.footwear-collection{margin:1rem 0}.footwear-collection h4{color:var(--ink);font-size:1rem;margin:0 0 .45rem}
 .tee-comparison{margin:clamp(24px,5vw,60px) 0}.tee-comparison h2{margin:0 0 10px}.tee-comparison>p{margin:10px 0;color:var(--mute);line-height:1.5}.tee-compare-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tee-compare-grid article{display:flex;flex-direction:column;min-width:0;gap:12px;padding:clamp(14px,2vw,24px);background:var(--panel);border:1px solid var(--line)}.tee-compare-grid h3{font-size:1.15rem;line-height:1.2}.tee-compare-grid dl{display:grid;gap:7px;margin:0 0 3px}.tee-compare-grid dl div{display:grid;grid-template-columns:5.4rem minmax(0,1fr);gap:8px}.tee-compare-grid dt{color:var(--mute)}.tee-compare-grid dd{margin:0}.tee-compare-grid a{display:inline-flex;align-items:center;min-height:44px;margin-top:auto;color:var(--lime);text-underline-offset:.22em}.tee-compare-price{font-weight:750;color:var(--lime)}@media(max-width:780px){.tee-compare-grid{grid-template-columns:1fr}}
+
+#trade-browser,#glove-range{padding:12px 4px;margin:12px 0}.trade-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.trade-tabs button{min-height:44px}.trade-tabs [aria-pressed=true]{background:var(--lime);color:var(--on-lime)}.trade-grid,.glove-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:8px}.trade-card,.glove-card{background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:12px;min-width:0}.trade-card h4,.glove-card h4{margin:0 0 8px}.trade-card ul{padding-left:18px;margin:8px 0}.trade-card li{margin:6px 0}.trade-card a,.glove-card a{color:var(--lime);overflow-wrap:anywhere}.glove-card p{margin:6px 0;line-height:1.4}.glove-filters{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.glove-filters label{display:grid;gap:4px}.glove-filters select{min-height:44px;background:var(--input);color:var(--ink);border:1px solid var(--line);padding:5px}.glove-status{font-size:.8rem;color:var(--mute)}.glove-card .ghost{cursor:default;opacity:.7}.trade-card .ghost{display:inline-block}.shop-nav .shop-quick-nav{flex-wrap:wrap}
 </style><link rel="stylesheet" href="./product-gallery.css?rev=lines1"><link rel="stylesheet" href="./storefront.css?rev=lines1"></head><body><main>
 <h1 class="sr-only">NOSMO Work Apparel</h1>
 <section id="selection" aria-labelledby="choose">
 <h2 id="choose" class="sr-only" tabindex="-1">Garment gallery</h2>
-<header class="shop-nav"><button type="button" class="shop-brand" data-range="Home" aria-pressed="true" aria-label="NOSMO Work Apparel home"><img class="brand-emblem" src="./brand/nosmo-emblem.svg" alt=""><span class="brand-type"><img class="brand-wordmark" src="./brand/nosmo-wordmark.svg" alt="NOSMO"><span>WORK APPAREL</span></span></button><nav class="shop-quick-nav" aria-label="Shop categories"><button type="button" data-shop-jump="Clothing">Clothing</button><button type="button" data-shop-jump="Work trousers">Trousers</button><button type="button" data-shop-jump="Footwear">Footwear</button></nav><div class="shop-actions"><a class="shop-cart" href="https://nosmo-technology-limited-shop.fourthwall.com/en-gbp/cart">Cart</a><details class="browse-menu" id="browse-menu"><summary aria-label="Browse quality lines and categories"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menu</span></summary><div class="shop-menu-panel"><nav class="range-switch" aria-label="Browse quality lines and categories"><button type="button" data-range="Mandatory" aria-pressed="false">Mandatory</button><button type="button" data-range="Professional" aria-pressed="false">Professional</button><button type="button" data-range="Quantum" aria-pressed="false">Quantum</button><button type="button" id="browse-clothing" data-range="All" aria-pressed="false">All</button><button type="button" data-range="Clothing" aria-pressed="false">Clothing</button><button type="button" data-range="Crew workwear" aria-pressed="false">Crew workwear</button><button type="button" data-range="T-shirts" aria-pressed="false">T-shirts</button><button type="button" data-range="Polos" aria-pressed="false">Polos</button><button type="button" data-range="Long sleeves" aria-pressed="false">Long sleeves</button><button type="button" data-range="Hoodies" aria-pressed="false">Hoodies</button><button type="button" id="browse-sweatshirts" data-range="Sweatshirts" aria-pressed="false">Sweatshirts</button><button type="button" id="browse-trousers" data-range="Work trousers" aria-pressed="false">Trousers</button><button type="button" data-range="Jackets" aria-pressed="false">Jackets</button><button type="button" data-range="Vests" aria-pressed="false">Vests</button><button type="button" data-range="Footwear" aria-pressed="false">Shoes &amp; boots</button><button type="button" data-range="PPE" aria-pressed="false">PPE &amp; accessories</button><button type="button" data-range="Hi-vis" aria-pressed="false">Hi-Vis</button></nav><a class="design-menu-link" href="./designer/" hidden>Design your own <span aria-hidden="true">↗</span></a><button type="button" id="open-guide" hidden aria-haspopup="dialog" aria-controls="pattern-guide">View the NOSMO pattern guide</button></div></details></div></header>
+<header class="shop-nav"><button type="button" class="shop-brand" data-range="Home" aria-pressed="true" aria-label="NOSMO Work Apparel home"><img class="brand-emblem" src="./brand/nosmo-emblem.svg" alt=""><span class="brand-type"><img class="brand-wordmark" src="./brand/nosmo-wordmark.svg" alt="NOSMO"><span>WORK APPAREL</span></span></button><nav class="shop-quick-nav" aria-label="Shop categories"><button type="button" data-shop-jump="Clothing">Clothing</button><button type="button" data-shop-jump="Work trousers">Trousers</button><button type="button" data-shop-jump="Footwear">Footwear</button><button type="button" data-shop-jump="Trades">Trades</button></nav><div class="shop-actions"><a class="shop-cart" href="https://nosmo-technology-limited-shop.fourthwall.com/en-gbp/cart">Cart</a><details class="browse-menu" id="browse-menu"><summary aria-label="Browse quality lines and categories"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menu</span></summary><div class="shop-menu-panel"><nav class="range-switch" aria-label="Browse quality lines and categories"><button type="button" data-range="Mandatory" aria-pressed="false">Mandatory</button><button type="button" data-range="Professional" aria-pressed="false">Professional</button><button type="button" data-range="Quantum" aria-pressed="false">Quantum</button><button type="button" id="browse-clothing" data-range="All" aria-pressed="false">All</button><button type="button" data-range="Clothing" aria-pressed="false">Clothing</button><button type="button" data-range="Crew workwear" aria-pressed="false">Crew workwear</button><button type="button" data-range="T-shirts" aria-pressed="false">T-shirts</button><button type="button" data-range="Polos" aria-pressed="false">Polos</button><button type="button" data-range="Long sleeves" aria-pressed="false">Long sleeves</button><button type="button" data-range="Hoodies" aria-pressed="false">Hoodies</button><button type="button" id="browse-sweatshirts" data-range="Sweatshirts" aria-pressed="false">Sweatshirts</button><button type="button" id="browse-trousers" data-range="Work trousers" aria-pressed="false">Trousers</button><button type="button" data-range="Jackets" aria-pressed="false">Jackets</button><button type="button" data-range="Vests" aria-pressed="false">Vests</button><button type="button" data-range="Footwear" aria-pressed="false">Shoes &amp; boots</button><button type="button" data-range="Trades" aria-pressed="false">Trades</button><button type="button" data-range="Gloves" aria-pressed="false">Gloves</button><button type="button" data-range="PPE" aria-pressed="false">PPE &amp; accessories</button><button type="button" data-range="Hi-vis" aria-pressed="false">Hi-Vis</button></nav><a class="design-menu-link" href="./designer/" hidden>Design your own <span aria-hidden="true">↗</span></a><button type="button" id="open-guide" hidden aria-haspopup="dialog" aria-controls="pattern-guide">View the NOSMO pattern guide</button></div></details></div></header>
 <section id="shop-home" hidden aria-labelledby="shop-home-title">
  <div class="shop-hero">
   <img src="./photos/mandatory-09-carbon-flow/campaign.webp" alt="" fetchpriority="high" decoding="async">
@@ -216,7 +218,7 @@ body:has(#pattern-guide[open]){overflow:hidden}
  <div class="home-categories" id="home-categories"></div>
 
 </section>
-<section id="supplier-preview" hidden aria-labelledby="supplier-preview-title"><h3 id="supplier-preview-title">Safety footwear</h3><p class="estimate-note">Stock enquiries only. Prices shown are UK retail guides. NOSMO confirms the price, availability and UK delivery for your size before accepting an order.</p>
+<section id="trade-browser" hidden aria-labelledby="trade-title"><h2 id="trade-title">Trades</h2><p class="estimate-note">Browse the catalogue by occupation. These are browsing suggestions, not PPE suitability approvals; select protection against the task risk assessment.</p><div class="trade-tabs" id="trade-tabs" role="group" aria-label="Select trade"></div><div id="trade-results" class="trade-grid"></div></section><section id="glove-range" hidden aria-labelledby="glove-title"><h2 id="glove-title">Work gloves</h2><p class="estimate-note">Development catalogue — no orders or payments. Manufacturer ratings are reference data; stock, exact UK declaration, direct fulfilment and final delivered prices are pending. Fluorescent colours do not imply EN ISO 20471 certification. Not electrical insulating gloves.</p><div class="glove-filters"><label>Colour<select id="glove-colour"><option value="">All colours</option><option>Black</option><option>Grey</option><option>Fluorescent yellow</option></select></label><label>Protection<select id="glove-protection"><option value="">All types</option><option>General handling</option><option>Cut resistance</option><option>Cold</option><option>Mechanical</option></select></label></div><p id="glove-count" role="status"></p><div id="glove-items" class="glove-grid"></div><p class="estimate-note">Supplier retail reference prices include VAT, exclude carriage, and are not NOSMO selling prices. No branding or modifications are proposed.</p></section><section id="supplier-preview" hidden aria-labelledby="supplier-preview-title"><h3 id="supplier-preview-title">Safety footwear</h3><p class="estimate-note">Stock enquiries only. Prices shown are UK retail guides. NOSMO confirms the price, availability and UK delivery for your size before accepting an order.</p>
 <div class="footwear-filters">
 <label class="footwear-search-field">Search by brand or model
  <input id="footwear-search" type="search" placeholder="e.g. Puma or RF4500" autocomplete="off" maxlength="70">
@@ -1034,7 +1036,7 @@ const supplierPreview=[
  {group:'Jackets',hi:true,name:'Portwest UH440 Rain Traffic Jacket',spec:'Waterproof hi-vis outerwear · check UK conformity for selected variant',url:'https://portwest.co.uk/products/view/UH440/YER'},
  {group:'Vests',hi:true,name:'Portwest C470 Band and Brace Vest',spec:'EN ISO 20471 Class 2',url:'https://portwest.co.uk/products/view/C470'},
  {group:'Trainers',hi:false,name:'Apache MOTION',"footwearCollection":"Mandatory",spec:'Safety trainer · Sterling Safetywear',url:'https://www.sterlingsafetywear.co.uk/products/apache/trainers-shoes'},
- {group:'Gloves',hi:false,name:'Work gloves',spec:'Supertouch distributor range · model-specific protection to be verified',url:'https://www.supertouch.com/'},
+ {group:'Gloves',hi:false,status:'hidden',name:'Work gloves',spec:'Supertouch distributor range · model-specific protection to be verified',url:'https://www.supertouch.com/'},
  {group:'Head protection',hi:false,name:'Safety helmets',spec:'Wholesale PPE range · Stax',url:'https://www.staxtradecentres.co.uk/categories/tools/workwear'},
  {group:'Eye protection',hi:false,name:'Safety glasses',spec:'Wholesale PPE range · Stax',url:'https://www.staxtradecentres.co.uk/categories/tools/workwear'},
  {group:'Hearing protection',hi:false,name:'Hearing protectors',spec:'Wholesale PPE range · Stax',url:'https://www.staxtradecentres.co.uk/categories/tools/workwear'},
@@ -1250,10 +1252,15 @@ function renderClothing(name) {
 function filter(name) {
  group = name;
  const trousers = name === 'Work trousers', hi = name === 'Hi-vis', home = name === 'Home';
+ const trades = name === 'Trades', gloves = ['Gloves','PPE','All'].includes(name);
+ $('trade-browser').hidden = !trades;
+ $('glove-range').hidden = !gloves;
+ if(trades) renderTrades();
+ if(gloves) renderGloves();
  $('shop-home').hidden = !home;
  $('home-browse').hidden = !home;
  $('outfit-range').hidden = true;
- $('verification-status').hidden = home || trousers || ['Footwear','Trainers','Shoes','Boots'].includes(name);
+ $('verification-status').hidden = home || trousers || trades || gloves || ['Footwear','Trainers','Shoes','Boots'].includes(name);
  const footwearRange = name === 'Footwear' || footwearTypes.includes(name);
  const collectionRange = qualityLines.includes(name);
  if (collectionRange) shopLine.value = name;
@@ -1261,7 +1268,7 @@ function filter(name) {
  const showStock = !(shopSize.value || shopFit.value || shopPattern.value);
  const showFootwear = footwearRange || (showStock && (collectionRange || name === 'All'));
  $('trouser-range').hidden = !(trousers || hi || (name === 'All' && showStock && !shopLine.value));
- $('verification-empty').hidden = hasClothing || trousers || hi || showFootwear || !catalogueFilters.hidden;
+ $('verification-empty').hidden = trades || gloves || hasClothing || trousers || hi || showFootwear || !catalogueFilters.hidden;
  $('verification-empty').textContent = 'This range is currently under verification.';
  for (const button of document.querySelectorAll('[data-range]')) {
    button.setAttribute('aria-pressed',String(button.dataset.range === name));
@@ -1422,7 +1429,7 @@ function chooseRange(trousers) {
 }
 $('browse-trousers').onclick = () => chooseRange(true);
 $('browse-clothing').onclick = () => chooseRange(false);
-const rangeKeys={'Mandatory':'mandatory','Professional':'professional','Quantum':'quantum','All':'all','Clothing':'clothing','Crew workwear':'crew-workwear','Home':'home','Outfits':'outfits','T-shirts':'t-shirts','Polos':'polos','Long sleeves':'long-sleeves','Hoodies':'hoodies','Sweatshirts':'sweatshirts','Jackets':'jackets','Vests':'vests','Footwear':'footwear','PPE':'ppe','Boots':'boots','Trainers':'trainers','Shoes':'shoes','Hi-vis':'hi-vis'};
+const rangeKeys={'Mandatory':'mandatory','Professional':'professional','Quantum':'quantum','All':'all','Clothing':'clothing','Crew workwear':'crew-workwear','Home':'home','Outfits':'outfits','T-shirts':'t-shirts','Polos':'polos','Long sleeves':'long-sleeves','Hoodies':'hoodies','Sweatshirts':'sweatshirts','Jackets':'jackets','Vests':'vests','Footwear':'footwear','PPE':'ppe','Boots':'boots','Trainers':'trainers','Shoes':'shoes','Hi-vis':'hi-vis','Trades':'trades','Gloves':'gloves'};
 function navigateRange(name) {
  for (const field of [shopLine,shopSize,shopFit,shopPattern]) field.value = '';
  filter(name);
@@ -1458,7 +1465,7 @@ const packs=[
  {name:'Professional Winter Pack',ids:['portwest-pw370'],trouser:'T501',tone:'yellow',extras:['Portwest UH440 Rain Traffic Jacket','Puma Iconic Low'],description:'PW3 zip sweatshirt · PW3 hi-vis trousers · UH440 rain jacket and Puma Iconic Low on request.'}
 ];
 function jumpTo(name){const b=[...document.querySelectorAll('[data-range]')].find(x=>x.dataset.range===name);b?.click();}
-const homeTiles=[['T-shirts','worksuit-heavy-tee-black'],['Hoodies','nosmo-system-hoodie-black'],['Long sleeves','nosmo-long-sleeve-black'],['Work trousers',null],['Footwear',null]];
+const homeTiles=[['T-shirts','worksuit-heavy-tee-black'],['Hoodies','nosmo-system-hoodie-black'],['Long sleeves','nosmo-long-sleeve-black'],['Work trousers',null],['Footwear',null],['Gloves',null],['Trades',null]];
 for(const [name,id] of homeTiles){const b=el('button','home-tile');b.type='button';b.dataset.category=name;const model=models.find(m=>m.id===id);if(model||name==='Work trousers'||name==='Footwear'){const img=el('img');img.src=model?new URL(model.image,galleryMediaURL).href:name==='Footwear'?supplierImages['Puma Iconic Low'][0]:'./joiner-trousers.webp';img.alt='';img.loading='lazy';b.append(img);}b.append(el('strong','',name==='Footwear'?'Shoes & boots':name==='PPE'?'PPE & accessories':name));b.onclick=()=>jumpTo(name);$('home-categories').append(b);}
 for(const pack of []){ // Saved pack data is retained; public release is pending.
  const card=el('article','outfit-card'),pair=el('div','outfit-pair');
@@ -1490,11 +1497,74 @@ for(const button of document.querySelectorAll('[data-design]'))button.onclick=()
 $('design-close').onclick=()=>studyDialog.close();
 $('design-request').onclick=()=>{const d=currentStudy;if(!d||!cards.has(d.model))return;const notes=$('request').elements.notes;const line='DESIGN CONCEPT REQUEST: '+d.name+' ('+d.slug+'). Please quote this design on the selected base garment, including original compact QR and approved artwork. Displayed base garment estimate is not the final design price.';if(!notes.value.includes(line)){if(notes.value.length+line.length+1>2500){$('design-status').textContent='Please shorten your existing request notes before adding another concept.';return;}notes.value+=(notes.value?'\n':'')+line;}studyDialog.close();jumpTo(d.group);if(!selected.has(d.model))activate(d.model,true);cards.get(d.model).trigger.click();};
 function showDesignStudies(name){const section=$('design-studies');const visible=['Home','All','Quantum','Professional',...designStudies.map(d=>d.group)].includes(name);section.hidden=!visible;for(const button of section.querySelectorAll('[data-design]')){const d=designStudies.find(x=>x.slug===button.dataset.design);button.hidden=!['Home','All','Quantum','Professional'].includes(name)&&d.group!==name;}}
+
+ // Reference catalogue, checked 7 December 2026. Deliberately no checkout path or NOSMO price.
+ // Supplier's 1 Dec correspondence covers direct fulfilment for garments, not these exact glove SKUs.
+ const gloveCatalogue = Object.freeze([
+ {code:'A120',name:'Grip 13 PU Palm',colours:['Black','Grey'],type:'General handling',rating:'3131X',extra:'',price:71,net:59,slug:'portwest-grip-13-pu-palm-glove',manufacturer:'A120/BKR',use:'Light assembly, dry precision handling'},
+ {code:'A320',name:'Grip 13 Nitrile Foam',colours:['Black'],type:'General handling',rating:'2121X',extra:'',price:96,net:80,slug:'portwest-grip-13-nitrile-foam-glove',manufacturer:'A320/BKR',use:'Precision handling and grip'},
+ {code:'A340',name:'Grip 13 Latex Foam Hi-Vis',colours:['Fluorescent yellow'],type:'General handling',rating:'2121X',extra:'Contains natural rubber latex',price:173,net:144,slug:'portwest-grip-13-latex-foam-hi-vis-glove',manufacturer:'A340/YER',use:'Wet or dry grip; high-visibility liner'},
+ {code:'A350',name:'Grip 15 Premium Nitrile Sandy',colours:['Black','Grey'],type:'General handling',rating:'4131X',extra:'',price:277,net:231,slug:null,manufacturer:'A350/BKR',use:'Handling with increased abrasion resistance'},
+ {code:'A622',name:'Cut C13 PU',colours:['Grey'],type:'Cut resistance',rating:'4X43C',extra:'EN 407:2020 X1XXXX',price:422,net:352,slug:'portwest-cut-c13-pu-glove',manufacturer:'A622/G7R',use:'Cut level C; handling sharp materials subject to assessment'},
+ {code:'A625',name:'Cut D13 PU Viz-Tex',colours:['Fluorescent yellow','Black'],type:'Cut resistance',rating:'4X42D',extra:'EN 407:2020 X1XXXX',price:488,net:407,slug:'portwest-cut-d13-pu-viz-tex-glove',manufacturer:'A625/Y8R',use:'Cut level D; high-visibility liner'},
+ {code:'A146',name:'Cold 15 Nitrile Sandy 3/4 Dipped',colours:['Black','Fluorescent yellow'],type:'Cold',rating:'4242X',extra:'EN 511:2006 X2X; EN 407:2020 X2XXXX',price:533,net:444,slug:null,manufacturer:'A146/BKR',use:'Cold handling; check exact colour and size'},
+ {code:'A700',name:'Mechanic 80',colours:['Black'],type:'Mechanical',rating:'1111X',extra:'',price:666,net:555,slug:'portwest-mechanic-80-glove',manufacturer:'A700/BKR',use:'General mechanical handling; low rated mechanical protection'}
+ ].map(g=>Object.freeze({...g,status:'under-verification',directDelivery:'pending',orderEnabled:false})));
+ const gloveSource='https://www.myworkwear.co.uk/ppe-and-safety-equipment/ppe-gloves';
+ function referenceLink(href,label){const a=el('a','',label);a.href=href;return a;}
+ function renderGloves(){
+  const colour=$('glove-colour').value, type=$('glove-protection').value;
+  const list=gloveCatalogue.filter(g=>(!colour||g.colours.includes(colour))&&(!type||g.type===type));
+  const root=$('glove-items');root.replaceChildren();
+  for(const g of list){
+   const card=el('article','glove-card');
+   card.append(el('h4','','Portwest '+g.code+' · '+g.name),el('p','',g.colours.join(' / ')),el('p','','EN 388:2016+A1:2018 '+g.rating),el('p','','EN ISO 21420:2020'+(g.extra?' · '+g.extra:'')),el('p','',g.use),el('p','','Supplier guide '+money(g.price)+' incl. VAT / '+money(g.net)+' excl. VAT, plus delivery'),el('p','glove-status','Under verification — direct delivery, stock and conformity documents pending.'));
+   const refs=el('p','');refs.append(referenceLink('https://www.portwest.com/products/view/'+g.manufacturer,'Manufacturer specification'),' · ',referenceLink(g.slug?'https://www.myworkwear.co.uk/'+g.slug:gloveSource,'Supplier reference'));card.append(refs);
+   const locked=el('button','ghost','Not available to order');locked.type='button';locked.disabled=true;card.append(locked);root.append(card);
+  }
+  $('glove-count').textContent=list.length+' models · reference catalogue only';
+ }
+ const tradeProfiles={
+ 'All trades':{trousers:()=>true,gloves:()=>true},
+ 'Joiners & carpenters':{trousers:t=>/holster|jogger|stretch/i.test(t.purpose+' '+t.name),gloves:g=>['A120','A320','A350','A622','A625'].includes(g.code)},
+ 'Shopfitters':{trousers:t=>/holster|jogger|cargo/i.test(t.purpose),gloves:g=>['A120','A320','A622','A625'].includes(g.code)},
+ 'Electricians':{trousers:t=>/holster|cargo|jogger/i.test(t.purpose),gloves:g=>['A120','A320','A622'].includes(g.code)},
+ 'Plumbers & HVAC':{trousers:t=>/holster|cargo|stretch/i.test(t.purpose+' '+t.name),gloves:g=>['A320','A350','A622','A625'].includes(g.code)},
+ 'Bricklayers & general construction':{trousers:t=>/holster|hi-vis|cargo/i.test(t.purpose),gloves:g=>['A340','A350','A622','A625','A146'].includes(g.code)},
+ 'Groundworkers & highways':{trousers:t=>/hi-vis|holster/i.test(t.purpose),gloves:g=>['A340','A350','A625','A146'].includes(g.code)},
+ 'Painters & decorators':{trousers:t=>/paint|cargo/i.test(t.purpose),gloves:g=>['A120','A320'].includes(g.code)},
+ 'Mechanics & engineers':{trousers:t=>/holster|cargo|jogger/i.test(t.purpose),gloves:g=>['A320','A350','A622','A700'].includes(g.code)},
+ 'Warehouse & logistics':{trousers:t=>/cargo|jogger|hi-vis/i.test(t.purpose),gloves:g=>['A120','A320','A340','A350','A146'].includes(g.code)},
+ 'Maintenance & facilities':{trousers:t=>/cargo|holster|jogger/i.test(t.purpose),gloves:g=>['A120','A320','A350','A622','A700'].includes(g.code)},
+ 'Roofers & outdoor trades':{trousers:t=>/holster|hi-vis|stretch/i.test(t.purpose+' '+t.name),gloves:g=>['A340','A350','A625','A146'].includes(g.code)}
+ };
+ let activeTrade='All trades';
+ function tradeLink(label,params){return referenceLink('?'+new URLSearchParams(params).toString(),label);}
+ function tradeSection(title,links){
+  const box=el('section','trade-card');box.append(el('h4','',title));
+  const ul=el('ul','');for(const link of links){const li=el('li','');li.append(link);ul.append(li);}box.append(ul);return box;
+ }
+ function renderTrades(){
+  const profile=tradeProfiles[activeTrade],tabs=$('trade-tabs'),root=$('trade-results');tabs.replaceChildren();root.replaceChildren();
+  for(const trade of Object.keys(tradeProfiles)){const b=el('button','ghost',trade);b.type='button';b.setAttribute('aria-pressed',String(activeTrade===trade));b.onclick=()=>{activeTrade=trade;renderTrades();[...tabs.children].find(x=>x.textContent===trade)?.focus();};tabs.append(b);}
+  const clothing=[...new Map([...models,...directOrders.map(x=>x.product)].filter(isPublic).map(m=>[m.id,m])).values()];
+  const clothes=clothing.map(m=>cards.has(m.id)?tradeLink(m.name,{collection:'all',model:m.id}):tradeLink(m.name,{collection:rangeKeys[m.group]||'clothing'}));
+  root.append(tradeSection('Clothing · all quality lines',clothes.concat(tradeLink('Browse all clothing',{collection:'clothing'}))));
+  root.append(tradeSection('Crew workwear & packs',[...Array.from(crewCatalogue.entries()).filter(([,entry])=>isPublic(entry.product)).map(([id,entry])=>tradeLink(entry.product.title,{collection:'crew-workwear',model:id})),referenceLink('./crew-packs.html','Crew packs — existing prices and terms')]));
+  root.append(tradeSection('Work trousers',trouserStyles.filter(t=>isPublic(t)&&profile.trousers(t)).map(t=>tradeLink(t.brand+' '+t.name,{collection:'trousers',trouser:t.key})).concat(tradeLink('All work trousers',{collection:'trousers'}))));
+  root.append(tradeSection('Safety footwear',footwearProducts.filter(isPublic).map(t=>referenceLink(footwearURL(t).href,t.name)).concat(tradeLink('All shoes & boots',{collection:'footwear'}))));
+  root.append(tradeSection('Gloves — reference only',gloveCatalogue.filter(profile.gloves).map(g=>tradeLink('Portwest '+g.code+' · '+g.name,{collection:'gloves',glove:g.code})).concat(tradeLink('All gloves',{collection:'gloves'}))));
+  root.append(tradeSection('Hi-vis & other PPE', [tradeLink('Hi-vis workwear',{collection:'hi-vis'}),tradeLink('PPE & accessories',{collection:'ppe'}),el('span','','Head, eye, hearing and knee protection — supplier ranges under verification.')]));
+ }
+ $('glove-colour').onchange=renderGloves;
+ $('glove-protection').onchange=renderGloves;
+
 const query = new URLSearchParams(location.search);
 const linkedFootwear = footwearProducts.find(item => footwearSlug(item) === query.get('model'));
 const linkedCrewProduct = crewCatalogue.get(query.get('model'));
 const initialRange = query.get('collection') === 'trousers' ? (query.get('trouser') === 'T501' ? 'Hi-vis' : 'Work trousers') : Object.keys(rangeKeys).find(key => rangeKeys[key] === query.get('collection'));
 filter(linkedCrewProduct ? 'Crew workwear' : linkedFootwear?.footwearCollection || initialRange || (query.has('model') ? 'All' : 'Home'));
+if(initialRange==='Gloves'&&query.has('glove')){const g=gloveCatalogue.find(x=>x.code===query.get('glove'));if(g){$('glove-protection').value=g.type;renderGloves();const card=[...$('glove-items').children].find(x=>x.querySelector('h4').textContent.startsWith('Portwest '+g.code+' ·'));if(card){card.tabIndex=-1;requestAnimationFrame(()=>{card.scrollIntoView({block:'center'});card.focus({preventScroll:true});});}}}
 if (initialRange === 'Outfits') {
  const note = $('verification-empty');
  const crewLink = el('a', '', 'Build a crew quote');
