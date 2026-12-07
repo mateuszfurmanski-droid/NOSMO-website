@@ -1,0 +1,21 @@
+# NOSMO — manual single-item fulfilment pilot (draft)
+This isolated prototype is deliberately unlinked from the storefront and cannot accept payments or send orders. No live offer is enabled. No supplier quote, personal data, confidential correspondence or real order record belongs in this public repository.
+
+## Manual procedure
+1. Customer asks for one unit: SKU, exact colour, size, approved decoration and UK postcode, contact email. Use a private register; initial enquiry is non-binding, no money collected.
+2. Operator allocates a unique NOSMO reference and checks supplier stock for the exact variant at enquiry and immediately before placing an order. Record date, expiry, availability, fully itemised repeat-unit costs, tax, delivery, lead time, white-label and tracking. No substitutions without customer acceptance.
+3. Obtain approved proof and compliance documentation for that exact size/colour/artwork/method/location; confirm image rights and commercial terms. Preserve factory tapes, seams, fabric and labels. Supplier guidance is not independent retesting. Record supplier source in private register. Missing, ambiguous or expired evidence blocks release. Smaller sizes may have a different EN ISO 20471 class.
+4. After authorised launch only: quote customer total including delivery, expected timing, cancellation/returns and privacy notice; obtain acceptance. Recheck stock before taking payment; use existing approved secure checkout/payment channel, never store card details. Do not promise availability before supplier confirms. If stock/price changes, seek renewed consent or refund; no automatic replacement.
+5. After verified payment and explicit purchasing authority, manually issue exactly one supplier order with unique reference, SKU/colour/size, approved artwork/proof, customer name and full delivery address, postcode, only necessary contact data, neutral tracked dispatch and agreed price. Never send card data. Verify supplier confirmation, price and expected dispatch. No duplicate order on timeout: reconcile by reference before retrying. Store evidence privately, not in this prototype.
+6. Record supplier order reference, carrier, tracking, dispatch and delivery evidence; notify customer manually. Investigate delays or failed deliveries; keep customer updated and record resolution.
+7. NOSMO is the customer's contact for cancellation, defects, wrong item, loss and returns. Record case ID, order ID, issue, photos if appropriate, dates, proposed remedy and supplier RMA; do not make customer rights conditional on supplier approval. Escalate safety complaints: stop offering affected variant, quarantine affected order records, request compliance review. Supplier return limits are not automatically NOSMO's consumer policy. Verify applicable consumer rights and data terms before launch.
+8. Use private restricted access, retention policy and minimum data sharing for fulfilment. Never publish names, addresses, email, prices quoted privately or tracking identifiers in this repo.
+
+## Launch gates
+- Initial candidates ES478 and ES477 orange M, graphite 45 mm left chest only. Other variants held until independently reviewed. RT23 colour mismatch, DX413 colour mismatch, PW310 variant and F301 embroidery unresolved.
+- Current quote and availability; written final-variant compliance and artwork proof; rights to use media and resale; agreed lead time, neutral shipping, tax, complaint and privacy terms; authorised setup/purchasing budget and confirmed customer checkout.
+- A real authenticated private register, privacy review, and end-to-end manual dry run are required before integrating with the shop. A filled reference field is not proof of validity.
+- No payment, spend, production, deployment or external messages authorised by this branch. No automated supplier integration.
+- Do not merge into the existing Crew Packs change; keep the pilot independent.
+## Run
+Open index.html offline from the same directory as pilot.js. Use dummy inputs only. Run `node pilot.test.cjs` to exercise the pure logic. The sandbox has no persistence, network or checkout. Copy the generated non-binding text only after manual review. Customer contact and delivery details are collected through an approved private channel, not this public demo.

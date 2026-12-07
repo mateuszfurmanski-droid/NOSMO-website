@@ -1,0 +1,14 @@
+const assert=require("node:assert/strict");const {catalogue,assess,makeDraft}=require("./pilot.js");
+const sample={"sku":"ES478","size":"M","colour":"Orange","reference":"DEMO-1","postcode":"LS1 1AA"};const complete={"sku":"ES478","size":"M","colour":"Orange","reference":"DEMO-1","postcode":"LS1 1AA","stockRef":"test","quoteRef":"test","proofRef":"test","complianceRef":"test","rightsRef":"test","termsRef":"test"};
+assert.equal(assess(sample,catalogue).missing.length,6);
+assert.equal(assess(complete,catalogue).missing.length,0);
+assert.equal(assess(complete,catalogue).release,false);
+for(const sku of ["RT23","PW310","DX413","F301"])assert.ok(assess({...complete,sku,colour:catalogue[sku].colour},catalogue).missing.length);
+assert.ok(assess({...complete,size:"S"},catalogue).missing.length);
+assert.ok(assess({...complete,colour:"Yellow"},catalogue).missing.length);
+assert.ok(!assess({...complete,carrier:"test",tracking:"test"},catalogue).stage.startsWith("Tracking"));
+assert.ok(assess({...complete,supplierRef:"test",carrier:"test",tracking:"test"},catalogue).stage.startsWith("Tracking"));
+assert.ok(assess({...sample,caseRef:"test"},catalogue).stage.startsWith("Complaint"));
+assert.match(makeDraft(sample,catalogue),/NOT AN ORDER/);
+assert.equal(assess({...sample,sku:"BAD"},catalogue).release,false);
+console.log("Pilot logic checks passed");
