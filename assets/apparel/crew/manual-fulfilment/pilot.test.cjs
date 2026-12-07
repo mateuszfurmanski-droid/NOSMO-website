@@ -11,4 +11,7 @@ assert.ok(assess({...complete,supplierRef:"test",carrier:"test",tracking:"test"}
 assert.ok(assess({...sample,caseRef:"test"},catalogue).stage.startsWith("Complaint"));
 assert.match(makeDraft(sample,catalogue),/NOT AN ORDER/);
 assert.equal(assess({...sample,sku:"BAD"},catalogue).release,false);
+assert.equal(assess({...sample,sku:"constructor"},catalogue).release,false);
+assert.equal(assess({...sample,sku:"constructor"},catalogue).stage,"Invalid SKU");
+assert.throws(()=>makeDraft({...sample,sku:"constructor"},catalogue));
 console.log("Pilot logic checks passed");
