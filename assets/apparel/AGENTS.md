@@ -14,4 +14,4 @@ Non-negotiable rules:
 - Never publish supplier secrets or customer data. Test before enabling checkout or live fulfilment.
 - Report actual changes, tests, publication status and blockers. Reuse the existing work instead of repeating plans.
 
-Reference: [original identity](details/quantum-09.svg), [original placement](details/awdis-jc001-black.html), [style register](details/t-shirt-collection.html#style-key).
+Reference: [original identity](details/quantum-09.svg), [original placement](details/awdis-jc001-black.html), [NOSMO brand QR](crew/brand/nosmo-qr-brain-n.svg), [style register](details/t-shirt-collection.html#style-key).

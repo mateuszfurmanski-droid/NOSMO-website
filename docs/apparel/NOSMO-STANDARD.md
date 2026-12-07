@@ -1,5 +1,5 @@
 # NOSMO WORK APPAREL — Master Standard
-Version 1.7 · 30 November 2026 · Owner decisions consolidated
+Version 1.8 · 7 December 2026 · Brand QR registered
 Scope: every NOSMO apparel design, catalogue entry, supplier enquiry, quotation, order, integration and release. This is the primary policy, not a claim that any particular supplier or SKU is approved.
 
 ## Current owner decisions — 30 November 2026 (supersedes conflicting older rules)
@@ -48,6 +48,7 @@ The exact source vector is authoritative, not a generated representation or a sc
 - The reference QR is 32 × 32 mm including quiet zone. Increase only if the process requires it, retaining the same placement and smallest feasible size; 50 × 50 mm is a JC001 DTF trial, not a new universal size. Check the actual module size, the encoded destination, the digital scan and the physical printed scan. A 45-module overall grid at 50 mm has approximately 1.11 mm modules; this does not establish print acceptance.
 - Logo geometry, proportions, typography, original number shapes and QR destination must not be regenerated or altered. Use original SVG assets and deterministic compositing. Allowed: approved colour variant, uniform scale and approved placement. Check small features of the original mark; if they cannot meet process constraints, hold for technical review, never redraw it.
 - Use cool silver-grey on black, not default white. Ordinary silver-grey ink is not metallic or retroreflective. Claim metallic or reflective only with supplier evidence. On fluorescent fabric prefer restrained dark text where permitted; leave sufficient visible fluorescent material.
+- The official NOSMO brain + N brand QR links to the corporate homepage at `https://nosmotechnology.co.uk/`. Use the [original SVG](../../assets/apparel/crew/brand/nosmo-qr-brain-n.svg) or the [300 ppi PNG](../../assets/apparel/crew/brand/nosmo-qr-brain-n.png) for artwork that calls for this destination. Preserve the artwork and the four-module quiet zone. Use 50 × 50 mm as the trial size and check that the code scans on the printed garment before release.
 - No invented labels, registered trademark symbols, safety marks, fabricated QR patterns, or supplier features in previews.
 
 ## 3. Design register
