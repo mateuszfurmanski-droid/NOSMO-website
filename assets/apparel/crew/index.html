@@ -1424,6 +1424,7 @@ function chooseRange(trousers) {
  else url.searchParams.set('collection','all');
  url.searchParams.delete('model');
  url.searchParams.delete('trouser');
+ url.searchParams.delete('glove');
  history.replaceState(null,'',url);
  navigateRange(trousers ? 'Work trousers' : 'All');
 }
@@ -1441,6 +1442,7 @@ for (const button of document.querySelectorAll('[data-range]')) {
    url.searchParams.set('collection',rangeKeys[button.dataset.range]);
    url.searchParams.delete('model');
    url.searchParams.delete('trouser');
+ url.searchParams.delete('glove');
    history.replaceState(null,'',url);
    navigateRange(button.dataset.range);
  };
@@ -1506,8 +1508,8 @@ function showDesignStudies(name){const section=$('design-studies');const visible
  {code:'A340',name:'Grip 13 Latex Foam Hi-Vis',colours:['Fluorescent yellow'],type:'General handling',rating:'2121X',extra:'Contains natural rubber latex',price:173,net:144,slug:'portwest-grip-13-latex-foam-hi-vis-glove',manufacturer:'A340/YER',use:'Wet or dry grip; high-visibility liner'},
  {code:'A350',name:'Grip 15 Premium Nitrile Sandy',colours:['Black','Grey'],type:'General handling',rating:'4131X',extra:'',price:277,net:231,slug:null,manufacturer:'A350/BKR',use:'Handling with increased abrasion resistance'},
  {code:'A622',name:'Cut C13 PU',colours:['Grey'],type:'Cut resistance',rating:'4X43C',extra:'EN 407:2020 X1XXXX',price:422,net:352,slug:'portwest-cut-c13-pu-glove',manufacturer:'A622/G7R',use:'Cut level C; handling sharp materials subject to assessment'},
- {code:'A625',name:'Cut D13 PU Viz-Tex',colours:['Fluorescent yellow','Black'],type:'Cut resistance',rating:'4X42D',extra:'EN 407:2020 X1XXXX',price:488,net:407,slug:'portwest-cut-d13-pu-viz-tex-glove',manufacturer:'A625/Y8R',use:'Cut level D; high-visibility liner'},
- {code:'A146',name:'Cold 15 Nitrile Sandy 3/4 Dipped',colours:['Black','Fluorescent yellow'],type:'Cold',rating:'4242X',extra:'EN 511:2006 X2X; EN 407:2020 X2XXXX',price:533,net:444,slug:null,manufacturer:'A146/BKR',use:'Cold handling; check exact colour and size'},
+ {code:'A625',name:'Cut D13 PU Viz-Tex',colours:['Fluorescent yellow','Black'],colourLabel:'Fluorescent yellow / black (one two-tone variant)',type:'Cut resistance',rating:'4X42D',extra:'EN 407:2020 X1XXXX',price:488,net:407,slug:'portwest-cut-d13-pu-viz-tex-glove',manufacturer:'A625/Y8R',use:'Cut level D; high-visibility liner'},
+ {code:'A146',name:'Cold 15 Nitrile Sandy 3/4 Dipped',colours:['Black','Fluorescent yellow'],type:'Cold',rating:'4242X',extra:'EN 511:2006 X2X; EN 407:2020 X2XXXX',price:533,net:444,slug:'portwest-cold-15-nitrile-sandy-3-4-dipped-glove',manufacturer:'A146/BKR',use:'Cold handling; check exact colour and size'},
  {code:'A700',name:'Mechanic 80',colours:['Black'],type:'Mechanical',rating:'1111X',extra:'',price:666,net:555,slug:'portwest-mechanic-80-glove',manufacturer:'A700/BKR',use:'General mechanical handling; low rated mechanical protection'}
  ].map(g=>Object.freeze({...g,status:'under-verification',directDelivery:'pending',orderEnabled:false})));
  const gloveSource='https://www.myworkwear.co.uk/ppe-and-safety-equipment/ppe-gloves';
@@ -1518,7 +1520,7 @@ function showDesignStudies(name){const section=$('design-studies');const visible
   const root=$('glove-items');root.replaceChildren();
   for(const g of list){
    const card=el('article','glove-card');
-   card.append(el('h4','','Portwest '+g.code+' · '+g.name),el('p','',g.colours.join(' / ')),el('p','','EN 388:2016+A1:2018 '+g.rating),el('p','','EN ISO 21420:2020'+(g.extra?' · '+g.extra:'')),el('p','',g.use),el('p','','Supplier guide '+money(g.price)+' incl. VAT / '+money(g.net)+' excl. VAT, plus delivery'),el('p','glove-status','Under verification — direct delivery, stock and conformity documents pending.'));
+   card.append(el('h4','','Portwest '+g.code+' · '+g.name),el('p','',g.colourLabel||g.colours.join(' / ')),el('p','','EN 388:2016+A1:2018 '+g.rating),el('p','','EN ISO 21420:2020'+(g.extra?' · '+g.extra:'')),el('p','',g.use),el('p','','Supplier guide '+money(g.price)+' incl. VAT / '+money(g.net)+' excl. VAT, plus delivery'),el('p','glove-status','Under verification — direct delivery, stock and conformity documents pending.'));
    const refs=el('p','');refs.append(referenceLink('https://www.portwest.com/products/view/'+g.manufacturer,'Manufacturer specification'),' · ',referenceLink(g.slug?'https://www.myworkwear.co.uk/'+g.slug:gloveSource,'Supplier reference'));card.append(refs);
    const locked=el('button','ghost','Not available to order');locked.type='button';locked.disabled=true;card.append(locked);root.append(card);
   }
