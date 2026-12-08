@@ -57,6 +57,7 @@ export function mountCatalogueEntries({ section, grid, dialog, gallery }) {
   function card(item) {
     const article = document.createElement('article');
     article.className = 'catalogue-entry-card';
+    article.dataset.listing = item.id;
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'photo-zoom';
@@ -86,15 +87,31 @@ export function mountCatalogueEntries({ section, grid, dialog, gallery }) {
       section.hidden = !current.length;
       return current.length > 0;
     },
+    searchItems() {
+      return entries.map(item => ({
+        name: item.name,
+        sku: item.sku,
+        category: item.category,
+        terms: [item.brand, item.description, item.sizes, item.colours].join(' '),
+        href: './?' + new URLSearchParams({ listing: item.id })
+      }));
+    },
+    open(id) {
+      const article = [...grid.children].find(card => card.dataset.listing === id);
+      article?.querySelector('button').click();
+    },
     async load(afterLoad) {
       try {
         const response = await fetch(feed, { signal: AbortSignal.timeout(5000) });
-        if (!response.ok) return;
+        if (!response.ok) return false;
         const data = await response.json();
-        if (!Array.isArray(data.products)) return;
+        if (!Array.isArray(data.products)) return false;
         entries = data.products.filter(allowedProduct);
         afterLoad();
-      } catch { /* Preserve the existing catalogue while the additional feed is unavailable. */ }
+        return true;
+      } catch {
+        return false; // Keep the existing catalogue visible.
+      }
     }
   };
 }
