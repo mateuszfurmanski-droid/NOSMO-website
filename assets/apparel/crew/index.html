@@ -873,7 +873,7 @@ function openCrewProduct(entry) {
    el('p','unit-estimate','Uneek ' + product.code + ' · Black'),
    el('p','',product.description),
    el('p','estimate-note','XS–6XL. Mix sizes in packs of 5 or 10. Choose a chest print or chest and back prints.'),
-   el('p','estimate-note','NOSMO confirms the total and sends an artwork proof for approval. Delivery is to one UK mainland address.'),
+   el('p','estimate-note','Chest logo, setup and delivery to one UK mainland address included. A back print costs extra. We send an artwork proof for approval.'),
    el('p','estimate-note','Reviews not yet verified.')
  );
  const views = [
@@ -882,7 +882,7 @@ function openCrewProduct(entry) {
      src:'https://images.uneekclothing.com/model-highres/' + file,label
    }))
  ];
- showGarmentDialog(product.title,link,panel,[el('p','unit-estimate','Price on request'),quote],views);
+ showGarmentDialog(product.title,link,panel,[el('p','unit-estimate',({UC301:'5 for £90.99 · 10 for £140.99',UC101:'5 for £103.99 · 10 for £164.99',UC203:'5 for £131.99 · 10 for £206.99'})[product.code]||'Price on request'),quote],views);
 }
 $('photo-close').onclick = () => photoViewer.close();
 photoViewer.addEventListener('click',event => {
