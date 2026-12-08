@@ -118,7 +118,7 @@ body:has(#pattern-guide[open]){overflow:hidden}
 
 #supplier-expansion{padding:12px 4px;margin:12px 0}.supplier-range-card{border:1px solid var(--line);background:var(--panel);padding:12px;border-radius:5px}.supplier-range-card p{margin:7px 0;line-height:1.4}.supplier-range-card a{color:var(--lime)}
 
-.product-photo{display:block;margin:0 0 12px;background:#fff;border-radius:5px;overflow:hidden;aspect-ratio:1/1;position:relative}.product-photo img{display:block;width:100%;height:100%;object-fit:contain;padding:10px}.product-photo:focus-visible{outline:3px solid #d9f138}.product-photo img[hidden]{display:none}.product-photo-note{font-size:12px;color:#bcbcbc;margin:5px 0}.product-photo .zoom-symbol{position:absolute;bottom:6px;right:6px;color:#fff;background:#171717;border-radius:4px;padding:4px 8px;font-size:16px;pointer-events:none}</style><link rel="stylesheet" href="./product-gallery.css?rev=2"><link rel="stylesheet" href="./storefront.css?rev=glass-header2">
+.product-photo{display:block;margin:0 0 12px;background:#fff;border-radius:5px;overflow:hidden;aspect-ratio:1/1;position:relative}.product-photo img{display:block;width:100%;height:100%;object-fit:contain;padding:10px}.product-photo:focus-visible{outline:3px solid #d9f138}.product-photo img[hidden]{display:none}.product-photo-note{font-size:12px;color:#bcbcbc;margin:5px 0}.product-photo .zoom-symbol{position:absolute;bottom:6px;right:6px;color:#fff;background:#171717;border-radius:4px;padding:4px 8px;font-size:16px;pointer-events:none}</style><link rel="stylesheet" href="./product-gallery.css?rev=2"><link rel="stylesheet" href="./storefront.css?rev=shop-search1">
 </head><body><main>
 <h1 class="sr-only">NOSMO Work Apparel</h1>
 <section id="selection" aria-labelledby="choose">
@@ -133,6 +133,9 @@ body:has(#pattern-guide[open]){overflow:hidden}
     </a>
   </div>
   <div class="shop-nav-group">
+    <button class="shop-icon" id="shop-search-button" type="button" aria-label="Search shop" aria-haspopup="dialog" aria-controls="shop-search-dialog" title="Search shop">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></svg>
+    </button>
     <a class="shop-icon" href="https://nosmo-technology-limited-shop.fourthwall.com/en-gbp/cart" aria-label="Shopping cart" title="Shopping cart">
       <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h2l2.4 12h11.7l2-8H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
     </a>
@@ -231,7 +234,7 @@ body:has(#pattern-guide[open]){overflow:hidden}
  <h2 id="order-range-title">Order direct from NOSMO</h2>
  <p>Send your size and delivery postcode. We confirm availability and send an invoice.</p>
  <div class="order-grid" id="order-grid">
-  <article class="order-card" data-order-collection="Professional">
+  <article class="order-card" id="original-sport-tee" data-order-collection="Professional">
    <a class="photo-zoom" href="../details/awdis-jc001-yellow.html" aria-label="View Professional 01 Original Sport Tee">
     <img src="./photos/awdis-jc001-yellow/front.webp" alt="Electric yellow NOSMO 01 Original Sport Tee" loading="lazy" decoding="async">
     <span class="tile-price">£29.95</span>
@@ -242,7 +245,7 @@ body:has(#pattern-guide[open]){overflow:hidden}
     <a class="cta order-by-email" href="mailto:hello@nosmo.tech?subject=NOSMO%20order%20request%20%7C%20Professional%2001%20Original%20Sport%20Tee&amp;body=Hello%20NOSMO%2C%0A%0AI%20would%20like%20one%20Professional%2001%20Original%20Sport%20Tee%20in%20Electric%20Yellow%20for%20%C2%A329.95%20with%20standard%20UK%20delivery.%0A%0ASize%20(XS%E2%80%935XL)%3A%0ADelivery%20postcode%3A%0A%0APlease%20confirm%20availability%20and%20payment%20details.">Order by email</a>
    </div>
   </article>
-  <article class="order-card" data-order-collection="Quantum">
+  <article class="order-card" id="quantum-carbon-lime" data-order-collection="Quantum">
    <a class="photo-zoom" href="https://nosmo-crew-quotes.mateusz-furmanski.chatgpt.site/assets/apparel/crew/photos/quantum-09-artwork/01-Carbon-Lime-Front-Artwork.webp" aria-label="Enlarge the Quantum 09 print preview">
     <img src="https://nosmo-crew-quotes.mateusz-furmanski.chatgpt.site/assets/apparel/crew/photos/quantum-09-artwork/01-Carbon-Lime-Front-Artwork.webp" alt="Quantum 09 Carbon and Lime front print artwork preview" loading="lazy" decoding="async">
     <span class="tile-price">£49.95</span>
@@ -329,6 +332,16 @@ body:has(#pattern-guide[open]){overflow:hidden}
  <div class="pg-thumbs" data-gallery="thumbs" role="group" aria-label="Choose a photo"></div>
  <p class="pg-caption" data-gallery="caption"></p>
 </template>
+<dialog id="shop-search-dialog" aria-labelledby="shop-search-title">
+ <div class="viewer-head">
+  <h2 id="shop-search-title">Search the shop</h2>
+  <form method="dialog"><button type="submit" class="shop-icon" aria-label="Close search"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></form>
+ </div>
+ <label class="sr-only" for="shop-search-input">Product, brand or model</label>
+ <input id="shop-search-input" type="search" placeholder="Product, brand or model" maxlength="100" autocomplete="off" autofocus>
+ <p id="shop-search-status" role="status"></p>
+ <ul id="shop-search-results" aria-label="Product results"></ul>
+</dialog>
 <dialog id="catalogue-entry" aria-labelledby="catalogue-entry-title">
  <div class="viewer-head">
   <h2 id="catalogue-entry-title"></h2>
@@ -862,7 +875,8 @@ for (const model of models) {
 }
 import { productViews } from './product-views.js?rev=visual1';
 import {mountProductGallery, showProductSources} from './product-gallery.js?rev=gallery3';
-import { mountCatalogueEntries } from './catalogue-entries.js';
+import { mountCatalogueEntries } from './catalogue-entries.js?rev=listing-links';
+import { mountShopSearch } from './shop-search.js';
 const publishedCatalogue = mountCatalogueEntries({
   section: $('catalogue-entries'),
   grid: $('catalogue-entry-grid'),
@@ -1619,6 +1633,9 @@ if (initialRange === 'Outfits') {
 if (location.hash === '#shop-ready' && !$('shop-ready').hidden) {
  requestAnimationFrame(() => $('shop-ready').scrollIntoView());
 }
+if (['#original-sport-tee', '#quantum-carbon-lime'].includes(location.hash)) {
+ requestAnimationFrame(() => document.getElementById(location.hash.slice(1)).scrollIntoView());
+}
 if (location.hash === '#compare-tees' && !$('compare-tees').hidden) {
  requestAnimationFrame(() => $('compare-tees').scrollIntoView());
 }
@@ -1641,8 +1658,56 @@ if (cards.has(initial) && !guide.open) {
  cards.get(initial).trigger.click();
 }
 update();
-publishedCatalogue.load(() => {
+const publicCatalogueReady = publishedCatalogue.load(() => {
  if (publishedCatalogue.render(group)) $('verification-empty').hidden = true;
+ const listing = query.get('listing');
+ if (listing) publishedCatalogue.open(listing);
+});
+
+function searchableCard(card, detailsLink, category, sku = '') {
+ return {
+   name: card.querySelector('h3').textContent,
+   category,
+   sku,
+   terms: card.querySelector('.order-description').textContent,
+   href: detailsLink
+ };
+}
+
+const searchItems = [
+ ...models.map(item => ({
+   name: item.name, category: item.group, sku: item.printCode,
+   terms: [item.detail, item.series, verifiedPartnerBase[item.id]?.base, ...item.sizes].join(' '),
+   href: './?' + new URLSearchParams({model: item.id})
+ })),
+ ...footwearProducts.filter(isPublicReference).map(item => ({
+   name: item.name, category: item.group, terms: [item.spec, item.footwearCollection, 'safety footwear'].join(' '),
+   href: footwearURL(item).href
+ })),
+ ...trouserStyles.filter(isPublicReference).map(item => ({
+   name: item.brand + ' ' + item.name, category: 'Work trousers', sku: item.key,
+   terms: [item.purpose, item.description, ...item.colours.map(colour => colour[1])].join(' '),
+   href: './?' + new URLSearchParams({collection: 'trousers', trouser: item.key})
+ })),
+ ...[...crewCatalogue.entries()].filter(([, entry]) => isPublicReference(entry.product)).map(([id, {product}]) => ({
+   name: 'Uneek ' + product.title, sku: product.code, category: 'Crew workwear',
+   terms: product.category + ' ' + product.description, href: './?' + new URLSearchParams({model: id})
+ })),
+ ...[...$('hivis-grid').children].map(card => {
+   const detailsLink = card.querySelector('a.order-by-email').href;
+   return searchableCard(card, detailsLink, 'Hi-vis', new URL(detailsLink).hash.slice(1));
+ }),
+ ...[...$('order-grid').children].map(card => searchableCard(card, './#' + card.id, card.dataset.orderCollection))
+];
+
+mountShopSearch({
+ trigger: $('shop-search-button'), dialog: $('shop-search-dialog'),
+ input: $('shop-search-input'), list: $('shop-search-results'), status: $('shop-search-status'),
+ items: searchItems,
+ loadListings: async () => {
+   if (!await publicCatalogueReady) throw new Error('Catalogue feed unavailable');
+   return publishedCatalogue.searchItems();
+ }
 });
 function step(id,heading){for(const s of ['selection','details','complete'])$(s).hidden=s!==id;$(heading).focus();window.scrollTo(0,0)}
 $('back').onclick=()=>{if(!busy)step('selection','choose')};
