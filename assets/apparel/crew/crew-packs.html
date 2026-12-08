@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Build a NOSMO crew pack of 5 or 10 garments. Mix sizes and request a UK quote with your company logo.">
+<meta name="description" content="Build a NOSMO crew pack of 5 or 10 garments. Mix sizes and from £90.99 with your company logo, UK delivery included.">
 <title>Outfit your crew | NOSMO Work Apparel</title>
 <link rel="icon" href="./brand/nosmo-emblem.svg" type="image/svg+xml">
 <style>
@@ -82,7 +82,7 @@ footer a{text-underline-offset:3px}
 <main>
  <section class="hero" aria-labelledby="crew-title">
   <h1 id="crew-title">Outfit your crew</h1>
-  <p>Choose 5 or 10 black garments, mix sizes and add your company logo. We confirm the price, delivery and artwork before you order.</p>
+  <p>Choose 5 or 10 black garments, mix sizes and add your company logo. Prices shown include a left-chest logo, setup and UK mainland delivery.</p>
  </section>
  <form id="crew-request">
   <div class="form-main">
@@ -127,9 +127,11 @@ footer a{text-underline-offset:3px}
   <aside class="summary" aria-labelledby="summary-title">
    <h2 id="summary-title">Your crew pack</h2>
    <p id="pack-summary"></p>
+   <p id="pack-price" style="font-size:1.7rem;font-weight:800;margin:0"></p>
+   <p id="price-note" class="summary-note"></p>
    <p id="size-status" aria-live="polite"></p>
-   <p class="summary-note">Your email opens with the pack details filled in. Attach your logo if you have it. We’ll confirm the price and send a proof before production.</p>
-   <button type="submit" class="action">Open quote email</button>
+   <p class="summary-note">Your email opens with the pack details filled in. Attach your logo if you have it. We confirm stock and send a proof and invoice before production.</p>
+   <button type="submit" class="action">Order by email</button>
    <button type="button" class="copy" id="copy-request">Copy request</button>
    <div id="email-copy" hidden><label for="request-text">Email to <a href="mailto:hello@nosmo.tech">hello@nosmo.tech</a></label><textarea id="request-text" readonly></textarea></div>
    <p id="form-feedback" aria-live="polite"></p>
@@ -205,6 +207,11 @@ function updateSizeGuide() {
    return row;
  }));
 }
+const packPrices = {tee:{5:'£90.99',10:'£140.99'},polo:{5:'£103.99',10:'£164.99'},sweatshirt:{5:'£131.99',10:'£206.99'}};
+function priceFor(pack) {
+ const value = packPrices[form.elements.garment.value][pack];
+ return form.elements.placement.value === 'Left chest' ? value : value + ' + back print';
+}
 function update() {
  const {pack, total} = packSelection();
  const garment = garments[form.elements.garment.value];
@@ -214,6 +221,10 @@ function update() {
    : total > pack ? 'Remove ' + (total - pack) + ' from your sizes'
    : 'Assign ' + (pack - total) + ' more to sizes';
  status.toggleAttribute('data-invalid',total > pack);
+ document.getElementById('pack-price').textContent = priceFor(pack);
+ document.getElementById('price-note').textContent = form.elements.placement.value === 'Left chest'
+   ? 'Logo, setup and delivery included. Sizes above 2XL may cost more; we confirm before you pay.'
+   : 'The back print is priced separately; we confirm the total before you pay.';
  feedback.textContent = '';
  document.getElementById('email-copy').hidden = true;
 }
@@ -235,11 +246,11 @@ function request() {
  const breakdown = sizes.map((size,index) => counts[index] ? size + ' × ' + counts[index] : '').filter(Boolean);
  const notes = form.elements.notes.value.trim();
  return {
-   subject:'NOSMO crew pack quote · ' + pack + ' ' + garment.name.toLowerCase(),
-   body:['Hello NOSMO,','','Please quote the following crew pack.','',
+   subject:'NOSMO crew pack order · ' + pack + ' ' + garment.name.toLowerCase(),
+   body:['Hello NOSMO,','','I would like to order the following crew pack.','',
      'Garment: Uneek ' + garment.code + ' · ' + garment.name + ' (black)','Quantity: ' + pack,
      'Sizes: ' + breakdown.join(', '),'Logo print: ' + form.elements.placement.value,
-     'UK delivery postcode: ' + postcode, ...(notes ? ['','Notes: ' + notes] : [])
+     'UK delivery postcode: ' + postcode, 'Price shown: ' + priceFor(pack), ...(notes ? ['','Notes: ' + notes] : [])
    ].join('\n')
  };
 }
