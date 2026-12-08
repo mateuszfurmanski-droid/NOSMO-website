@@ -72,12 +72,6 @@ main{max-width:1120px;padding:0 clamp(4px,1.4vw,18px) 24px}
 #selection{position:relative}
 .collection h3{font-size:clamp(1.25rem,3vw,2rem);line-height:1.1;letter-spacing:-.035em;margin:0;padding:16px 54px 10px 4px}
 .collection + .collection{margin-top:12px}
-.browse-menu{position:absolute;top:2px;right:0;z-index:2}
-.browse-menu>summary{width:44px;height:44px;margin-left:auto;display:grid;place-items:center;list-style:none;cursor:pointer;border-radius:4px}
-.browse-menu>summary::-webkit-details-marker{display:none}
-.browse-menu>summary:focus-visible,summary:focus-visible{outline:2px solid var(--lime);outline-offset:-2px}
-.browse-menu[open]{background:#20231e;border:1px solid var(--line);border-radius:6px;padding:0 10px 10px;max-width:min(320px,95vw)}
-.browse-menu .filters{margin:0 0 12px}
 
 #pickerr:empty{display:none}.collection{margin-top:0}.collection h3{margin:0}
 
@@ -113,10 +107,6 @@ body:has(#pattern-guide[open]){overflow:hidden}
 
 .nosmo-series{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:14px 0}.nosmo-series a{background:#1c201a;color:var(--ink);border:1px solid var(--line);border-radius:4px;min-height:92px;padding:12px 8px;text-align:left}.nosmo-series strong{display:block;font-size:clamp(1rem,2.8vw,1.45rem);color:var(--lime);letter-spacing:-.035em}.nosmo-series span{display:block;font-size:.75rem;font-weight:400;margin-top:4px;color:var(--mute)}.supplier-stage{background:#fff}
 
-/* Compact storefront navigation: categories are visible only when Menu is opened. */
-.shop-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;position:relative;z-index:5;min-height:50px;padding:4px 6px;margin-bottom:6px;border-bottom:1px solid var(--line)}
-.shop-brand{border:0;background:none;color:var(--ink);font-size:clamp(.85rem,2.8vw,1.15rem);font-weight:850;letter-spacing:-.035em;text-align:left;padding:6px 0;min-height:44px}.shop-brand span{font-weight:600;letter-spacing:.02em;font-size:.72em;color:var(--mute)}
-.shop-nav .browse-menu{position:relative;top:auto;right:auto;z-index:6}.shop-nav .browse-menu[open]{padding:0;border:0;background:none;max-width:none}.shop-nav .browse-menu>summary{width:auto;min-height:44px;display:flex;gap:7px;align-items:center;padding:0 10px;border:1px solid var(--line);font-size:.85rem;font-weight:700}.shop-menu-panel{position:absolute;right:0;top:calc(100% + 6px);width:min(340px,calc(100vw - 24px));max-height:75dvh;overflow:auto;overscroll-behavior:contain;background:#20231e;border:1px solid var(--line);border-radius:7px;padding:10px;box-shadow:0 10px 35px #0009}.shop-menu-panel .range-switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;padding:0;margin:0}.shop-menu-panel .range-switch button{color:var(--ink);background:#171a16;border:1px solid var(--line);border-radius:4px;padding:9px 8px;min-height:44px;text-align:left;font-size:.83rem}.shop-menu-panel .range-switch button[aria-pressed=true]{background:var(--lime);color:#171914;border-color:var(--lime)}.shop-menu-panel #open-guide{margin-top:6px;padding:8px 4px}.shop-nav .browse-menu:not([open]) .shop-menu-panel{display:none}.collection h3{padding-right:4px}
 
 #design-studies{margin:16px 0}#design-studies h3{margin:8px 4px 10px;font-size:clamp(1.15rem,3vw,1.7rem)}.design-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.design-card{position:relative;min-width:0;display:block;background:#f2f3f2;border:0;border-radius:4px;overflow:hidden;padding:0}.design-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}.design-card:focus-visible{outline-offset:-3px}#design-study{width:min(820px,95vw);max-height:92dvh;overflow:auto;background:#151813;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:0}#design-study::backdrop{background:#060805db}#design-title{font-size:1.25rem;margin:0}#design-close{min-height:44px;min-width:44px}.design-detail{padding:12px}.design-detail img{width:100%;height:auto;display:block;margin-bottom:10px;border-radius:4px}.design-detail a{color:var(--lime)}@media(max-width:450px){.design-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .design-menu-link{display:flex;align-items:center;justify-content:space-between;min-height:44px;margin-top:8px;padding:8px 10px;border:1px solid var(--lime);border-radius:5px;color:var(--lime);font-weight:750;text-decoration:none}.design-hero-link{display:inline-flex;align-items:center;min-height:44px;margin:6px 0 0 6px;color:#fff;text-decoration:none;font-weight:750;border-color:#aeb7a9;background:#1118} .verification-banner{display:flex;gap:9px;align-items:flex-start;padding:12px 10px;margin:12px 0;background:#1c211a;border:1px solid var(--line);border-radius:5px}.verification-dot{width:9px;height:9px;background:#d4ac65;border-radius:50%;flex:none;margin-top:6px}.verification-banner strong{font-size:.92rem}.verification-banner p,.verification-empty{font-size:.82rem;color:var(--mute);line-height:1.45;margin-top:4px}.verification-empty{padding:20px 10px}.partner-buy{display:block;text-decoration:none;text-align:center;margin:12px 0}.shop-hero img{object-fit:contain;object-position:right center}.shop-hero:after{background:linear-gradient(90deg,#0e100ef0,#1119 45%,#1111)}
@@ -124,17 +114,68 @@ body:has(#pattern-guide[open]){overflow:hidden}
 .photo-purchase{display:flex;flex:none;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px calc(8px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:#151813}.photo-purchase .unit-estimate{margin:0;font-size:.94rem}.photo-purchase .partner-buy{display:grid;place-items:center;min-height:44px;margin:0;padding:8px 12px;font-size:.94rem}
 .footwear-filters{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}.footwear-filters label{display:grid;gap:3px;font-size:.78rem;color:var(--mute)}.footwear-filters select{font:inherit;padding:.45rem .65rem;background:#1c201a;color:var(--ink);border:1px solid var(--line);border-radius:4px}.footwear-collection{margin:1rem 0}.footwear-collection h4{color:var(--ink);font-size:1rem;margin:0 0 .45rem}
 .tee-comparison{margin:clamp(24px,5vw,60px) 0}.tee-comparison h2{margin:0 0 10px}.tee-comparison>p{margin:10px 0;color:var(--mute);line-height:1.5}.tee-compare-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tee-compare-grid article{display:flex;flex-direction:column;min-width:0;gap:12px;padding:clamp(14px,2vw,24px);background:#191e18;border:1px solid var(--line)}.tee-compare-grid h3{font-size:1.15rem;line-height:1.2}.tee-compare-grid dl{display:grid;gap:7px;margin:0 0 3px}.tee-compare-grid dl div{display:grid;grid-template-columns:5.4rem minmax(0,1fr);gap:8px}.tee-compare-grid dt{color:var(--mute)}.tee-compare-grid dd{margin:0}.tee-compare-grid a{display:inline-flex;align-items:center;min-height:44px;margin-top:auto;color:var(--lime);text-underline-offset:.22em}.tee-compare-price{font-weight:750;color:var(--lime)}@media(max-width:780px){.tee-compare-grid{grid-template-columns:1fr}}
-#trade-browser,#glove-range{padding:12px 4px;margin:12px 0}.trade-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.trade-tabs button{min-height:44px}.trade-tabs [aria-pressed=true]{background:var(--lime);color:var(--on-lime)}.trade-grid,.glove-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:8px}.trade-card,.glove-card{background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:12px;min-width:0}.trade-card h4,.glove-card h4{margin:0 0 8px}.trade-card ul{padding-left:18px;margin:8px 0}.trade-card li{margin:6px 0}.trade-card a,.glove-card a{color:var(--lime);overflow-wrap:anywhere}.glove-card p{margin:6px 0;line-height:1.4}.glove-filters{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.glove-filters label{display:grid;gap:4px}.glove-filters select{min-height:44px;background:var(--input);color:var(--ink);border:1px solid var(--line);padding:5px}.glove-status{font-size:.8rem;color:var(--mute)}.glove-card .ghost{cursor:default;opacity:.7}.trade-card .ghost{display:inline-block}.shop-nav .shop-quick-nav{flex-wrap:wrap}
+#trade-browser,#glove-range{padding:12px 4px;margin:12px 0}.trade-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.trade-tabs button{min-height:44px}.trade-tabs [aria-pressed=true]{background:var(--lime);color:var(--on-lime)}.trade-grid,.glove-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:8px}.trade-card,.glove-card{background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:12px;min-width:0}.trade-card h4,.glove-card h4{margin:0 0 8px}.trade-card ul{padding-left:18px;margin:8px 0}.trade-card li{margin:6px 0}.trade-card a,.glove-card a{color:var(--lime);overflow-wrap:anywhere}.glove-card p{margin:6px 0;line-height:1.4}.glove-filters{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.glove-filters label{display:grid;gap:4px}.glove-filters select{min-height:44px;background:var(--input);color:var(--ink);border:1px solid var(--line);padding:5px}.glove-status{font-size:.8rem;color:var(--mute)}.glove-card .ghost{cursor:default;opacity:.7}.trade-card .ghost{display:inline-block}
 
-/* Persistent store controls, independent of Android system navigation. */
-#selection>.shop-nav{position:sticky;top:0;z-index:25;background:var(--raised);box-shadow:0 2px 8px #0003;flex-wrap:wrap;gap:4px}#shop-back,#shop-home-button{min-height:44px;padding:7px 9px;font-size:.8rem;white-space:nowrap}.shop-nav .shop-actions{display:flex;align-items:center;gap:4px}.shop-nav .browse-menu>summary{min-height:44px}.shop-nav .shop-menu-panel{z-index:30}#selection section[id]{scroll-margin-top:110px}@media(max-width:600px){#selection>.shop-nav .shop-quick-nav{display:none}#selection>.shop-nav .shop-brand{flex:1;min-width:0}#selection>.shop-nav .shop-cart{font-size:.75rem;padding:5px 6px;min-height:44px}#selection>.shop-nav .shop-actions{flex:none}#shop-back,#shop-home-button{padding:5px 7px;font-size:.75rem}}#supplier-expansion{padding:12px 4px;margin:12px 0}.supplier-range-card{border:1px solid var(--line);background:var(--panel);padding:12px;border-radius:5px}.supplier-range-card p{margin:7px 0;line-height:1.4}.supplier-range-card a{color:var(--lime)}
+#supplier-expansion{padding:12px 4px;margin:12px 0}.supplier-range-card{border:1px solid var(--line);background:var(--panel);padding:12px;border-radius:5px}.supplier-range-card p{margin:7px 0;line-height:1.4}.supplier-range-card a{color:var(--lime)}
 
-.product-photo{display:block;margin:0 0 12px;background:#fff;border-radius:5px;overflow:hidden;aspect-ratio:1/1;position:relative}.product-photo img{display:block;width:100%;height:100%;object-fit:contain;padding:10px}.product-photo:focus-visible{outline:3px solid #d9f138}.product-photo img[hidden]{display:none}.product-photo-note{font-size:12px;color:#bcbcbc;margin:5px 0}.product-photo .zoom-symbol{position:absolute;bottom:6px;right:6px;color:#fff;background:#171717;border-radius:4px;padding:4px 8px;font-size:16px;pointer-events:none}</style><link rel="stylesheet" href="./product-gallery.css?rev=2"><link rel="stylesheet" href="./storefront.css?rev=shop-checkout"><style>@media (max-width:600px){#shop-home-button{display:none!important}.shop-brand .brand-wordmark{max-width:96px!important;height:auto!important}nav[aria-label="Quick product links"]{flex-wrap:nowrap!important;overflow-x:auto}nav[aria-label="Quick product links"] a{white-space:nowrap}}</style>
-</head><body><main><nav aria-label="Quick product links" style="display:flex;flex-wrap:wrap;gap:6px;padding:8px 4px"><a href="./hi-vis.html" style="background:#d9f138;color:#111;font-weight:750;padding:12px 16px;border-radius:5px;text-decoration:none">Hi-vis · from £29.99</a><a href="./multibrand.html" style="background:#d9f138;color:#111;font-weight:750;padding:12px 16px;border-radius:5px;text-decoration:none">All brands · 170 models</a><a href="./gloves.html#gloves" style="background:#d9f138;color:#111;font-weight:750;padding:12px 16px;border-radius:5px;text-decoration:none">Gloves · 5 / 10 pairs</a><a href="./crew-packs.html" style="border:1px solid currentColor;color:inherit;padding:12px 16px;border-radius:5px;text-decoration:none">Crew packs</a></nav>
+.product-photo{display:block;margin:0 0 12px;background:#fff;border-radius:5px;overflow:hidden;aspect-ratio:1/1;position:relative}.product-photo img{display:block;width:100%;height:100%;object-fit:contain;padding:10px}.product-photo:focus-visible{outline:3px solid #d9f138}.product-photo img[hidden]{display:none}.product-photo-note{font-size:12px;color:#bcbcbc;margin:5px 0}.product-photo .zoom-symbol{position:absolute;bottom:6px;right:6px;color:#fff;background:#171717;border-radius:4px;padding:4px 8px;font-size:16px;pointer-events:none}</style><link rel="stylesheet" href="./product-gallery.css?rev=2"><link rel="stylesheet" href="./storefront.css?rev=glass-header2">
+</head><body><main>
 <h1 class="sr-only">NOSMO Work Apparel</h1>
 <section id="selection" aria-labelledby="choose">
 <h2 id="choose" class="sr-only" tabindex="-1">Garment gallery</h2>
-<header class="shop-nav"><button type="button" id="shop-back" class="ghost" aria-label="Back to previous shop page">← Back</button><button type="button" class="shop-brand" data-range="Home" aria-pressed="true" aria-label="NOSMO Work Apparel home"><img class="brand-emblem" src="./brand/nosmo-emblem.svg" alt=""><span class="brand-type"><img class="brand-wordmark" src="./brand/nosmo-wordmark.svg" alt="NOSMO"><span>WORK APPAREL</span></span></button><nav class="shop-quick-nav" aria-label="Shop categories"><button type="button" onclick="location.href='./hi-vis.html'">Hi-Vis</button><button type="button" data-shop-jump="Clothing">Clothing</button><button type="button" data-shop-jump="Work trousers">Trousers</button><button type="button" data-shop-jump="Footwear">Footwear</button><button type="button" data-shop-jump="Gloves">Gloves</button><button type="button" data-shop-jump="Trades">Trades</button></nav><div class="shop-actions"><button type="button" id="shop-home-button" class="ghost">Home</button><a class="shop-cart" href="https://nosmo-technology-limited-shop.fourthwall.com/en-gbp/cart">Cart</a><details class="browse-menu" id="browse-menu"><summary aria-label="Browse collections and pattern guide"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menu</span></summary><div class="shop-menu-panel"><nav class="range-switch" aria-label="Browse collections"><button type="button" id="browse-clothing" data-range="All" aria-pressed="false">All</button><button type="button" data-range="Clothing" aria-pressed="false">Clothing</button><button type="button" data-range="Mandatory" aria-pressed="false">Mandatory</button><button type="button" data-range="Professional" aria-pressed="false">Professional</button><button type="button" data-range="Quantum" aria-pressed="false">Quantum</button><button type="button" data-range="Crew workwear" aria-pressed="false">Crew workwear</button><button type="button" data-range="T-shirts" aria-pressed="false">T-shirts</button><button type="button" data-range="Polos" aria-pressed="false">Polos</button><button type="button" data-range="Long sleeves" aria-pressed="false">Long sleeves</button><button type="button" data-range="Hoodies" aria-pressed="false">Hoodies</button><button type="button" id="browse-sweatshirts" data-range="Sweatshirts" aria-pressed="false">Sweatshirts</button><button type="button" id="browse-trousers" data-range="Work trousers" aria-pressed="false">Trousers</button><button type="button" data-range="Jackets" aria-pressed="false">Jackets</button><button type="button" data-range="Vests" aria-pressed="false">Vests</button><button type="button" data-range="Footwear" aria-pressed="false">Shoes &amp; boots</button><button type="button" data-range="Gloves" aria-pressed="false">Glove packs</button><button type="button" data-range="Trades" aria-pressed="false">Trades</button><button type="button" data-range="Business" aria-pressed="false">Business orders</button><button type="button" data-range="Brands" aria-pressed="false">More brands</button><button type="button" data-range="PPE" aria-pressed="false">PPE &amp; accessories</button><button type="button" data-range="Hi-vis" aria-pressed="false">Hi-Vis</button></nav><a class="design-menu-link" href="./designer/" hidden>Design your own <span aria-hidden="true">↗</span></a><button type="button" id="open-guide" hidden aria-haspopup="dialog" aria-controls="pattern-guide">View the NOSMO pattern guide</button></div></details></div></header>
+<header class="shop-nav">
+  <div class="shop-nav-group">
+    <a id="shop-back" class="shop-icon" href="/" aria-label="Back to NOSMO Technology" title="Back">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19 12H5m7-7-7 7 7 7"/></svg>
+    </a>
+    <a id="shop-home-link" class="shop-icon" href="./" aria-label="Shop home" title="Shop home">
+      <img src="./brand/nosmo-emblem.svg" alt="" width="36" height="17">
+    </a>
+  </div>
+  <div class="shop-nav-group">
+    <a class="shop-icon" href="https://nosmo-technology-limited-shop.fourthwall.com/en-gbp/cart" aria-label="Shopping cart" title="Shopping cart">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h2l2.4 12h11.7l2-8H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+    </a>
+    <details class="browse-menu" id="browse-menu">
+      <summary class="shop-icon" aria-label="Shop menu" title="Shop menu">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </summary>
+      <div class="shop-menu-panel">
+        <nav class="range-switch shop-menu-links" aria-label="Quick product links">
+          <a href="./hi-vis.html">Hi-vis shop</a>
+          <a href="./multibrand.html">All brands</a>
+          <a href="./gloves.html#gloves">Glove packs</a>
+          <a href="./crew-packs.html">Crew packs</a>
+        </nav>
+        <nav class="range-switch" aria-label="Browse collections">
+          <button type="button" id="browse-clothing" data-range="All" aria-pressed="false">All</button>
+          <button type="button" data-range="Clothing" aria-pressed="false">Clothing</button>
+          <button type="button" data-range="Mandatory" aria-pressed="false">Mandatory</button>
+          <button type="button" data-range="Professional" aria-pressed="false">Professional</button>
+          <button type="button" data-range="Quantum" aria-pressed="false">Quantum</button>
+          <button type="button" data-range="Crew workwear" aria-pressed="false">Crew workwear</button>
+          <button type="button" data-range="T-shirts" aria-pressed="false">T-shirts</button>
+          <button type="button" data-range="Polos" aria-pressed="false">Polos</button>
+          <button type="button" data-range="Long sleeves" aria-pressed="false">Long sleeves</button>
+          <button type="button" data-range="Hoodies" aria-pressed="false">Hoodies</button>
+          <button type="button" id="browse-sweatshirts" data-range="Sweatshirts" aria-pressed="false">Sweatshirts</button>
+          <button type="button" id="browse-trousers" data-range="Work trousers" aria-pressed="false">Trousers</button>
+          <button type="button" data-range="Jackets" aria-pressed="false">Jackets</button>
+          <button type="button" data-range="Vests" aria-pressed="false">Vests</button>
+          <button type="button" data-range="Footwear" aria-pressed="false">Shoes &amp; boots</button>
+          <button type="button" data-range="Gloves" aria-pressed="false">Glove packs</button>
+          <button type="button" data-range="Trades" aria-pressed="false">Trades</button>
+          <button type="button" data-range="Business" aria-pressed="false">Business orders</button>
+          <button type="button" data-range="Brands" aria-pressed="false">More brands</button>
+          <button type="button" data-range="PPE" aria-pressed="false">PPE &amp; accessories</button>
+          <button type="button" data-range="Hi-vis" aria-pressed="false">Hi-Vis</button>
+        </nav>
+        <a class="design-menu-link" href="./designer/" hidden>Design your own <span aria-hidden="true">↗</span></a>
+        <button type="button" id="open-guide" hidden aria-haspopup="dialog" aria-controls="pattern-guide">View the NOSMO pattern guide</button>
+      </div>
+    </details>
+  </div>
+</header>
 <section id="shop-home" hidden aria-labelledby="shop-home-title">
  <div class="shop-hero">
   <img src="./photos/mandatory-09-carbon-flow/campaign.webp" alt="" fetchpriority="high" decoding="async">
@@ -182,6 +223,10 @@ body:has(#pattern-guide[open]){overflow:hidden}
  <section class="collection" data-tier="professional"><h3>Professional</h3><div class="grid"></div></section>
  <section class="collection" data-tier="quantum"><h3>Quantum</h3><div class="grid"></div></section>
 </div>
+<section id="catalogue-entries" hidden aria-labelledby="catalogue-entries-title">
+ <h2 id="catalogue-entries-title">More workwear</h2>
+ <div class="grid" id="catalogue-entry-grid"></div>
+</section>
 <section class="order-range" id="order-range" hidden aria-labelledby="order-range-title">
  <h2 id="order-range-title">Order direct from NOSMO</h2>
  <p>Send your size and delivery postcode. We confirm availability and send an invoice.</p>
@@ -284,6 +329,21 @@ body:has(#pattern-guide[open]){overflow:hidden}
  <div class="pg-thumbs" data-gallery="thumbs" role="group" aria-label="Choose a photo"></div>
  <p class="pg-caption" data-gallery="caption"></p>
 </template>
+<dialog id="catalogue-entry" aria-labelledby="catalogue-entry-title">
+ <div class="viewer-head">
+  <h2 id="catalogue-entry-title"></h2>
+  <form method="dialog"><button type="submit" class="ghost" aria-label="Close product details" autofocus>×</button></form>
+ </div>
+ <div class="viewer-body">
+  <div class="product-gallery" id="catalogue-entry-photos"></div>
+  <div class="product-sidebar">
+   <p id="catalogue-entry-description"></p>
+   <p id="catalogue-entry-variants"></p>
+   <strong id="catalogue-entry-price"></strong>
+   <a class="cta card-buy" id="catalogue-entry-action"></a>
+  </div>
+ </div>
+</dialog>
 <dialog id="photo-viewer" aria-labelledby="photo-title">
  <div class="viewer-head"><h2 id="photo-title"></h2><button id="photo-close" type="button" aria-label="Close product details" autofocus>×</button></div>
  <div class="viewer-body"><div id="garment-gallery" class="product-gallery"></div><div id="photo-details"></div></div>
@@ -802,6 +862,14 @@ for (const model of models) {
 }
 import { productViews } from './product-views.js?rev=visual1';
 import {mountProductGallery, showProductSources} from './product-gallery.js?rev=gallery3';
+import { mountCatalogueEntries } from './catalogue-entries.js';
+const publishedCatalogue = mountCatalogueEntries({
+  section: $('catalogue-entries'),
+  grid: $('catalogue-entry-grid'),
+  dialog: $('catalogue-entry'),
+  gallery: mountProductGallery($('catalogue-entry-photos'))
+});
+
 import {footwearMedia} from './supplier-media.js';
 const photoViewer = $('photo-viewer');
 const garmentGallery = mountProductGallery($('garment-gallery'));
@@ -1179,6 +1247,9 @@ $('supplier-product').addEventListener('close', () => {
 });
 function filter(name) {
  group = name;
+ const publicEntriesVisible = publishedCatalogue.render(name);
+ const canGoBackInShop = name !== 'Home' || Number(history.state?.[navStateKey] || 0) > 0;
+ $('shop-back').setAttribute('aria-label', canGoBackInShop ? 'Back in shop' : 'Back to NOSMO Technology');
  const trousers = name === 'Work trousers', hi = name === 'Hi-vis', home=name==='Home', outfits=name==='Outfits';
  const trades=name==='Trades', gloves=['Gloves','PPE','All'].includes(name), business=name==='Business', brands=name==='Brands';
  $('trade-browser').hidden=!trades;$('glove-range').hidden=!gloves;$('business-range').hidden=!(business||trades||gloves||brands);
@@ -1214,8 +1285,8 @@ function filter(name) {
    if (!card.hidden) crewVisible = true;
  }
  $('crew-workwear').hidden = !crewVisible;
- const categoryReady = hivisAvailable || buyOnline || directAvailable || trousers || showFootwear || crewVisible || trades || gloves || business || brands || hi;
- const clothingUnderVerification = ['Professional','Quantum'].includes(name)
+ const categoryReady = publicEntriesVisible || hivisAvailable || buyOnline || directAvailable || trousers || showFootwear || crewVisible || trades || gloves || business || brands || hi;
+ const clothingUnderVerification = !publicEntriesVisible && ['Professional','Quantum'].includes(name)
    && !crewVisible && !directAvailable && !buyOnline;
  $('verification-empty').hidden = categoryReady && !clothingUnderVerification;
  $('verification-empty').textContent = clothingUnderVerification
@@ -1232,7 +1303,10 @@ function filter(name) {
    renderFootwear();
  }
  $('design-studies').hidden=true;
- $('browse-menu').open = false;
+ const menu = $('browse-menu');
+ const menuHadFocus = menu.open && menu.contains(document.activeElement);
+ menu.open = false;
+ if (menuHadFocus) menu.querySelector('summary').focus();
  for (const m of models) cards.get(m.id).card.hidden = !(home || clothing || group === 'All' || m.group === group || m.series === group.toLowerCase());
  for (const section of document.querySelectorAll('.collection')) section.hidden = !section.querySelector('.card:not([hidden])');
 }
@@ -1367,8 +1441,31 @@ function pushShopRange(name){
 }
 function chooseRange(trousers){pushShopRange(trousers?'Work trousers':'All');}
 for(const button of document.querySelectorAll('[data-range]'))button.onclick=()=>pushShopRange(button.dataset.range);
-$('shop-home-button').onclick=()=>pushShopRange('Home');
-$('shop-back').onclick=()=>{const dialog=document.querySelector('dialog[open]');if(dialog){dialog.close();return;}if($('browse-menu').open){$('browse-menu').open=false;return;}if(Number(history.state?.[navStateKey]||0)>0){history.back();return;}if(group!=='Home'){history.replaceState({[navStateKey]:0,scrollY:0},'',rangeUrl('Home'));navigateRange('Home');window.scrollTo(0,0);}};
+$('shop-home-link').addEventListener('click', event => {
+ if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+ event.preventDefault();
+ pushShopRange('Home');
+});
+$('shop-back').addEventListener('click', event => {
+ if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+ const menu = $('browse-menu');
+ if (menu.open) {
+   event.preventDefault();
+   menu.open = false;
+   return;
+ }
+ if (Number(history.state?.[navStateKey] || 0) > 0) {
+   event.preventDefault();
+   history.back();
+   return;
+ }
+ if (group !== 'Home') {
+   event.preventDefault();
+   history.replaceState({[navStateKey]:0,scrollY:0}, '', rangeUrl('Home'));
+   navigateRange('Home');
+   window.scrollTo(0, 0);
+ }
+});
 function rangeFromLocation(){const q=new URLSearchParams(location.search);const k=q.get('collection');return k==='trousers'?'Work trousers':(Object.keys(rangeKeys).find(name=>rangeKeys[name]===k)||'Home');}
 window.addEventListener('popstate',event=>{returnFromFootwear=null;for(const dialog of document.querySelectorAll('dialog[open]'))dialog.close();$('selection').hidden=false;$('details').hidden=true;$('complete').hidden=true;navigateRange(rangeFromLocation());requestAnimationFrame(()=>window.scrollTo(0,Number(event.state?.scrollY||0)));});
 
@@ -1544,6 +1641,9 @@ if (cards.has(initial) && !guide.open) {
  cards.get(initial).trigger.click();
 }
 update();
+publishedCatalogue.load(() => {
+ if (publishedCatalogue.render(group)) $('verification-empty').hidden = true;
+});
 function step(id,heading){for(const s of ['selection','details','complete'])$(s).hidden=s!==id;$(heading).focus();window.scrollTo(0,0)}
 $('back').onclick=()=>{if(!busy)step('selection','choose')};
 const quoteForm = $('request');
