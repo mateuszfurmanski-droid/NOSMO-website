@@ -1,0 +1,14 @@
+{
+  "id": "./",
+  "name": "NOSMO Fleet GPS",
+  "short_name": "NOSMO Fleet",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#11150f",
+  "theme_color": "#11150f",
+  "icons": [
+    {"src": "./app-192.png", "type": "image/png", "sizes": "192x192"},
+    {"src": "./app-512.png", "type": "image/png", "sizes": "512x512"}
+  ]
+}
