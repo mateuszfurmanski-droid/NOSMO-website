@@ -14,7 +14,7 @@ Updated: 2026-12-07. Budget: GBP 0 unless separately authorised. This is a share
 | ID | Priority | Owner proposal | Status | Deliverable / acceptance |
 |---|---|---|---|---|
 | SEO-01 | P0 | GPT | REVIEW | Add self-canonical and og:url to public shop and Crew Packs; sitemap 17 unique public URLs. Static check passed; live deployment and crawl not tested. |
-| SEO-02 | P0 | GPT | READY | Check HTTP/HTTPS and www/non-www for both domains, root and shop paths. Record actual status and Location headers; propose single-hop HTTPS path-preserving redirects. No DNS edits. |
+| SEO-02 | P0 | GPT | IN PROGRESS | Check HTTP/HTTPS and www/non-www for both domains, root and shop paths. Record actual status and Location headers; propose single-hop HTTPS path-preserving redirects. No DNS edits. |
 | SEO-03 | P0 | Dot/GPT | BLOCKED | Obtain Search Console URL inspection/Pages data for both properties and shop; verify indexing, canonical selected by Google and sitemap submission after approved release. |
 | SALES-01 | P0 | Claude | READY | Verify sellable UK SKUs, landed costs, returns, direct dispatch and branding/certification evidence; separate confirmed and draft. |
 | SEO-04 | P1 | GPT | READY | Map UK buyer intent: personalised workwear UK, branded workwear for construction crews, joiner work trousers, safety footwear, crew workwear packs. Validate demand and competition; create distinct useful landing-page drafts, no doorway pages. |
@@ -42,3 +42,5 @@ Record week ending | indexed public pages | clicks | impressions | CTR | qualifi
 
 ## Handoff format
 Task ID / owner / status / branch & commit / files / verification evidence / blocker / next action. Keep commercial-sensitive details outside this public repo.
+
+- SEO-02 / GPT / claimed 2026-12-08 08:45 UTC / branch `marketing/seo-02-20261208` / read-only redirect audit and reproducible probe.
