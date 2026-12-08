@@ -17,7 +17,7 @@ Updated: 2026-12-08. Budget: GBP 0 unless separately authorised. This is a share
 | SEO-02 | P0 | GPT | BLOCKED | Reproducible 24-URL diagnostic and target mapping prepared; exact HTTP headers require network-enabled terminal. |
 | SEO-03 | P0 | Dot/GPT | BLOCKED | Obtain Search Console URL inspection/Pages data for both properties and shop; verify indexing, canonical selected by Google and sitemap submission after approved release. |
 | SALES-01 | P0 | Claude | OCCUPIED | Verify sellable UK SKUs, landed costs, returns, direct dispatch and branding/certification evidence; separate confirmed and draft. |
-| SEO-04 | P1 | GPT | IN PROGRESS | Map UK buyer intent: personalised workwear UK, branded workwear for construction crews, joiner work trousers, safety footwear, crew workwear packs. Validate demand and competition; create distinct useful landing-page drafts, no doorway pages. |
+| SEO-04 | P1 | GPT | REVIEW | Four existing page-intent mappings, distinct English copy/FAQ, competitor research; search volume and ranking unverified. |
 | SEO-05 | P1 | GPT | READY | Audit mobile speed, titles, H1, alt text, navigation, crawlable product links and structured data; do not invent Offer/price/availability. |
 | FREE-01 | P1 | GPT/Claude | READY | Google Merchant Center free listings UK: audit actual checkout, returns, shipping, accurate SKU/price/stock and unique landing pages. Only eligible purchasable offers; no account changes or feed submission without review. |
 | FREE-02 | P1 | Dot | READY | Set up read-only checklist for Bing Webmaster Tools and Google Search Console; verify ownership and submit approved sitemap only after permission. |
@@ -50,3 +50,5 @@ Task ID / owner / status / branch & commit / files / verification evidence / blo
 - SALES-01 / OCCUPIED / parallel commercial catalogue work and existing manual fulfilment pilot branch; avoid duplicate changes. Evidence remains in authorised private channels, not in public repo. No claim of completed verification.
 - SEO-03 / BLOCKED / no authenticated Search Console report or performance export available; index count and clicks unknown.
 - SEO-04 / GPT / claimed 2026-12-08 08:45 UTC / branch `marketing/seo-04-20261208` / public competitor and search-intent analysis, draft only.
+
+- SEO-04 / GPT / REVIEW / [UK search intent and copy](https://github.com/mateuszfurmanski-droid/NOSMO-website/blob/marketing/seo-04-20261208/docs/marketing/SEO-04-UK-SEARCH-INTENT.md) / commit `232822355d9d7aff6544030664a4baa144e3ec92` / checked four current source heads and public competitors; draft only. Next: review metadata patch against latest main, verify four public URLs and canonical/robots; no product changes.
