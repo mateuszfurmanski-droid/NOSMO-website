@@ -213,7 +213,7 @@ body:has(#pattern-guide[open]){overflow:hidden}
 <section class="crew-workwear" id="crew-workwear" hidden aria-labelledby="crew-workwear-title">
  <header>
   <h2 id="crew-workwear-title">Crew workwear</h2>
-  <p>Black garments with your company logo, in packs of 5 or 10.</p>
+  <p>Black garments with your company logo, in packs of 5 or 10. Chest logo and UK delivery included.</p>
  </header>
  <div class="grid" id="crew-workwear-grid"></div>
 </section>
@@ -859,7 +859,7 @@ for (const [key, product] of Object.entries(crewProducts)) {
  image.loading = 'lazy';
  image.width = 720;
  image.height = 960;
- link.append(image,el('span','tile-price','Quote'),tileMagnifier());
+ link.append(image,el('span','tile-price',({tee:'5 for £90.99',polo:'5 for £103.99',sweatshirt:'5 for £131.99'})[key]||'Quote'),tileMagnifier());
  card.append(link);
  $('crew-workwear-grid').append(card);
  crewCatalogue.set(slug,{key,product,card,link});
