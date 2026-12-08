@@ -1,6 +1,6 @@
 # NOSMO Growth & Marketing — working queue
 
-Updated: 2026-12-07. Budget: GBP 0 unless separately authorised. This is a shared working branch, not a release. Public repository: no credentials, customer data, private correspondence or confidential material.
+Updated: 2026-12-08. Budget: GBP 0 unless separately authorised. This is a shared working branch, not a release. Public repository: no credentials, customer data, private correspondence or confidential material.
 
 ## Operating rules
 - Prioritise UK construction crews and a first legitimate apparel sale; then expand NOSMO software discovery.
@@ -14,10 +14,10 @@ Updated: 2026-12-07. Budget: GBP 0 unless separately authorised. This is a share
 | ID | Priority | Owner proposal | Status | Deliverable / acceptance |
 |---|---|---|---|---|
 | SEO-01 | P0 | GPT | REVIEW | Add self-canonical and og:url to public shop and Crew Packs; sitemap 17 unique public URLs. Static check passed; live deployment and crawl not tested. |
-| SEO-02 | P0 | GPT | IN PROGRESS | Check HTTP/HTTPS and www/non-www for both domains, root and shop paths. Record actual status and Location headers; propose single-hop HTTPS path-preserving redirects. No DNS edits. |
+| SEO-02 | P0 | GPT | BLOCKED | Reproducible 24-URL diagnostic and target mapping prepared; exact HTTP headers require network-enabled terminal. |
 | SEO-03 | P0 | Dot/GPT | BLOCKED | Obtain Search Console URL inspection/Pages data for both properties and shop; verify indexing, canonical selected by Google and sitemap submission after approved release. |
-| SALES-01 | P0 | Claude | READY | Verify sellable UK SKUs, landed costs, returns, direct dispatch and branding/certification evidence; separate confirmed and draft. |
-| SEO-04 | P1 | GPT | READY | Map UK buyer intent: personalised workwear UK, branded workwear for construction crews, joiner work trousers, safety footwear, crew workwear packs. Validate demand and competition; create distinct useful landing-page drafts, no doorway pages. |
+| SALES-01 | P0 | Claude | OCCUPIED | Verify sellable UK SKUs, landed costs, returns, direct dispatch and branding/certification evidence; separate confirmed and draft. |
+| SEO-04 | P1 | GPT | IN PROGRESS | Map UK buyer intent: personalised workwear UK, branded workwear for construction crews, joiner work trousers, safety footwear, crew workwear packs. Validate demand and competition; create distinct useful landing-page drafts, no doorway pages. |
 | SEO-05 | P1 | GPT | READY | Audit mobile speed, titles, H1, alt text, navigation, crawlable product links and structured data; do not invent Offer/price/availability. |
 | FREE-01 | P1 | GPT/Claude | READY | Google Merchant Center free listings UK: audit actual checkout, returns, shipping, accurate SKU/price/stock and unique landing pages. Only eligible purchasable offers; no account changes or feed submission without review. |
 | FREE-02 | P1 | Dot | READY | Set up read-only checklist for Bing Webmaster Tools and Google Search Console; verify ownership and submit approved sitemap only after permission. |
@@ -44,3 +44,9 @@ Record week ending | indexed public pages | clicks | impressions | CTR | qualifi
 Task ID / owner / status / branch & commit / files / verification evidence / blocker / next action. Keep commercial-sensitive details outside this public repo.
 
 - SEO-02 / GPT / claimed 2026-12-08 08:45 UTC / branch `marketing/seo-02-20261208` / read-only redirect audit and reproducible probe.
+
+- SEO-02 / GPT / BLOCKED / [audit and probe](https://github.com/mateuszfurmanski-droid/NOSMO-website/blob/marketing/seo-02-20261208/docs/marketing/SEO-02-REDIRECT-AUDIT.md) / commit `503098a580f8a737d802f5704b521f323f000bf8` / public homepage and shop read; full HTTP header test unavailable (network restriction); next run probe from network-enabled terminal.
+- SEO-01 / REVIEW / main advanced after initial SEO patch; rebuild metadata-only patch against latest main before approval. Do not overwrite storefront changes.
+- SALES-01 / OCCUPIED / parallel commercial catalogue work and existing manual fulfilment pilot branch; avoid duplicate changes. Evidence remains in authorised private channels, not in public repo. No claim of completed verification.
+- SEO-03 / BLOCKED / no authenticated Search Console report or performance export available; index count and clicks unknown.
+- SEO-04 / GPT / claimed 2026-12-08 08:45 UTC / branch `marketing/seo-04-20261208` / public competitor and search-intent analysis, draft only.
