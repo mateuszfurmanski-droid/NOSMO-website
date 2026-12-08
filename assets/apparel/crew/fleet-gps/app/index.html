@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11150f">
+  <meta name="description" content="View your vehicles, last reported locations and journeys in NOSMO Fleet GPS.">
+  <title>NOSMO Fleet GPS | Fleet dashboard</title>
+  <link rel="icon" href="../../brand/nosmo-emblem.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./app-192.png">
+  <link rel="stylesheet" href="../fleet.css">
+</head>
+<body class="app">
+  <header class="top app-width">
+    <a id="fleet-brand" class="brand" href="../"><img src="../../brand/nosmo-emblem.svg" alt="" width="44" height="21"> NOSMO <span>Fleet GPS</span></a>
+    <div class="top-actions">
+      <span id="mode" class="mode">Demo mode</span>
+      <button class="button compact" id="sign-out" type="button" hidden>Sign out</button>
+      <a class="back" id="offer-link" href="../">Pilot details</a>
+    </div>
+  </header>
+  <main class="app-width">
+    <section id="login-panel" class="login-panel" aria-labelledby="login-title" hidden>
+      <h1 id="login-title">Sign in to your fleet</h1>
+      <form id="login" method="post">
+        <label>Email <input name="email" type="email" autocomplete="username" required maxlength="254"></label>
+        <label>Password <input name="password" type="password" autocomplete="current-password" required maxlength="512"></label>
+        <button type="submit" class="primary">Sign in</button>
+      </form>
+      <p id="login-message" class="hint" role="status"></p>
+    </section>
+    <section id="dashboard" aria-labelledby="dashboard-title" hidden>
+      <div class="dashboard-head">
+        <div><h1 id="dashboard-title">Fleet overview</h1><p id="fleet-message" role="status">Loading vehicles…</p></div>
+        <button id="refresh" class="button compact" type="button">Refresh</button>
+      </div>
+      <div class="workspace">
+        <section class="map-card" aria-labelledby="map-title">
+          <div class="panel-head">
+            <h2 id="map-title">Vehicle map</h2>
+            <div class="map-actions" aria-label="Map controls">
+              <button class="button compact" id="fit-map" type="button">Fit map</button>
+              <button class="button compact map-zoom" id="zoom-out" type="button" aria-label="Zoom out">−</button>
+              <button class="button compact map-zoom" id="zoom-in" type="button" aria-label="Zoom in">+</button>
+            </div>
+          </div>
+          <div id="map" class="map">
+            <div id="tiles" aria-hidden="true"></div>
+            <canvas id="route-layer" aria-hidden="true"></canvas>
+            <div id="pins"></div>
+            <p id="map-message" class="map-message"></p>
+            <a id="map-credit" class="map-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer" hidden>© OpenStreetMap contributors</a>
+          </div>
+          <div class="map-footer"><p id="location-summary" aria-live="polite">Select a vehicle to see its latest position.</p></div>
+        </section>
+        <section class="vehicles-card" aria-labelledby="vehicles-title">
+          <div class="panel-head"><h2 id="vehicles-title">Vehicles</h2><span id="vehicle-total" class="count"></span></div>
+          <div id="filters" class="filters" role="group" aria-label="Filter vehicles by status">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="online" aria-pressed="false">Online</button>
+            <button type="button" data-filter="offline" aria-pressed="false">Offline</button>
+          </div>
+          <ul id="vehicles" class="vehicles"></ul>
+          <p id="no-vehicles" class="hint empty" hidden>No vehicles match this filter.</p>
+        </section>
+      </div>
+      <section class="journeys" aria-labelledby="journeys-title">
+        <div class="panel-head">
+          <h2 id="journeys-title">Journey history</h2>
+          <div class="map-actions">
+            <label class="sr-only" for="period">Journey period</label>
+            <select id="period"><option value="24">Last 24 hours</option><option value="168">Last 7 days</option></select>
+            <button type="button" class="button compact" id="clear-route" hidden>Hide route</button>
+          </div>
+        </div>
+        <div class="journey-body">
+          <p id="route-message" class="hint" role="status">Select a vehicle to see its recorded route.</p>
+          <p id="route-time" class="hint" hidden></p>
+        </div>
+      </section>
+    </section>
+    <noscript>Enable JavaScript to open the NOSMO Fleet GPS dashboard.</noscript>
+  </main>
+  <script type="module" src="./fleet.js"></script>
+</body>
+</html>

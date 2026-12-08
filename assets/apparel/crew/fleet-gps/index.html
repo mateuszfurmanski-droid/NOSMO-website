@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Register interest in the NOSMO Fleet GPS pilot. A 4G vehicle tracker and a mobile dashboard for UK work vans.">
+  <meta name="theme-color" content="#11150f">
+  <title>NOSMO Fleet GPS | GPS tracking for work vans</title>
+  <link rel="icon" href="../brand/nosmo-emblem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./fleet.css">
+</head>
+<body class="sales">
+  <header class="top sales-width">
+    <a class="brand" href="../"><img src="../brand/nosmo-emblem.svg" alt="" width="52" height="25"> NOSMO</a>
+    <a class="back" href="../">Back to shop</a>
+  </header>
+  <main class="sales-width">
+    <section class="offer">
+      <div class="offer-copy">
+        <p class="eyebrow">NOSMO Fleet GPS</p>
+        <h1>Know where your vans are.</h1>
+        <p>Get a 4G GPS tracker fitted in each van and see your work fleet from one app. Check where vehicles are, when they last reported and the routes they took.</p>
+        <div class="actions">
+          <a class="primary" href="#pilot">Register for the pilot</a>
+          <a class="button" href="./app/">Try the demo</a>
+        </div>
+      </div>
+      <a class="offer-preview" href="./app/" aria-label="Open the fleet app demo">
+        <img src="./dashboard-preview.webp" alt="NOSMO Fleet GPS demo showing work vans and their positions around Leeds" width="1000" height="486">
+      </a>
+    </section>
+    <section class="included" aria-labelledby="included">
+      <h2 id="included">What comes with the service</h2>
+      <div class="included-grid">
+        <div><h3>4G GPS tracker</h3><p>One vehicle-mounted tracker with mobile data. The tracker sends its position independently of the driver’s phone.</p></div>
+        <div><h3>Fleet app</h3><p>See vehicle locations, connection status and journey history from your phone or computer.</p></div>
+        <div><h3>Setup and installation</h3><p>Tell us how many vehicles you run. We’ll confirm equipment, fitting options and monthly costs before you decide.</p></div>
+      </div>
+    </section>
+    <section class="pilot" id="pilot" aria-labelledby="pilot-title">
+      <div>
+        <h2 id="pilot-title">Register for the UK pilot</h2>
+        <p>For UK trades, site teams and other businesses with work vans. Registration opens an email draft to NOSMO. We’ll confirm availability and pricing with you directly.</p>
+      </div>
+      <form id="pilot-form">
+        <label>Company name <input name="company" autocomplete="organization" required maxlength="100"></label>
+        <label>Number of vehicles <input name="vehicles" type="number" required min="1" max="10000" step="1" inputmode="numeric"></label>
+        <label>Fitting postcode <input name="postcode" autocomplete="postal-code" required maxlength="12"></label>
+        <button class="primary" type="submit">Open email draft</button>
+        <p class="hint" id="pilot-feedback" role="status" hidden>Your email app should open with your details filled in. Send the draft when you’re ready.</p>
+        <p class="hint">You can also email <a href="mailto:hello@nosmo.tech?subject=NOSMO%20Fleet%20GPS%20pilot%20enquiry">hello@nosmo.tech</a>.</p>
+      </form>
+    </section>
+  </main>
+  <script>
+    const form = document.querySelector('#pilot-form');
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const fields = new FormData(form);
+      const body = [
+        'Hello NOSMO,',
+        '',
+        'I am interested in the Fleet GPS pilot.',
+        '',
+        'Company: ' + fields.get('company').trim(),
+        'Vehicles: ' + fields.get('vehicles'),
+        'Fitting postcode: ' + fields.get('postcode').trim().toUpperCase(),
+        '',
+        'Please send details on availability, fitting and monthly costs.'
+      ].join('\n');
+      document.querySelector('#pilot-feedback').hidden = false;
+      window.location.href = 'mailto:hello@nosmo.tech?subject=NOSMO%20Fleet%20GPS%20pilot%20enquiry&body=' + encodeURIComponent(body);
+    });
+  </script>
+</body>
+</html>
