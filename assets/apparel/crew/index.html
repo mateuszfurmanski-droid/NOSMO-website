@@ -149,6 +149,22 @@ body:has(#pattern-guide[open]){overflow:hidden}
   <a class="hero-product" href="https://nosmo-technology-limited-shop.fourthwall.com/en-gbp/products/nosmo-mandatory-09-carbon-flow-tee"><strong>Carbon Flow 09</strong><span>Choose size &amp; buy</span></a>
  </div>
 </section>
+<section class="order-range" id="hivis-pilot" hidden aria-labelledby="hivis-pilot-title">
+ <h2 id="hivis-pilot-title">Hi-vis tees &amp; polos</h2>
+ <p>UK mainland delivery included. Printed to order, 5–10 working days. <a href="./hi-vis.html">See all hi-vis</a></p>
+ <div class="order-grid" id="hivis-grid">
+  <article class="order-card" data-hivis="T-shirts"><span class="photo-zoom" style="background:#fbfbfb"><img src="./photos/hi-vis-pilot/es478.webp" alt="Portwest ES478 Essential Hi-Vis T-Shirt with NOSMO print, supplier visual" loading="lazy" decoding="async"><span class="tile-price">£29.99</span></span>
+   <div class="order-description"><p class="order-series">Portwest ES478</p><h3>Essential Hi-Vis T-Shirt</h3><p>Orange · EN ISO 20471 Class 1 in XS–S, Class 2 from M</p><a class="cta order-by-email" href="./hi-vis.html#ES478">View and order</a></div></article>
+  <article class="order-card" data-hivis="Polos"><span class="photo-zoom" style="background:#fbfbfb"><img src="./photos/hi-vis-pilot/es477.webp" alt="Portwest ES477 Essential Hi-Vis Polo with NOSMO print, supplier visual" loading="lazy" decoding="async"><span class="tile-price">£34.99</span></span>
+   <div class="order-description"><p class="order-series">Portwest ES477</p><h3>Essential Hi-Vis Polo</h3><p>Orange · EN ISO 20471 Class 1 in XS–S, Class 2 from M</p><a class="cta order-by-email" href="./hi-vis.html#ES477">View and order</a></div></article>
+  <article class="order-card" data-hivis="T-shirts"><span class="photo-zoom" style="background:#fbfbfb"><img src="./photos/hi-vis-pilot/rt23.webp" alt="Portwest RT23 Hi-Vis Rail Tee with NOSMO print, supplier visual" loading="lazy" decoding="async"><span class="tile-price">£42.99</span></span>
+   <div class="order-description"><p class="order-series">Portwest RT23</p><h3>Hi-Vis Rail Tee</h3><p>Orange · EN ISO 20471 Class 2</p><a class="cta order-by-email" href="./hi-vis.html#RT23">View and order</a></div></article>
+  <article class="order-card" data-hivis="T-shirts"><span class="photo-zoom" style="background:#fbfbfb"><img src="./photos/hi-vis-pilot/pw310.webp" alt="Portwest PW310 PW3 Hi-Vis V-Neck Tee with NOSMO print, supplier visual" loading="lazy" decoding="async"><span class="tile-price">£49.99</span></span>
+   <div class="order-description"><p class="order-series">Portwest PW310</p><h3>PW3 Hi-Vis V-Neck Tee</h3><p>Orange/black · EN ISO 20471 Class 2</p><a class="cta order-by-email" href="./hi-vis.html#PW310">View and order</a></div></article>
+  <article class="order-card" data-hivis="T-shirts"><span class="photo-zoom" style="background:#fbfbfb"><img src="./photos/hi-vis-pilot/dx413.webp" alt="Portwest DX413 DX4 Hi-Vis Tee with NOSMO print, supplier visual" loading="lazy" decoding="async"><span class="tile-price">£49.99</span></span>
+   <div class="order-description"><p class="order-series">Portwest DX413</p><h3>DX4 Hi-Vis Tee</h3><p>Yellow/black · EN ISO 20471 Class 2</p><a class="cta order-by-email" href="./hi-vis.html#DX413">View and order</a></div></article>
+ </div>
+</section>
 <section id="outfit-range" hidden aria-labelledby="outfit-title"><h2 id="outfit-title">Complete the outfit</h2><p class="estimate-note">Select an outfit and request a combined quote. Choose trouser sizes, then review the request. Footwear and outerwear are quoted separately until supply terms are confirmed. No fixed discounts are advertised yet. Suggested combinations are not certified PPE ensembles.</p><div id="outfit-cards"></div></section><section id="trouser-range" hidden aria-labelledby="tr-title">
 <header class="range-hero"><img src="./joiner-trousers.webp" alt="Joiner in charcoal holster trousers fitting a timber door frame" decoding="async"><div><h2 id="tr-title">Work trousers</h2><p>Single pairs and crew orders</p></div></header>
 <details class="tr-stock-catalogue" open><summary>Stock trousers</summary><p class="fit-note">Guide prices cover original stock garments. Choose colours and sizes to request a quote.</p>
@@ -1177,6 +1193,10 @@ function filter(name) {
  const directAvailable = directOrders.some(card => !card.hidden);
  $('order-range').hidden = !directAvailable;
  $('home-browse').hidden = !home;
+ const hivisAll = home || clothing || hi || name === 'All';
+ for (const card of $('hivis-grid').children) card.hidden = !(hivisAll || name === card.dataset.hivis);
+ const hivisAvailable = [...$('hivis-grid').children].some(card => !card.hidden);
+ $('hivis-pilot').hidden = !hivisAvailable;
  $('compare-tees').hidden = !(home || name === 'T-shirts');
  $('outfit-range').hidden = true;
  $('verification-status').hidden = home || trousers || trades || gloves || business || brands || ['Footwear','Trainers','Shoes','Boots'].includes(name);
@@ -1192,7 +1212,7 @@ function filter(name) {
    if (!card.hidden) crewVisible = true;
  }
  $('crew-workwear').hidden = !crewVisible;
- const categoryReady = buyOnline || directAvailable || trousers || showFootwear || crewVisible || trades || gloves || business || brands || hi;
+ const categoryReady = hivisAvailable || buyOnline || directAvailable || trousers || showFootwear || crewVisible || trades || gloves || business || brands || hi;
  const clothingUnderVerification = ['Professional','Quantum'].includes(name)
    && !crewVisible && !directAvailable && !buyOnline;
  $('verification-empty').hidden = categoryReady && !clothingUnderVerification;
@@ -1475,11 +1495,6 @@ const b2bForm=$('business-form');
  {brand:'DASSY',model:'Flux Painters',category:'Trousers',detail:'Painter trousers with stretch and holster pockets',url:'https://www.dassy.eu/en-gb/Workwear/work-trousers/?p=all'},
  {brand:'DASSY',model:'Glasgow',category:'Hi-vis',detail:'High visibility trousers with holster and knee pockets; verify exact class',url:'https://www.dassy.eu/en-gb/Workwear/work-trousers/?p=all'},
  {brand:'DASSY',model:'Lancaster',category:'Hi-vis',detail:'High visibility trousers; verify exact class',url:'https://www.dassy.eu/en-gb/Workwear/work-trousers/?p=all'},
- {brand:'Portwest',model:'ES478',category:'Hi-vis',detail:'Garment quoted by MyWorkwear; colour, size and exact conformity pending',url:'https://www.portwest.com/products/view/ES478'},
- {brand:'Portwest',model:'ES477',category:'Hi-vis',detail:'Garment quoted by MyWorkwear; colour, size and exact conformity pending',url:'https://www.portwest.com/products/view/ES477'},
- {brand:'Portwest',model:'RT23',category:'Hi-vis',detail:'Garment quoted by MyWorkwear; confirm exact variant',url:'https://www.portwest.com/products/view/RT23'},
- {brand:'Portwest',model:'PW310',category:'Hi-vis',detail:'Garment quoted by MyWorkwear; confirm exact variant',url:'https://www.portwest.com/products/view/PW310'},
- {brand:'Portwest',model:'DX413',category:'Hi-vis',detail:'Garment quoted by MyWorkwear; confirm exact variant',url:'https://www.portwest.com/products/view/DX413'},
  {brand:'Portwest',model:'F301',category:'Hi-vis',detail:'Fleece quoted by MyWorkwear; confirm branding and final classification',url:'https://www.portwest.com/products/view/F301'}
  ].map(x=>Object.freeze({...x,orderEnabled:false,status:'under-verification'}));
  function renderExpansion(range){const brand=$('expansion-brand').value;const items=expansionCatalogue.filter(p=>(!brand||p.brand===brand)&&(range==='Work trousers'?p.category==='Trousers':range==='Hi-vis'?p.category==='Hi-vis':true));const root=$('expansion-grid');root.replaceChildren();for(const p of items){const card=el('article','supplier-range-card');const photo=p.brand==='Portwest'?productPhoto(p.model):null;if(photo)card.append(photo);card.append(el('h4','',p.brand+' '+p.model),el('p','',p.detail),el('p','estimate-note','Delivered price on request'),referenceLink(p.url,'Technical details'));const actions=el('div','actions');for(const [label,qty] of [['Enquire: 1 item',1],['Crew quote',10]]){const b=el('button','cta',label);b.type='button';b.onclick=()=>{ $('business-range').hidden=false;$('b2b-type').value='clothing';$('b2b-customer').value=qty===1?'Individual':'Business';$('b2b-qty').value=String(qty);syncB2B();const notes=$('b2b-notes');const line=p.brand+' '+p.model+' — '+qty+' item(s)';if(!notes.value.includes(line)&&notes.value.length+line.length+1<=1200)notes.value+=(notes.value?'\n':'')+line;$('business-title').scrollIntoView({block:'start'});$('business-title').focus({preventScroll:true});};actions.append(b);}card.append(actions);root.append(card);}$('expansion-count').textContent=items.length+' models · enquiries only';}
