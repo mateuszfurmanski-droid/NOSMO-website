@@ -1,0 +1,611 @@
+{
+ "permission": "MyWorkwear (Lauren Kelly), written, 2026-12-09 16:14: images and descriptions from myworkwear.co.uk may be used. Images are linked from assets.myworkwear.co.uk, not stored in this repo.",
+ "checked": "2026-12-09",
+ "note": "Image URLs were read from the product page with the matching product code; they were not visually checked.",
+ "images": [
+  {
+   "sku": "2500",
+   "image_url": "https://assets.myworkwear.co.uk/products/6323/2500bkh-thumbnail.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/12763-condor-combat-trouser-2500.html",
+   "page_name": "ORN Condor Combat Trouser"
+  },
+  {
+   "sku": "RX600",
+   "image_url": "https://assets.myworkwear.co.uk/products/2400/5c5c3e3deb9f5b1c75ce84acd7ad5009-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/6229-rtxtra-cargo-trousers-rx600.html",
+   "page_name": "ProRTX Pro workwear cargo trousers"
+  },
+  {
+   "sku": "PR565",
+   "image_url": "https://assets.myworkwear.co.uk/products/2278/PR565_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/premier-stretchchecker-work-cargo-trousers",
+   "page_name": "Premier Stretchchecker work cargo trousers"
+  },
+  {
+   "sku": "J001M",
+   "image_url": "https://assets.myworkwear.co.uk/products/3118/5c5c3e3deb9f5b1c75ce33f778565f1c-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/russell-europe-polycotton-twill-workwear-trousers",
+   "page_name": "Russell Athletic Polycotton twill workwear trousers"
+  },
+  {
+   "sku": "RG170",
+   "image_url": "https://assets.myworkwear.co.uk/products/2622/5d7b8d6a54ef2135a800005411df5846-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/regatta-professional-pro-cargo-trousers",
+   "page_name": "Regatta Professional Pro cargo trousers"
+  },
+  {
+   "sku": "2800",
+   "image_url": "https://assets.myworkwear.co.uk/products/6329/2800bkh-thumbnail.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/12770-merlin-tradesman-trouser-2800.html",
+   "page_name": "ORN Merlin Tradesman Trouser"
+  },
+  {
+   "sku": "SH056",
+   "image_url": "https://assets.myworkwear.co.uk/products/3277/SH056_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/11387-scruffs-worker-trousers-sh056.html",
+   "page_name": "Scruffs Worker trousers"
+  },
+  {
+   "sku": "R308X",
+   "image_url": "https://assets.myworkwear.co.uk/products/3016/5c5c3e3deb9f5b1c75ce73617c42191d-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/3456-result-work-guard-action-trousers-rs308.html",
+   "page_name": "Result Workguard Work-Guard action trousers"
+  },
+  {
+   "sku": "R303X",
+   "image_url": "https://assets.myworkwear.co.uk/products/3012/5c5c3e3deb9f5b1c75ce7347d98b1b4e-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/3451-result-work-guard-sabre-stretch-trousers-rs303.html",
+   "page_name": "Result Workguard Work-Guard Sabre stretch trousers"
+  },
+  {
+   "sku": "R473X",
+   "image_url": "https://assets.myworkwear.co.uk/products/3043/5dfabf8b6aa61163fd0018ab-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/8694-result-work-guard-slim-fit-soft-shell-trousers-rs473.html",
+   "page_name": "Result Workguard Slim softshell work trouser"
+  },
+  {
+   "sku": "RX760",
+   "image_url": "https://assets.myworkwear.co.uk/products/2413/5dfabf8c6aa61163fd001f4e2bdac7ce-standard.webp",
+   "colour": "Navy",
+   "page_url": "https://www.myworkwear.co.uk/8683-pro-rtx-hi-vis-cargo-trousers-rx760.html",
+   "page_name": "ProRTX High Visibility Cargo trousers"
+  },
+  {
+   "sku": "SH054",
+   "image_url": "https://assets.myworkwear.co.uk/products/3275/SH054_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://myworkwear.co.uk/11385-scruffs-worker-plus-trousers-sh054.html",
+   "page_name": "Scruffs Worker plus trousers"
+  },
+  {
+   "sku": "SN130",
+   "image_url": "https://assets.myworkwear.co.uk/products/2739/5c5c3e3deb9f5b1c75ce8da35a1e05af-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/regatta-professional-ablaze-printable-softshell",
+   "page_name": "Regatta Professional Ablaze printable softshell"
+  },
+  {
+   "sku": "RX500",
+   "image_url": "https://assets.myworkwear.co.uk/products/2395/5c5c3e3deb9f5b1c75ce849dd2043ba5-standard.webp",
+   "colour": "Black",
+   "page_url": "https://myworkwear.co.uk/6228-rtxtra-classic-soft-shell-jacket-rx500.html",
+   "page_name": "ProRTX Pro 2-layer softshell"
+  },
+  {
+   "sku": "RG152",
+   "image_url": "https://assets.myworkwear.co.uk/products/2614/RG152_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/regatta-professional-venturer-3-layer-hooded-softshell-jacket",
+   "page_name": "Regatta Professional Venturer 3-layer hooded softshell jacket"
+  },
+  {
+   "sku": "R121A",
+   "image_url": "https://assets.myworkwear.co.uk/products/2761/R121A_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/3471-result-classic-soft-shell-jacket-rs121m.html",
+   "page_name": "Result Classic softshell jacket"
+  },
+  {
+   "sku": "R231M",
+   "image_url": "https://assets.myworkwear.co.uk/products/2830/5c5c3e3deb9f5b1c75ce72ab5f085e2d-standard.webp",
+   "colour": "Black / Black",
+   "page_url": "https://www.myworkwear.co.uk/2898-result-core-printable-soft-shell-jacket-rs231m.html",
+   "page_name": "Result Core Printable softshell with recycled fleece inner"
+  },
+  {
+   "sku": "PR810",
+   "image_url": "https://assets.myworkwear.co.uk/products/2351/PR810_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/premier-windchecker-printable-and-recycled-softshell-jacket",
+   "page_name": "Premier Windchecker® printable and recycled softshell jacket"
+  },
+  {
+   "sku": "RX530",
+   "image_url": "https://assets.myworkwear.co.uk/products/2397/RX530_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/12262-prortx-pro-three-layer-softshell-jacket-rx530.html",
+   "page_name": "ProRTX Pro three-layer softshell jacket"
+  },
+  {
+   "sku": "J140M",
+   "image_url": "https://assets.myworkwear.co.uk/products/3131/5c5c3e3deb9f5b1c75ce34df2006d8e0-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/russell-europe-softshell-jacket",
+   "page_name": "Russell Athletic Softshell jacket"
+  },
+  {
+   "sku": "R911M",
+   "image_url": "https://assets.myworkwear.co.uk/products/2875/R911M_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://myworkwear.co.uk/12297-result-genuine-recycled-recycled-3-layer-printable-hooded-softshell-r911m.html",
+   "page_name": "Result Recycled Recycled 3-layer printable hooded softshell"
+  },
+  {
+   "sku": "SN131",
+   "image_url": "https://assets.myworkwear.co.uk/products/2740/5c5c3e3deb9f5b1c75ce8dc59052da74-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/regatta-professional-womens-ablaze-printable-softshell",
+   "page_name": "Regatta Professional Women's Ablaze printable softshell"
+  },
+  {
+   "sku": "R901M",
+   "image_url": "https://assets.myworkwear.co.uk/products/2862/R901M_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/result-genuine-recycled-mens-recycled-2-layer-printable-softshell-jacket",
+   "page_name": "Result Recycled Men's recycled 2-layer printable softshell jacket"
+  },
+  {
+   "sku": "RG073",
+   "image_url": "https://assets.myworkwear.co.uk/products/2586/5c5c3e3deb9f5b1c75ce7c196c8e6aab-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/regatta-professional-classic-softshell",
+   "page_name": "Regatta Professional Classic softshell"
+  },
+  {
+   "sku": "R900X",
+   "image_url": "https://assets.myworkwear.co.uk/products/2859/R900X_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/result-genuine-recycled-recycled-3-layer-printable-softshell-jacket",
+   "page_name": "Result Recycled Recycled 3-layer printable softshell jacket"
+  },
+  {
+   "sku": "ST201",
+   "image_url": "https://assets.myworkwear.co.uk/products/3562/ST201_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/stormtech-women-s-narvik-softshell",
+   "page_name": "Stormtech Women’s Narvik softshell"
+  },
+  {
+   "sku": "J040M",
+   "image_url": "https://assets.myworkwear.co.uk/products/3126/5c5c3e3deb9f5b1c75ce347be5bd1037-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/russell-europe-smart-softshell-jacket",
+   "page_name": "Russell Athletic Smart softshell jacket"
+  },
+  {
+   "sku": "RG594",
+   "image_url": "https://assets.myworkwear.co.uk/products/2709/RG594_Black_ClassicRed_FT-standard.webp",
+   "colour": "Black / Classic Red",
+   "page_url": "https://www.myworkwear.co.uk/regatta-professional-navigate-2-layer-hooded-softshell-jacket",
+   "page_name": "Regatta Professional Navigate 2-layer hooded softshell jacket"
+  },
+  {
+   "sku": "J140F",
+   "image_url": "https://assets.myworkwear.co.uk/products/3130/5c5c3e3deb9f5b1c75ce34d0e381e0b3-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/russell-europe-womens-softshell-jacket",
+   "page_name": "Russell Athletic Women's softshell jacket"
+  },
+  {
+   "sku": "RG089",
+   "image_url": "https://assets.myworkwear.co.uk/products/2592/5c5c3e3deb9f5b1c75ce7c7981b21202-standard.webp",
+   "colour": "Navy",
+   "page_url": "https://www.myworkwear.co.uk/regatta-professional-reid-softshell",
+   "page_name": "Regatta Professional Reid softshell"
+  },
+  {
+   "sku": "R124A",
+   "image_url": "https://assets.myworkwear.co.uk/products/3007/5c5c3e3deb9f5b1c75ce6f6c1892bb27-standard.webp",
+   "colour": "Black / Black",
+   "page_url": "https://www.myworkwear.co.uk/result-workguard-ripstop-softshell-workwear-jacket",
+   "page_name": "Result Workguard Ripstop softshell workwear jacket"
+  },
+  {
+   "sku": "SH026",
+   "image_url": "https://assets.myworkwear.co.uk/products/3263/SH026_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/scruffs-trade-flex-softshell-jacket",
+   "page_name": "Scruffs Trade Flex softshell jacket"
+  },
+  {
+   "sku": "YK040",
+   "image_url": "https://assets.myworkwear.co.uk/products/4038/5c5c3e3deb9f5b1c75cea5161aac79dd-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/yoko-hi-vis-softshell-jacket-hvk09",
+   "page_name": "Yoko Hi-vis softshell jacket (HVK09)"
+  },
+  {
+   "sku": "R907X",
+   "image_url": "https://assets.myworkwear.co.uk/products/2870/R907X_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/result-genuine-recycled-recycled-microfleece-jacket",
+   "page_name": "Result Recycled Recycled microfleece jacket"
+  },
+  {
+   "sku": "R903X",
+   "image_url": "https://assets.myworkwear.co.uk/products/2865/R903X_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/result-genuine-recycled-recycled-fleece-polarthermic-jacket",
+   "page_name": "Result Recycled Recycled fleece polarthermic jacket"
+  },
+  {
+   "sku": "RX402",
+   "image_url": "https://assets.myworkwear.co.uk/products/2393/5c5c3e3deb9f5b1c75ce849715cc22db-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/prortx-pro-fleece",
+   "page_name": "ProRTX Pro fleece"
+  },
+  {
+   "sku": "8700M",
+   "image_url": "https://assets.myworkwear.co.uk/products/3115/5c5c3e3deb9f5b1c75cded0f018595fb-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/russell-europe-full-zip-outdoor-fleece",
+   "page_name": "Russell Athletic Full-zip outdoor fleece"
+  },
+  {
+   "sku": "RG134",
+   "image_url": "https://assets.myworkwear.co.uk/products/2606/5c5c3e3deb9f5b1c75ce7d0a227307ce-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/regatta-professional-zip-neck-microfleece",
+   "page_name": "Regatta Professional Zip-neck microfleece"
+  },
+  {
+   "sku": "R220X",
+   "image_url": "https://assets.myworkwear.co.uk/products/2816/R220X_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/result-core-norse-outdoor-fleece",
+   "page_name": "Result Core Norse outdoor fleece"
+  },
+  {
+   "sku": "8740M",
+   "image_url": "https://assets.myworkwear.co.uk/products/3117/5c5c3e3deb9f5b1c75cded4457f83fbf-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/russell-europe-zip-outdoor-fleece",
+   "page_name": "Russell Athletic ¼-zip outdoor fleece"
+  },
+  {
+   "sku": "55000",
+   "image_url": "https://assets.myworkwear.co.uk/products/6137/55000-BLK-FRONT-thumbnail.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/sols-north-fleece-jacket",
+   "page_name": "SOL'S North Fleece Jacket"
+  },
+  {
+   "sku": "RX401",
+   "image_url": "https://assets.myworkwear.co.uk/products/2392/5c5c3e3deb9f5b1c75ce8490796e5959-standard.webp",
+   "colour": "Black",
+   "page_url": "https://myworkwear.co.uk/6860-pro-rtx-pro-micro-fleece-jacket-rx401.html",
+   "page_name": "ProRTX Pro microfleece"
+  },
+  {
+   "sku": "RG123",
+   "image_url": "https://assets.myworkwear.co.uk/products/2602/5c5c3e3deb9f5b1c75ce7cebd15f17d6-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/3768-regatta-ladies-thor-iii-fleece-jacket-rg123.html",
+   "page_name": "Regatta Professional Women's Thor III fleece"
+  },
+  {
+   "sku": "R114X",
+   "image_url": "https://assets.myworkwear.co.uk/products/2794/5c5c3e3deb9f5b1c75ce6ed7887b53ba-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/1811-result-core-micro-fleece-jacket-rs114m.html",
+   "page_name": "Result Core Core microfleece jacket"
+  },
+  {
+   "sku": "RG362",
+   "image_url": "https://assets.myworkwear.co.uk/products/2561/RG362_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/8878-regatta-honestly-made-recycled-half-zip-fleece-rg2102.html",
+   "page_name": "Regatta Honestly Made Honestly made recycled half zip fleece"
+  },
+  {
+   "sku": "R330X",
+   "image_url": "https://assets.myworkwear.co.uk/products/3030/5c5c3e3deb9f5b1c75ce73f606827f7d-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/result-workguard-work-guard-heavy-duty-microfleece",
+   "page_name": "Result Workguard Work-Guard heavy-duty microfleece"
+  },
+  {
+   "sku": "RG120",
+   "image_url": "https://assets.myworkwear.co.uk/products/2600/5c5c3e3deb9f5b1c75ce7cd5c3b0f33a-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/regatta-professional-overhead-fleece",
+   "page_name": "Regatta Professional Overhead fleece"
+  },
+  {
+   "sku": "RG352",
+   "image_url": "https://assets.myworkwear.co.uk/products/2555/5dfabf8c6aa61163fd001cab-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/regatta-honestly-made-honestly-made-recycled-full-zip-fleece",
+   "page_name": "Regatta Honestly Made Honestly Made recycled full-zip fleece"
+  },
+  {
+   "sku": "RG138",
+   "image_url": "https://assets.myworkwear.co.uk/products/2607/5c5c3e3deb9f5b1c75ce7d16d9f0ce6c-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/regatta-professional-full-zip-microfleece",
+   "page_name": "Regatta Professional Full-zip microfleece"
+  },
+  {
+   "sku": "PR832",
+   "image_url": "https://assets.myworkwear.co.uk/products/2363/PR832_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/premier-women-s-recyclight-full-zip-microfleece",
+   "page_name": "Premier Women's 'Recyclight' full-zip microfleece"
+  },
+  {
+   "sku": "RG545",
+   "image_url": "https://assets.myworkwear.co.uk/products/2694/RG545_Ash_Black_FT-standard.webp",
+   "colour": "Ash / Black",
+   "page_url": "https://www.myworkwear.co.uk/12290-regatta-professional-e-volve-unisex-knit-effect-stretch-mid-layer-rg545.html",
+   "page_name": "Regatta Professional E-Volve unisex knit-effect stretch mid-layer"
+  },
+  {
+   "sku": "3200",
+   "image_url": "https://assets.myworkwear.co.uk/products/6333/3200bkh-thumbnail.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/fleeces-orn-albatross-fleece",
+   "page_name": "ORN Orn Albatross Fleece"
+  },
+  {
+   "sku": "SS402",
+   "image_url": "https://assets.myworkwear.co.uk/products/1542/5c5c3e3deb9f5b1c75ce918299926f82-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/fruit-of-the-loom-65-35-polo",
+   "page_name": "Fruit of the Loom 65/35 Polo"
+  },
+  {
+   "sku": "HB475",
+   "image_url": "https://assets.myworkwear.co.uk/products/1624/5c5c3e3deb9f5b1c75ce314c06de33fb-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/henbury-coolplus-polo-shirt",
+   "page_name": "Henbury Coolplus® polo shirt"
+  },
+  {
+   "sku": "SS255",
+   "image_url": "https://assets.myworkwear.co.uk/products/1532/5c5c3e3deb9f5b1c75ce9109ade83c97-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/fruit-of-the-loom-premium-polo",
+   "page_name": "Fruit of the Loom Premium polo"
+  },
+  {
+   "sku": "KK403",
+   "image_url": "https://assets.myworkwear.co.uk/products/1815/5c5c3e3deb9f5b1c75ce4d03690366c7-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/kustom-kit-klassic-polo-with-superwash-600c-classic-fit",
+   "page_name": "Kustom Kit Klassic polo with Superwash® 60°C (classic fit)"
+  },
+  {
+   "sku": "HB400",
+   "image_url": "https://assets.myworkwear.co.uk/products/1618/5c5c3e3deb9f5b1c75ce30b2d8acc67c-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/henbury-65-35-classic-pique-polo-shirt",
+   "page_name": "Henbury 65/35 Classic piqué polo shirt"
+  },
+  {
+   "sku": "KK475",
+   "image_url": "https://assets.myworkwear.co.uk/products/1827/5c5c3e3deb9f5b1c75ce4d88412de02c-standard.webp",
+   "colour": "Black / Gold / White",
+   "page_url": "https://www.myworkwear.co.uk/kustom-kit-track-polo-classic-fit",
+   "page_name": "Kustom Kit Track polo (classic fit)"
+  },
+  {
+   "sku": "HB476",
+   "image_url": "https://assets.myworkwear.co.uk/products/1625/5c5c3e3deb9f5b1c75ce316eb7de0708-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/henbury-womens-coolplus-polo-shirt",
+   "page_name": "Henbury Women's Coolplus® polo shirt"
+  },
+  {
+   "sku": "NB52M",
+   "image_url": "https://assets.myworkwear.co.uk/products/2087/5c5c3e3deb9f5b1c75ce5b44ed834844-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/11102-nimbus-harvard-stretch-deluxe-polo-shirt-nb52m.html",
+   "page_name": "Nimbus Harvard classic – stretch deluxe polo"
+  },
+  {
+   "sku": "SS029",
+   "image_url": "https://assets.myworkwear.co.uk/products/1504/SS029_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/fruit-of-the-loom-original-polo",
+   "page_name": "Fruit of the Loom Original polo"
+  },
+  {
+   "sku": "AQ010",
+   "image_url": "https://assets.myworkwear.co.uk/products/358/5cc054c3ace8be659900007c186944a1-standard.webp",
+   "colour": "Heather Black",
+   "page_url": "https://www.myworkwear.co.uk/10235-asquith-fox-men-s-polo-aq010.html",
+   "page_name": "The Asquith & Fox polo"
+  },
+  {
+   "sku": "KK703",
+   "image_url": "https://assets.myworkwear.co.uk/products/1840/5c5c3e3deb9f5b1c75ce4e40a240d4fb-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/5576-kustom-kit-ladies-klassic-pique-polo-shirt-k703.html",
+   "page_name": "Kustom Kit Klassic polo women's with Superwash® 60°C (classic fit)"
+  },
+  {
+   "sku": "SS204",
+   "image_url": "https://assets.myworkwear.co.uk/products/1524/5c5c3e3deb9f5b1c75ce90949c0a07ff-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/fruit-of-the-loom-heavyweight-65-35-polo",
+   "page_name": "Fruit of the Loom Heavyweight 65/35 polo"
+  },
+  {
+   "sku": "J577M",
+   "image_url": "https://assets.myworkwear.co.uk/products/3166/5c5c3e3deb9f5b1c75ce395840c3233f-standard.webp",
+   "colour": "Black",
+   "page_url": "https://myworkwear.co.uk/2347-russell-ultimate-cotton-pique-polo-shirt-577m.html",
+   "page_name": "Russell Athletic Ultimate classic cotton polo"
+  },
+  {
+   "sku": "LV370",
+   "image_url": "https://assets.myworkwear.co.uk/products/1230/LV370_Black_Black_FT-standard.webp",
+   "colour": "Black / Black",
+   "page_url": "https://www.myworkwear.co.uk/5590-finden-and-hales-performance-piped-polo-shirt-lv370.html",
+   "page_name": "Finden + Hales Piped performance polo"
+  },
+  {
+   "sku": "J599M",
+   "image_url": "https://assets.myworkwear.co.uk/products/3167/5c5c3e3deb9f5b1c75ce39732eae37f5-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/russell-europe-hard-wearing-600c-wash-polo",
+   "page_name": "Russell Athletic Hard-wearing 60°C wash polo"
+  },
+  {
+   "sku": "10571",
+   "image_url": "https://assets.myworkwear.co.uk/products/6077/10571-BLK-FRONT-thumbnail.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/5764-sol-s-prime-poly-cotton-pique-polo-shirt-10571.html",
+   "page_name": "SOL'S Prime Poly/Cotton Piqué Polo Shirt"
+  },
+  {
+   "sku": "RG524",
+   "image_url": "https://assets.myworkwear.co.uk/products/2687/5c5c3e3deb9f5b1c75ce7f9e81a2d7c0-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/2760-regatta-standout-coolweave-pique-polo-shirt-rg525.html",
+   "page_name": "Regatta Professional Coolweave polo"
+  },
+  {
+   "sku": "SS212",
+   "image_url": "https://assets.myworkwear.co.uk/products/1525/5c5c3e3deb9f5b1c75ce90a7497a3664-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/fruit-of-the-loom-womens-65-35-polo",
+   "page_name": "Fruit of the Loom Women's 65/35 polo"
+  },
+  {
+   "sku": "R460X",
+   "image_url": "https://assets.myworkwear.co.uk/products/3040/R460X_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://myworkwear.co.uk/9679-result-work-guard-kane-safety-dealer-boots-rs460.html",
+   "page_name": "Result Workguard Kane safety dealer boot"
+  },
+  {
+   "sku": "R456X",
+   "image_url": "https://assets.myworkwear.co.uk/products/3036/5c73dacf0d4a324ca1000037ac7bc542-standard.webp",
+   "colour": "Black",
+   "page_url": "https://myworkwear.co.uk/7436-result-work-guard-all-black-safety-trainers-rs456.html",
+   "page_name": "Result Workguard All-black safety trainer"
+  },
+  {
+   "sku": "RG481",
+   "image_url": "https://assets.myworkwear.co.uk/products/2550/RG481_Black_Orange_FT-standard.webp",
+   "colour": "Black / Orange",
+   "page_url": "https://www.myworkwear.co.uk/13192-regatta-high-visibility-hi-vis-x-pro-t-shirt-class-1-rg481.html",
+   "page_name": "Regatta High Visibility Hi-Vis X-Pro T-shirt (Class 1)"
+  },
+  {
+   "sku": "YK034",
+   "image_url": "https://assets.myworkwear.co.uk/products/4036/YK034_Orange_Navy_FT-standard.webp",
+   "colour": "Orange / Navy",
+   "page_url": "https://www.myworkwear.co.uk/8960-yoko-hi-vis-two-tone-t-shirt-yk013.html",
+   "page_name": "Yoko Hi-vis two-tone t-shirt (HVJ400)"
+  },
+  {
+   "sku": "YK033",
+   "image_url": "https://assets.myworkwear.co.uk/products/4035/5c5c3e3deb9f5b1c75cea514e3934e63-standard.webp",
+   "colour": "Orange",
+   "page_url": "https://www.myworkwear.co.uk/8702-yoko-hi-vis-long-sleeve-t-shirt-yk012.html",
+   "page_name": "Yoko Hi-vis long sleeve t-shirt (HVJ420)"
+  },
+  {
+   "sku": "SH034",
+   "image_url": "https://assets.myworkwear.co.uk/products/3270/SH034_Black_FT-standard.webp",
+   "colour": "Black Graphite",
+   "page_url": "https://www.myworkwear.co.uk/11380-scruffs-trade-flex-holster-shorts-sh034.html",
+   "page_name": "Scruffs Trade Flex holster shorts"
+  },
+  {
+   "sku": "2050",
+   "image_url": "https://assets.myworkwear.co.uk/products/6315/2050bkh-thumbnail.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/orn-orn-condor-combat-shorts",
+   "page_name": "ORN Condor Combat Shorts"
+  },
+  {
+   "sku": "2000R",
+   "image_url": "https://assets.myworkwear.co.uk/products/6314/2000Rbkh-thumbnail.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/12754-hawk-earthpro-shorts-2000r.html",
+   "page_name": "ORN Hawk EarthPro® GRS Shorts"
+  },
+  {
+   "sku": "RG237",
+   "image_url": "https://assets.myworkwear.co.uk/products/2647/5c5c3e3deb9f5b1c75ce7e9613a836d3-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/regatta-professional-pro-cargo-shorts",
+   "page_name": "Regatta Professional Pro cargo shorts"
+  },
+  {
+   "sku": "SH080",
+   "image_url": "https://assets.myworkwear.co.uk/products/3280/SH080_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/11390-scruffs-clip-belt-sh080.html",
+   "page_name": "Scruffs Clip belt"
+  },
+  {
+   "sku": "SH031",
+   "image_url": "https://assets.myworkwear.co.uk/products/3268/SH031_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/11377-scruffs-trade-stretch-belt-sh031.html",
+   "page_name": "Scruffs Trade stretch belt"
+  }
+ ],
+ "missing": [
+  "2560",
+  "2200R",
+  "2900",
+  "2300R",
+  "R237X",
+  "ST200",
+  "R911F",
+  "RG150",
+  "RG160",
+  "4200",
+  "4280",
+  "ST171",
+  "RG649",
+  "R905X",
+  "54500",
+  "PR830",
+  "3260",
+  "SH073",
+  "TJ001",
+  "RX102",
+  "TJ009",
+  "RG663",
+  "JC043",
+  "KK460",
+  "RG579",
+  "PW_B1500",
+  "PW_B1007",
+  "PW_FC32",
+  "PW_FT08",
+  "PW_B1051A",
+  "YK025",
+  "RG475",
+  "R309X",
+  "RG366",
+  "YK001"
+ ]
+}
