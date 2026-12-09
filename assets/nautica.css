@@ -1,0 +1,123 @@
+.nautica-page,
+.nautica-feature {
+  --surface: #11222b;
+  --line: #30464f;
+  --muted: #bdcbd1;
+  --accent: #78cdbb;
+  --accent-strong: #9ae5d4;
+  --accent-soft: rgb(120 205 187 / 13%);
+}
+
+.nautica-page {
+  --bg: #0a171f;
+}
+
+.nautica-page .site-nav [aria-current="true"] {
+  border-bottom-color: var(--accent);
+  color: var(--ink);
+}
+
+.nautica-hero {
+  padding-block: clamp(40px, 7vw, 92px);
+  background: radial-gradient(ellipse at 75% 25%, #1c333d, var(--bg) 70%);
+}
+
+.nautica-hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 56px);
+}
+
+.nautica-hero h1 {
+  max-width: 8ch;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(52px, 7vw, 100px);
+  font-weight: 400;
+  line-height: .94;
+}
+
+.nautica-name {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.nautica-compass {
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+}
+
+.nautica-compass::before {
+  content: '';
+  width: 8px;
+  height: 17px;
+  background: linear-gradient(currentColor 50%, #4b8b85 50%);
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+  transform: rotate(32deg);
+}
+
+.nautica-portrait {
+  margin: 0;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.nautica-portrait img,
+.nautica-feature img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.nautica-portrait figcaption {
+  padding: 10px 14px;
+  color: var(--muted);
+  font-size: .8125rem;
+}
+
+.nautica-research .card {
+  min-height: 0;
+}
+
+.nautica-feature-section {
+  scroll-margin-top: 68px;
+}
+
+.nautica-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: stretch;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.nautica-feature img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.nautica-feature-copy {
+  align-self: center;
+  padding: clamp(20px, 4vw, 56px);
+}
+
+@media (max-width: 740px) {
+  .nautica-hero-layout,
+  .nautica-feature {
+    grid-template-columns: 1fr;
+  }
+
+  .nautica-hero h1 {
+    max-width: none;
+  }
+
+  .nautica-feature img {
+    height: auto;
+  }
+}
