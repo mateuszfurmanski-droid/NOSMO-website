@@ -288,6 +288,12 @@
       "summary": "See hv-stonekit-84628.",
       "blocker": "OWNER HOLD: do not contact Strauss. Proof approval / chargeable setup requires owner authorisation.",
       "ownerHold": "2026-12-08 owner decision (relayed 2026-12-09, Ref NOS-1209-M0): Strauss is not being pursued; no further messages, proof approval or production without a new owner decision. Note: follow-up C2 was sent 2026-12-09 10:26 after this hold was relayed - no further mail to Strauss."
+    },
+    {
+      "supplier": "MyWorkwear (Portwest)",
+      "date": "2026-12-09",
+      "summary": "Size ranges confirmed, price per unit does not change by size: ES478 XS-6XL; ES477 XS-6XL; RT23 XS-2XL (size M out of stock until January 2027); PW310 S-4XL; DX413 S-6XL. Stock depends on live levels at order time. Gloves (ex VAT, delivery GBP 5.99 ex VAT per parcel, white-label direct delivery possible): A120 5/10 pairs 2.95/5.30 (XXS-3XL); A146 22.20/40.00 (S-3XL); A320 4.00/7.20 (S-2XL); A340 7.20/13.00 (XXXS-XXL); A350 11.55/20.80 (XS-3XL, poor stock until end Jan 2027); A622 17.60/31.70 (S-3XL); A625 20.35/36.60 (S-XXL); A700 27.75/50.00 (M-XXL). Current shop glove prices checked against these costs: all above cost incl. VAT and delivery (5-pack margins thin, GBP 0.94-1.26 on A120/A146/A320/A350 before payment fees).",
+      "blocker": "Paid logo set-up still requires owner authorisation; RT23 size M unavailable until Jan 2027."
     }
   ]
 }
