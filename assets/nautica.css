@@ -12,6 +12,29 @@
   --bg: #0a171f;
 }
 
+.nautica-brand {
+  position: relative;
+}
+
+.nautica-brand .brand-logo {
+  clip-path: inset(0 0 0 24%);
+}
+
+.nautica-brand .nautica-compass {
+  position: absolute;
+  left: 4%;
+  width: 15%;
+  height: auto;
+  aspect-ratio: 1;
+  color: var(--accent-strong);
+}
+
+.nautica-page .nav-toggle {
+  width: auto;
+  min-width: 44px;
+  padding-inline: 9px;
+}
+
 .nautica-page .site-nav [aria-current="true"] {
   border-bottom-color: var(--accent);
   color: var(--ink);
