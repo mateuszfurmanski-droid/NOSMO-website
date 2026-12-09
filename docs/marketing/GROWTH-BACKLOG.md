@@ -1,6 +1,6 @@
 # NOSMO Growth & Marketing — working queue
 
-Updated: 2026-12-08. Budget: GBP 0 unless separately authorised. This is a shared working branch, not a release. Public repository: no credentials, customer data, private correspondence or confidential material.
+Updated: 2026-12-09. Budget: GBP 0 unless separately authorised. This is a shared working branch, not a release. Public repository: no credentials, customer data, private correspondence or confidential material.
 
 ## Operating rules
 - Prioritise UK construction crews and a first legitimate apparel sale; then expand NOSMO software discovery.
@@ -19,7 +19,7 @@ Updated: 2026-12-08. Budget: GBP 0 unless separately authorised. This is a share
 | SALES-01 | P0 | Claude | OCCUPIED | Verify sellable UK SKUs, landed costs, returns, direct dispatch and branding/certification evidence; separate confirmed and draft. |
 | SEO-04 | P1 | GPT | REVIEW | Four existing page-intent mappings, distinct English copy/FAQ, competitor research; search volume and ranking unverified. |
 | SEO-05 | P1 | GPT | READY | Audit mobile speed, titles, H1, alt text, navigation, crawlable product links and structured data; do not invent Offer/price/availability. |
-| FREE-01 | P1 | GPT/Claude | READY | Google Merchant Center free listings UK: audit actual checkout, returns, shipping, accurate SKU/price/stock and unique landing pages. Only eligible purchasable offers; no account changes or feed submission without review. |
+| FREE-01 | P1 | GPT | IN PROGRESS | Google Merchant Center free listings UK: audit actual checkout, returns, shipping, accurate SKU/price/stock and unique landing pages. Only eligible purchasable offers; no account changes or feed submission without review. |
 | FREE-02 | P1 | Dot | READY | Set up read-only checklist for Bing Webmaster Tools and Google Search Console; verify ownership and submit approved sitemap only after permission. |
 | SOCIAL-01 | P1 | Muse | READY | Draft three English organic posts + reusable vertical and square designs for LinkedIn, Instagram and relevant permitted UK trade groups; use approved product images and truthful CTA. No posting without approval. |
 | SOCIAL-02 | P2 | Claude | READY | Identify relevant free UK trade directories, partners and associations; verify listing terms and eligibility. Draft useful outreach, no mass messaging. |
@@ -52,3 +52,5 @@ Task ID / owner / status / branch & commit / files / verification evidence / blo
 - SEO-04 / GPT / claimed 2026-12-08 08:45 UTC / branch `marketing/seo-04-20261208` / public competitor and search-intent analysis, draft only.
 
 - SEO-04 / GPT / REVIEW / [UK search intent and copy](https://github.com/mateuszfurmanski-droid/NOSMO-website/blob/marketing/seo-04-20261208/docs/marketing/SEO-04-UK-SEARCH-INTENT.md) / commit `232822355d9d7aff6544030664a4baa144e3ec92` / checked four current source heads and public competitors; draft only. Next: review metadata patch against latest main, verify four public URLs and canonical/robots; no product changes.
+
+- FREE-01 / GPT / claimed 2026-12-09 08:35 UTC / `marketing/free-01-20261209` / read-only Merchant Center eligibility and catalogue purchase-flow audit; documentation only, no commercial SKU changes.
