@@ -1,0 +1,497 @@
+.project-directory {
+  margin-block: clamp(42px, 6vw, 76px);
+  scroll-margin-top: 92px;
+}
+
+.project-directory-heading p {
+  margin-bottom: 24px;
+}
+
+.project-directory-grid,
+.robotics-concept-grid,
+.greenloop-archive-materials,
+.nautical-concepts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.project-preview {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--preview-line);
+  background: var(--preview-bg);
+  color: var(--preview-ink);
+  text-decoration: none;
+}
+
+.preview-nautical {
+  --preview-bg: #102e39;
+  --preview-line: #375963;
+  --preview-ink: #f0faf8;
+  --preview-muted: #c7dedf;
+  --preview-accent: #9ce4cf;
+}
+
+.preview-greenloop {
+  --preview-bg: #f0f1e7;
+  --preview-line: #b7c3a8;
+  --preview-ink: #152a1c;
+  --preview-muted: #405642;
+  --preview-accent: #356236;
+}
+
+.preview-robotics {
+  --preview-bg: #21211f;
+  --preview-line: #514d3e;
+  --preview-ink: #f6f3eb;
+  --preview-muted: #d1cdc3;
+  --preview-accent: #f0c777;
+}
+
+.project-preview-image {
+  display: block;
+  width: 100%;
+  height: 184px;
+  object-fit: cover;
+}
+
+.preview-nautical .project-preview-image {
+  object-position: 50% 43%;
+}
+
+.preview-greenloop .project-preview-image {
+  padding: 10px 0;
+  background: #fff;
+  object-fit: contain;
+}
+
+.preview-robotics .project-preview-image {
+  object-position: 50% 60%;
+}
+
+.project-preview-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: start;
+  padding: 22px;
+}
+
+.project-label {
+  margin: 0 0 10px;
+  color: var(--preview-accent, var(--project-accent));
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.project-preview h3 {
+  margin-bottom: 8px;
+  font-size: clamp(25px, 3vw, 36px);
+}
+
+.preview-nautical h3 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+
+.preview-robotics h3 {
+  font-family: ui-monospace, Consolas, monospace;
+}
+
+.project-preview p {
+  margin-bottom: 20px;
+  color: var(--preview-muted);
+}
+
+.project-preview-link {
+  margin-top: auto;
+  border-bottom: 1px solid transparent;
+  color: var(--preview-accent);
+  font-size: .9rem;
+  font-weight: 750;
+}
+
+.project-preview:hover .project-preview-link,
+.project-preview:focus-visible .project-preview-link {
+  border-color: currentColor;
+}
+
+.project-page .page {
+  background: var(--project-bg);
+  color: var(--project-ink);
+}
+
+.project-intro {
+  padding-block: clamp(24px, 5vw, 74px);
+}
+
+.project-intro h1 {
+  margin-bottom: .25em;
+  font-size: clamp(3.1rem, 9vw, 7.25rem);
+}
+
+.project-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  margin-bottom: clamp(20px, 4vw, 46px);
+  color: var(--project-muted);
+  font-size: .88rem;
+  font-weight: 700;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.project-back:hover {
+  color: var(--project-ink);
+}
+
+.project-lockup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.project-wordmark {
+  display: block;
+  width: 120px;
+  height: auto;
+}
+
+.project-mark {
+  flex: none;
+  color: var(--project-accent);
+}
+
+.software-lockup {
+  gap: 8px;
+  margin-bottom: 12px;
+  color: #96bbff;
+  font-size: .78rem;
+  font-weight: 750;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.software-lockup .project-wordmark {
+  width: 90px;
+}
+
+.software-brain {
+  flex: none;
+  width: 34px;
+  height: 35px;
+  background: url("/assets/NOSMO_LOGO_LONG.jpeg") -8px -15px / 175px auto no-repeat;
+  mix-blend-mode: screen;
+}
+
+.project-lead {
+  max-width: 36rem;
+  margin-bottom: 0;
+  color: var(--project-muted);
+  font-size: clamp(1rem, 2vw, 1.23rem);
+  line-height: 1.65;
+}
+
+.project-detail-section {
+  padding-block: clamp(32px, 6vw, 70px);
+  border-bottom: 1px solid var(--project-line);
+  scroll-margin-top: 74px;
+}
+
+.project-detail-section:last-child {
+  border-bottom: 0;
+}
+
+.project-detail-section h2 {
+  margin-bottom: 28px;
+  font-size: clamp(1.9rem, 4.6vw, 3.2rem);
+}
+
+.project-detail-section p,
+.project-detail-section dd {
+  margin: 0;
+  color: var(--project-muted);
+}
+
+.project-nautical {
+  --project-bg: #0b2431;
+  --project-ink: #f3fbfa;
+  --project-muted: #c4d9de;
+  --project-line: #3c5965;
+  --project-accent: #a1e4d7;
+}
+
+.nautical-hero {
+  border-bottom: 1px solid var(--project-line);
+  background: radial-gradient(ellipse at 70% 0%, #194857, #0c2531 70%);
+}
+
+.nautical-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  gap: clamp(22px, 5vw, 76px);
+  align-items: center;
+}
+
+.project-nautical h1,
+.project-nautical h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: -.035em;
+}
+
+.nautical-gallery-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 26px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--project-accent);
+  color: var(--project-accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nautical-main-photo,
+.nautical-gallery-grid figure {
+  margin: 0;
+}
+
+.nautical-main-photo {
+  padding-block: clamp(22px, 5vw, 55px);
+}
+
+.nautical-main-photo img,
+.nautical-gallery-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.nautical-main-photo img {
+  border: 1px solid #77a0a9;
+}
+
+.nautical-main-photo figcaption,
+.nautical-gallery-grid figcaption {
+  padding-top: 10px;
+  color: var(--project-muted);
+  font-size: .83rem;
+}
+
+.nautical-concepts,
+.robotics-notes {
+  margin: 0;
+}
+
+.nautical-concepts div {
+  padding: 18px 10px 0 0;
+  border-top: 1px solid var(--project-line);
+}
+
+.nautical-concepts dt,
+.robotics-notes dt {
+  margin-bottom: 8px;
+  font-weight: 800;
+}
+
+.nautical-gallery-grid {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  gap: 18px;
+}
+
+.nautical-gallery-grid img {
+  height: clamp(260px, 39vw, 440px);
+  object-fit: cover;
+}
+
+.nautical-gallery-grid figure:first-child img {
+  object-position: 50% 52%;
+}
+
+.project-greenloop {
+  --project-bg: #f1f2e9;
+  --project-ink: #1c3122;
+  --project-muted: #405642;
+  --project-line: #b8c7ad;
+  --project-accent: #345e39;
+}
+
+.greenloop-archive-hero {
+  border-bottom: 1px solid var(--project-line);
+  background: #e5ebdb;
+  scroll-margin-top: 74px;
+}
+
+.greenloop-archive-grid {
+  display: grid;
+  grid-template-columns: 1fr minmax(190px, .6fr);
+  gap: clamp(22px, 5vw, 75px);
+  align-items: center;
+}
+
+.greenloop-archive-grid h1 {
+  font-size: clamp(2.9rem, 8vw, 6.6rem);
+}
+
+.greenloop-archive-mark {
+  display: grid;
+  min-height: 240px;
+  padding: 18px;
+  place-items: center;
+}
+
+.greenloop-archive-mark img {
+  display: block;
+  width: min(234px, 100%);
+  aspect-ratio: 1;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.greenloop-archive-flow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  gap: 1px;
+  border: 1px solid var(--project-line);
+  background: var(--project-line);
+  list-style: none;
+  counter-reset: processing-step;
+}
+
+.greenloop-archive-flow li {
+  counter-increment: processing-step;
+  min-width: 0;
+  padding: 17px;
+  background: #f8f9f1;
+  font-weight: 750;
+}
+
+.greenloop-archive-flow li::before {
+  content: counter(processing-step, decimal-leading-zero);
+  display: block;
+  margin-bottom: 5px;
+  color: var(--project-accent);
+  font-family: ui-monospace, Consolas, monospace;
+}
+
+.greenloop-archive-materials article {
+  padding: 17px 10px 0 0;
+  border-top: 1px solid var(--project-line);
+}
+
+.project-robotics {
+  --project-bg: #1c1d1d;
+  --project-ink: #f5f1e8;
+  --project-muted: #cecbc2;
+  --project-line: #535047;
+  --project-accent: #f0c777;
+}
+
+.robotics-archive-hero {
+  border-bottom: 1px solid var(--project-line);
+  background:
+    linear-gradient(90deg, #202120 18%, transparent),
+    linear-gradient(#e9ce9b12 1px, transparent 1px),
+    linear-gradient(90deg, #e9ce9b12 1px, transparent 1px),
+    #262624;
+  background-size: auto, 28px 28px, 28px 28px, auto;
+}
+
+.project-robotics h1,
+.project-robotics h2,
+.robotics-concept h3 {
+  font-family: ui-monospace, Consolas, monospace;
+}
+
+.robotics-concept {
+  min-width: 0;
+  border: 1px solid var(--project-line);
+  background: #252624;
+}
+
+.robotics-concept img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
+
+.robotics-concept > div {
+  padding: 15px;
+}
+
+.robotics-concept .rd-image-zoom::after {
+  content: "Enlarge";
+}
+
+.robotics-notes div {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  gap: 16px;
+  padding-block: 12px;
+  border-top: 1px solid var(--project-line);
+}
+
+.robotics-notes dt {
+  margin-bottom: 0;
+}
+
+@media (max-width: 720px) {
+  .project-directory-grid,
+  .robotics-concept-grid,
+  .greenloop-archive-materials,
+  .nautical-concepts,
+  .nautical-hero-grid,
+  .nautical-gallery-grid,
+  .greenloop-archive-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .nautical-hero-grid,
+  .greenloop-archive-grid {
+    gap: 0;
+  }
+
+  .nautical-main-photo {
+    padding-top: 0;
+  }
+
+  .greenloop-archive-mark {
+    justify-items: start;
+    min-height: 0;
+    padding: 0 0 26px;
+  }
+
+  .greenloop-archive-mark img {
+    width: min(156px, 100%);
+  }
+
+  .nautical-gallery-grid img {
+    max-height: 350px;
+  }
+}
+
+@media (max-width: 420px) {
+  .greenloop-archive-flow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .robotics-notes div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+
+  .project-intro h1 {
+    font-size: clamp(2.45rem, 12vw, 3.2rem);
+  }
+}
