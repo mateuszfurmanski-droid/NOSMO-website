@@ -33,17 +33,19 @@ main { max-width: 1440px; padding: 0 28px 56px; }
   width: 44px;
   height: 44px;
   padding: 0;
-  color: #050608;
-  background: rgb(221 225 229 / 9%);
-  border: 1px solid #83898e;
+  border: 1px solid;
   border-radius: 0;
   text-decoration: none;
 }
-.shop-nav-group:first-child .shop-icon { background: rgb(221 225 229 / 39%); }
-.shop-nav .shop-icon:hover, .shop-nav .browse-menu[open] > .shop-icon { background: rgb(221 225 229 / 48%); }
+.shop-nav .shop-icon {
+  color: #fff;
+  background: #000;
+  border-color: var(--lime);
+}
+.shop-nav .shop-icon:hover, .shop-nav .browse-menu[open] > .shop-icon { background: #20231e; }
 .shop-icon:focus-visible { outline: 2px solid var(--lime); outline-offset: 1px; }
 .shop-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.45; stroke-linecap: round; stroke-linejoin: round; }
-.shop-icon img { width: 36px; height: 17px; filter: brightness(0); }
+.shop-nav .shop-icon img { width: 36px; height: 17px; filter: brightness(0) invert(1); }
 .browse-menu { position: relative; }
 .browse-menu > summary { list-style: none; cursor: pointer; }
 .browse-menu > summary::-webkit-details-marker { display: none; }
@@ -338,7 +340,9 @@ main { max-width: 1440px; padding: 0 28px 56px; }
 #shop-search-dialog .viewer-head { flex: none; gap: 12px; padding: 8px 12px; }
 #shop-search-dialog .viewer-head h2 { margin: 0; font-size: 1.35rem; }
 #shop-search-dialog .viewer-head .shop-icon {
+  color: #050608;
   background: rgb(221 225 229 / 39%);
+  border-color: #83898e;
   font-size: inherit;
 }
 #shop-search-input {
