@@ -229,7 +229,8 @@
         "ref": "Strauss enquiry #8368543",
         "summary": "2026-12-03: Strauss confirms separate billing and delivery address per order, delivery note without prices, UK/NI only; chest logo does not affect EN ISO 20471 if inside advised area; transfer minimum 5 per logo/size (stored up to 2 years), repeat single item = garment price only. 2026-12-08: print proof received, not yet approved by owner.",
         "nextStep": "Owner decision: approving the proof leads to a chargeable setup (see private quote); no approval given.",
-        "proofCheck": "2026-12-09: proof PDF (order 9832688, transfer print multipatch, black) shows chest 4.5 x 0.5 cm; our vector is 45 x 6.25 mm. Proof gives no EN ISO 20471 class for size M. Clarification sent to Strauss (Ref NOS-1209-C1); no approval given."
+        "proofCheck": "2026-12-09: proof PDF (order 9832688, transfer print multipatch, black) shows chest 4.5 x 0.5 cm; our vector is 45 x 6.25 mm. Proof gives no EN ISO 20471 class for size M. Clarification sent to Strauss (Ref NOS-1209-C1); no approval given.",
+        "reply2": "2026-12-09: Strauss replied that the print height follows automatically from a 4.5 cm width and that EN ISO 20471 is not impacted by the chest logo; setup is a one-off fee independent of logo size. Still unanswered: exact final height (45 x 6.25 mm is 7.2:1, a 4.5 cm width should give about 0.63 cm, not 0.5), exact class for size M, print position on the polo, updated total. Follow-up sent (Ref NOS-1209-C2); no approval given."
       }
     },
     {
