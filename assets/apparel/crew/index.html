@@ -118,7 +118,7 @@ body:has(#pattern-guide[open]){overflow:hidden}
 
 #supplier-expansion{padding:12px 4px;margin:12px 0}.supplier-range-card{border:1px solid var(--line);background:var(--panel);padding:12px;border-radius:5px}.supplier-range-card p{margin:7px 0;line-height:1.4}.supplier-range-card a{color:var(--lime)}
 
-.product-photo{display:block;margin:0 0 12px;background:#fff;border-radius:5px;overflow:hidden;aspect-ratio:1/1;position:relative}.product-photo img{display:block;width:100%;height:100%;object-fit:contain;padding:10px}.product-photo:focus-visible{outline:3px solid #d9f138}.product-photo img[hidden]{display:none}.product-photo-note{font-size:12px;color:#bcbcbc;margin:5px 0}.product-photo .zoom-symbol{position:absolute;bottom:6px;right:6px;color:#fff;background:#171717;border-radius:4px;padding:4px 8px;font-size:16px;pointer-events:none}</style><link rel="stylesheet" href="./product-gallery.css?rev=2"><link rel="stylesheet" href="./storefront.css?rev=nav-lime1">
+.product-photo{display:block;margin:0 0 12px;background:#fff;border-radius:5px;overflow:hidden;aspect-ratio:1/1;position:relative}.product-photo img{display:block;width:100%;height:100%;object-fit:contain;padding:10px}.product-photo:focus-visible{outline:3px solid #d9f138}.product-photo img[hidden]{display:none}.product-photo-note{font-size:12px;color:#bcbcbc;margin:5px 0}.product-photo .zoom-symbol{position:absolute;bottom:6px;right:6px;color:#fff;background:#171717;border-radius:4px;padding:4px 8px;font-size:16px;pointer-events:none}</style><link rel="stylesheet" href="./product-gallery.css?rev=2"><link rel="stylesheet" href="./storefront.css?rev=menu-categories1">
 </head><body><main>
 <h1 class="sr-only">NOSMO Work Apparel</h1>
 <section id="selection" aria-labelledby="choose">
@@ -144,37 +144,61 @@ body:has(#pattern-guide[open]){overflow:hidden}
         <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
       </summary>
       <div class="shop-menu-panel">
-        <nav class="range-switch shop-menu-links" aria-label="Quick product links">
-          <a href="./hi-vis.html">Hi-vis shop</a>
-          <a href="./multibrand.html">All brands</a>
-          <a href="./gloves.html#gloves">Glove packs</a>
-          <a href="./crew-packs.html">Crew packs</a>
+        <nav class="shop-menu-list" aria-label="Browse shop">
+          <details name="shop-browse-section">
+            <summary class="shop-menu-row">Clothing</summary>
+            <div class="shop-menu-options shop-menu-grid">
+              <button class="shop-menu-wide" type="button" data-range="Clothing" aria-pressed="false">All clothing</button>
+              <button type="button" data-range="T-shirts" aria-pressed="false">T-shirts</button>
+              <button type="button" data-range="Polos" aria-pressed="false">Polos</button>
+              <button type="button" data-range="Long sleeves" aria-pressed="false">Long sleeves</button>
+              <button type="button" data-range="Hoodies" aria-pressed="false">Hoodies</button>
+              <button type="button" id="browse-sweatshirts" data-range="Sweatshirts" aria-pressed="false">Sweatshirts</button>
+              <button type="button" id="browse-trousers" data-range="Work trousers" aria-pressed="false">Trousers</button>
+              <button type="button" data-range="Jackets" aria-pressed="false">Jackets</button>
+              <button type="button" data-range="Vests" aria-pressed="false">Vests</button>
+              <h3 class="shop-menu-wide">NOSMO collections</h3>
+              <button type="button" data-range="Mandatory" aria-pressed="false">Mandatory</button>
+              <button type="button" data-range="Professional" aria-pressed="false">Professional</button>
+              <button type="button" data-range="Quantum" aria-pressed="false">Quantum</button>
+              <a class="shop-menu-wide design-menu-link" href="./designer/" hidden>Design your own <span aria-hidden="true">↗</span></a>
+              <button class="shop-menu-wide" type="button" id="open-guide" hidden aria-haspopup="dialog" aria-controls="pattern-guide">View the NOSMO pattern guide</button>
+            </div>
+          </details>
+          <details name="shop-browse-section">
+            <summary class="shop-menu-row">Hi-vis</summary>
+            <div class="shop-menu-options">
+              <button type="button" data-range="Hi-vis" aria-pressed="false">All hi-vis workwear</button>
+              <a href="./hi-vis.html">Hi-vis tees &amp; polos</a>
+            </div>
+          </details>
+          <button class="shop-menu-row" type="button" data-range="Footwear" aria-pressed="false">Shoes &amp; boots</button>
+          <details name="shop-browse-section">
+            <summary class="shop-menu-row">PPE &amp; gloves</summary>
+            <div class="shop-menu-options">
+              <button type="button" data-range="PPE" aria-pressed="false">PPE &amp; accessories</button>
+              <a href="./gloves.html#gloves">Glove packs</a>
+              <button type="button" data-range="Gloves" aria-pressed="false">Glove catalogue</button>
+            </div>
+          </details>
+          <button class="shop-menu-row" type="button" data-range="Trades" aria-pressed="false">Trades</button>
+          <details name="shop-browse-section">
+            <summary class="shop-menu-row">For businesses</summary>
+            <div class="shop-menu-options">
+              <button type="button" data-range="Crew workwear" aria-pressed="false">Crew workwear</button>
+              <a href="./crew-packs.html">Crew packs</a>
+              <button type="button" data-range="Business" aria-pressed="false">Business enquiries</button>
+            </div>
+          </details>
+          <details name="shop-browse-section">
+            <summary class="shop-menu-row">All products &amp; brands</summary>
+            <div class="shop-menu-options">
+              <button type="button" id="browse-clothing" data-range="All" aria-pressed="false">All products</button>
+              <a href="./multibrand.html">Brand catalogue</a>
+              <button type="button" data-range="Brands" aria-pressed="false">Brand enquiries</button>
+            </div>
+          </details>
         </nav>
-        <nav class="range-switch" aria-label="Browse collections">
-          <button type="button" id="browse-clothing" data-range="All" aria-pressed="false">All</button>
-          <button type="button" data-range="Clothing" aria-pressed="false">Clothing</button>
-          <button type="button" data-range="Mandatory" aria-pressed="false">Mandatory</button>
-          <button type="button" data-range="Professional" aria-pressed="false">Professional</button>
-          <button type="button" data-range="Quantum" aria-pressed="false">Quantum</button>
-          <button type="button" data-range="Crew workwear" aria-pressed="false">Crew workwear</button>
-          <button type="button" data-range="T-shirts" aria-pressed="false">T-shirts</button>
-          <button type="button" data-range="Polos" aria-pressed="false">Polos</button>
-          <button type="button" data-range="Long sleeves" aria-pressed="false">Long sleeves</button>
-          <button type="button" data-range="Hoodies" aria-pressed="false">Hoodies</button>
-          <button type="button" id="browse-sweatshirts" data-range="Sweatshirts" aria-pressed="false">Sweatshirts</button>
-          <button type="button" id="browse-trousers" data-range="Work trousers" aria-pressed="false">Trousers</button>
-          <button type="button" data-range="Jackets" aria-pressed="false">Jackets</button>
-          <button type="button" data-range="Vests" aria-pressed="false">Vests</button>
-          <button type="button" data-range="Footwear" aria-pressed="false">Shoes &amp; boots</button>
-          <button type="button" data-range="Gloves" aria-pressed="false">Glove packs</button>
-          <button type="button" data-range="Trades" aria-pressed="false">Trades</button>
-          <button type="button" data-range="Business" aria-pressed="false">Business orders</button>
-          <button type="button" data-range="Brands" aria-pressed="false">More brands</button>
-          <button type="button" data-range="PPE" aria-pressed="false">PPE &amp; accessories</button>
-          <button type="button" data-range="Hi-vis" aria-pressed="false">Hi-Vis</button>
-        </nav>
-        <a class="design-menu-link" href="./designer/" hidden>Design your own <span aria-hidden="true">↗</span></a>
-        <button type="button" id="open-guide" hidden aria-haspopup="dialog" aria-controls="pattern-guide">View the NOSMO pattern guide</button>
       </div>
     </details>
   </div>
@@ -1513,6 +1537,13 @@ for(const control of document.querySelectorAll('[data-shop-jump]')) control.oncl
  jumpTo(control.dataset.shopJump);
 };
 const shopMenu=$('browse-menu');
+shopMenu.addEventListener('toggle',()=>{
+ if(shopMenu.open) {
+   shopMenu.querySelector('.shop-menu-panel').scrollTop=0;
+ } else {
+   for(const section of shopMenu.querySelectorAll('details[open]')) section.open=false;
+ }
+});
 document.addEventListener('click',event=>{if(shopMenu.open&&!shopMenu.contains(event.target))shopMenu.open=false;});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&shopMenu.open){shopMenu.open=false;shopMenu.querySelector('summary').focus();}});
 
