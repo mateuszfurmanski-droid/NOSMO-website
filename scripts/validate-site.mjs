@@ -18,6 +18,7 @@ const publicPages = [
   "electrical-commissioning.html",
   "greenloop.html",
   "innovation-lab.html",
+  "nautical.html",
   "team.html",
 ];
 const privatePages = [
@@ -26,7 +27,7 @@ const privatePages = [
   "skanska-property.html",
   "nexus/skanska-property/index.html",
 ];
-const requiredNav = ["Home", "Software", "GreenLoop", "R&amp;D", "Team"];
+const requiredNav = ["Home", "Software", "Projects", "Team", "Shop"];
 const legacyPages = ["construction-hardware.html"];
 const failures = [];
 
@@ -72,7 +73,10 @@ for (const file of publicPages) {
   const logoCount = (header.match(/<img class="brand-logo" src="\/assets\/NOSMO_LOGO_LONG\.jpeg"/g) ?? []).length;
   if (logoCount !== 1) fail(file, `expected one official header logo, found ${logoCount}`);
   let navCursor = -1;
-  for (const label of requiredNav) {
+  const navLabels = file === "team.html"
+    ? ["Home", "Software", "GreenLoop", "R&amp;D", "Team"]
+    : requiredNav;
+  for (const label of navLabels) {
     const next = header.indexOf(`>${label}</a>`, navCursor + 1);
     if (next < 0) fail(file, `missing or misordered navigation item ${label}`);
     navCursor = next;
@@ -89,7 +93,7 @@ for (const file of publicPages) {
 
 for (const file of legacyPages) {
   const html = await readFile(path.join(root, file), "utf8");
-  if (!html.includes('<meta http-equiv="refresh" content="0; url=/innovation-lab.html#exo-01">')) fail(file, "missing R&D redirect");
+  if (!html.includes('<meta http-equiv="refresh" content="0; url=/innovation-lab.html">')) fail(file, "missing R&D redirect");
   if (!html.includes('<link rel="canonical" href="https://nosmotechnology.co.uk/innovation-lab.html">')) fail(file, "wrong legacy canonical");
   if (!html.includes('<meta name="robots" content="noindex,follow">')) fail(file, "legacy route must be noindex,follow");
 }
