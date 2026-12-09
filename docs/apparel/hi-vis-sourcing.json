@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-09",
   "scope": "Development candidates only; not imported into public shopping or checkout. No private supplier correspondence or trade prices.",
   "classScope": "Manufacturer classes describe undecorated bases only. Confirm exact colour, size and finished decorated conformity. A carton quantity is not a supplier order MOQ.",
   "designScope": "Current design direction remains 06 Dual Mesh and 09 Carbon Flow. No artwork or print field approval is implied by a candidate record.",
@@ -217,8 +217,6 @@
       "releaseBlockers": [
         "exact_variant_stock",
         "first_and_repeat_delivered_cost",
-        "single_item_direct_dispatch",
-        "neutral_packaging_and_invoice_route",
         "resale_and_image_permission",
         "returns_and_tracking",
         "exact_print_fields_and_method",
@@ -226,7 +224,12 @@
         "finished_decorated_ppe_conformity",
         "owner_approved_price_and_checkout"
       ],
-      "verifiedDate": "2026-11-30"
+      "verifiedDate": "2026-12-09",
+      "supplierEvidence": {
+        "ref": "Strauss enquiry #8368543",
+        "summary": "2026-12-03: Strauss confirms separate billing and delivery address per order, delivery note without prices, UK/NI only; chest logo does not affect EN ISO 20471 if inside advised area; transfer minimum 5 per logo/size (stored up to 2 years), repeat single item = garment price only. 2026-12-08: print proof received, not yet approved by owner.",
+        "nextStep": "Owner decision: approving the proof leads to a chargeable setup (see private quote); no approval given."
+      }
     },
     {
       "id": "hv-regatta-trf780",
@@ -267,6 +270,20 @@
         "owner_approved_price_and_checkout"
       ],
       "verifiedDate": "2026-11-30"
+    }
+  ],
+  "supplierNotes": [
+    {
+      "supplier": "MyWorkwear (Portwest)",
+      "date": "2026-12-08",
+      "summary": "Single-item production and white-label UK delivery confirmed; lead time 5-10 working days; permission to use product/proof images confirmed; Class 2 retained with small chest logo; logo set-up fee must be paid before the proof, stock is ordered only after proof approval. Fleece (PW370 family) needs stitched logo about 80 mm.",
+      "blocker": "Paid logo set-up requires owner authorisation."
+    },
+    {
+      "supplier": "Strauss UK",
+      "date": "2026-12-08",
+      "summary": "See hv-stonekit-84628.",
+      "blocker": "Proof approval / chargeable setup requires owner authorisation."
     }
   ]
 }
