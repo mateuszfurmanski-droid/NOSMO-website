@@ -306,6 +306,18 @@
       "date": "2026-12-09",
       "summary": "Corrected single-pair prices for one printed logo (60 mm, left thigh), logo setup free, ex VAT: Portwest KX3 Flexi Joggers T803 black GBP 62.48 for one pair (GBP 49.98 each for 2+); one pair delivered GBP 70.48 ex VAT / 84.58 inc VAT incl. GBP 8.00 + VAT postage. Snickers 6251 Black/Black (0404) GBP 133.74 for one pair (GBP 106.99 each for 2+); one pair delivered GBP 141.74 ex VAT / 170.09 inc VAT. The 2 Dec single-pair figures (49.98 / 106.99 + GBP 15 delivery) are superseded. 5 and 10-pair prices unchanged (T803: 5 pairs 264.90, 10 pairs 483.80 ex VAT; 6251: 5 pairs 534.95, 10 pairs 1059.90 ex VAT). Confirmed in writing: tracked delivery; direct send to customer in plain packaging. Dispatch 2-5 working days after artwork approval; mock-up approved before printing.",
       "blocker": "Still unanswered: resale of printed garments, use of Kingston product photos, other sizes at same price, lower trade/reseller price, matching tops. Shop price must be owner-approved cost plus markup; no decorated trouser product published yet."
+    },
+    {
+      "supplier": "Kingston Branding (Hull) - margin check",
+      "date": "2026-12-09",
+      "summary": "Owner-approved single-pair prices (30 Nov) vs corrected Kingston landed cost incl. printed logo, VAT and delivery: Portwest T803 sell 94.99 vs cost 84.58 = 10.41 gross (about 11 percent of price); Snickers 6251 sell 174.99 vs cost 170.09 = 4.90 gross (about 2.8 percent). Stripe fees (about 1.5 percent + 20p UK cards) take roughly 1.6 and 2.8, so the Snickers 6251 single pair is close to break-even. The 5/10-pair prices are cheaper per pair, so the single pair is the weak point.",
+      "blocker": "Pricing is an owner decision: do not change approved prices without Mateusz. Keep both trouser offers under verification and unpublished until he decides (raise single-pair price, or set a minimum markup)."
+    },
+    {
+      "supplier": "Tajima (Coral Tools, UK distributor) and DASSY",
+      "date": "2026-12-09",
+      "summary": "Tajima stockist enquiry sent 2026-12-08 to hello@coral-tools.com (Ref NOS-1208-C0): stockist account, trade price list, direct dispatch, image rights, age verification for knives. No reply as of 2026-12-09 evening. DASSY (Will van Niekerk): waiting for his accounts team since 2026-12-08, no trade terms yet.",
+      "blocker": "Awaiting replies; no Tajima or DASSY product can be listed with prices until trade terms arrive."
     }
   ]
 }
