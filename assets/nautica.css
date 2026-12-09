@@ -10,6 +10,7 @@
 
 .nautica-page {
   --bg: #0a171f;
+  --on-accent: #0a171f;
 }
 
 .nautica-brand {
@@ -98,6 +99,12 @@
   height: auto;
 }
 
+.nautica-portrait img {
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  object-position: center 58%;
+}
+
 .nautica-portrait figcaption {
   padding: 10px 14px;
   color: var(--muted);
@@ -128,6 +135,56 @@
 .nautica-feature-copy {
   align-self: center;
   padding: clamp(20px, 4vw, 56px);
+}
+
+.nautica-gallery {
+  scroll-margin-top: 68px;
+}
+
+.nautica-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr));
+  gap: 14px;
+}
+
+.nautica-gallery-grid figure,
+.nautica-video {
+  margin: 0;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.nautica-gallery-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+}
+
+.nautica-gallery-grid .rd-image-zoom::after {
+  content: "Enlarge";
+}
+
+.nautica-gallery-grid figcaption,
+.nautica-video figcaption {
+  padding: 10px 14px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+.nautica-video {
+  width: min(100%, 360px);
+  margin: 24px auto 0;
+}
+
+.nautica-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  background: #050608;
 }
 
 @media (max-width: 740px) {
