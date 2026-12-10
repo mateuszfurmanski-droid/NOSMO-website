@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "scope": "Development candidates only; not imported into public shopping or checkout. No private supplier correspondence or trade prices.",
   "classScope": "Manufacturer classes describe undecorated bases only. Confirm exact colour, size and finished decorated conformity. A carton quantity is not a supplier order MOQ.",
   "designScope": "Current design direction remains 06 Dual Mesh and 09 Carbon Flow. No artwork or print field approval is implied by a candidate record.",
@@ -209,6 +209,7 @@
       "collection": null,
       "designCode": null,
       "quoteReferenceSize": "M",
+      "ownerDecision": "Paused by owner, 2026-12-08: no further Strauss correspondence, proof approval or production without a new decision.",
       "status": "UNDER VERIFICATION",
       "publicSale": false,
       "sellingPriceGBP": null,

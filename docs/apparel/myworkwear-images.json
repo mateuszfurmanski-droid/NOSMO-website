@@ -703,7 +703,25 @@
   "PW_FC32",
   "PW_FT08",
   "PW_B1051A",
-  "YK025",
-  "YK001"
- ]
+  "YK025"
+ ],
+ "pagesFoundImagePending": {
+  "checked": "2026-12-10",
+  "note": "Product pages matched on MyWorkwear listing pages; not opened yet, so no image URL or colour. 4280 matched by brand and exact model name only.",
+  "pages": {
+   "2560": "https://www.myworkwear.co.uk/orn-orn-ladies-condor-kneepad-trouser",
+   "2300R": "https://www.myworkwear.co.uk/orn-orn-heron-earthpro-stretch-ripstop-combat-trouser",
+   "4280": "https://www.myworkwear.co.uk/orn-orn-silverswift-softshell",
+   "RG649": "https://www.myworkwear.co.uk/regatta-professional-pro-ultra-light-fleece",
+   "R905X": "https://www.myworkwear.co.uk/result-genuine-recycled-recycled-microfleece-top",
+   "RX102": "https://www.myworkwear.co.uk/prortx-pro-long-sleeve-polo",
+   "RG663": "https://www.myworkwear.co.uk/regatta-professional-contrast-wicking-polo",
+   "RG579": "https://www.myworkwear.co.uk/regatta-safety-footwear-guardstone-s7-waterproof-hikers",
+   "PW_B1007": "https://www.myworkwear.co.uk/portwest-base-k-energy-s3-hro-src",
+   "PW_B1051A": "https://www.myworkwear.co.uk/portwest-base-k-landing-s3s-esd-hro-sc-fo-sr",
+   "PW_FC32": "https://www.myworkwear.co.uk/portwest-composite-textile-trainer-s1ps-esd-sr-fo",
+   "PW_FT08": "https://www.myworkwear.co.uk/portwest-composite-wire-lace-safety-trainer-knit-s1p",
+   "YK025": "https://www.myworkwear.co.uk/yoko-hi-vis-short-sleeve-t-shirt-hvj410"
+  }
+ }
 }
