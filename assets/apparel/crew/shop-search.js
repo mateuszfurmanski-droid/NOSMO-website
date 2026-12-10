@@ -54,8 +54,18 @@ async function gloveItems() {
   }));
 }
 
+// Crew packs live on their own page and are not in any catalogue source.
+const crewPacks = [['Cotton T-shirts', 'UC301', 'tee'], ['Piqué polos', 'UC101', 'polo'], ['Crewneck sweatshirts', 'UC203', 'sweatshirt']]
+  .map(([garment, sku, key]) => ({
+    name: 'Crew pack: ' + garment + ' with your logo',
+    sku: 'Uneek ' + sku,
+    category: 'Crew packs',
+    terms: 'crew pack company logo 5 10 team uniform',
+    href: './crew-packs.html?garment=' + key
+  }));
+
 export function mountShopSearch({ trigger, dialog, input, list, status, items, loadListings }) {
-  const entries = items.map(prepare);
+  const entries = [...items, ...crewPacks].map(prepare);
   let phase = 'idle';
 
   function render() {
