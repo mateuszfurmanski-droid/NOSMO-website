@@ -319,6 +319,18 @@
       "date": "2026-12-09",
       "summary": "Tajima stockist enquiry sent 2026-12-08 to hello@coral-tools.com (Ref NOS-1208-C0): stockist account, trade price list, direct dispatch, image rights, age verification for knives. No reply as of 2026-12-09 evening. DASSY: waiting for his accounts team since 2026-12-08, no trade terms yet.",
       "blocker": "Awaiting replies; no Tajima or DASSY product can be listed with prices until trade terms arrive."
+    },
+    {
+      "supplier": "Tajima (Coral Tools)",
+      "date": "2026-12-10",
+      "summary": "Public pages checked: Coral Tools states it distributes Tajima in the UK and Ireland (https://coral-tools.com/pages/our-brands). Stockist accounts are opened through an online Adobe eSign application (https://coral-tools.com/pages/stockist-application) or by phone, Head Office 0800 368 8080, Mon-Fri 08:00-16:00. The stockist page mentions carriage paid from GBP 50; direct dispatch to customers is not mentioned. No reply yet to the 2026-12-08 email.",
+      "blocker": "Application form needs the owner's own signature after reading its terms; trade prices, direct dispatch and image rights still unconfirmed."
+    },
+    {
+      "supplier": "ToughBuilt (route research)",
+      "date": "2026-12-10",
+      "summary": "Public sources are dated: Toolbank was once announced as exclusive UK distributor; a January 2021 notice says ToughBuilt UK moved to its own distribution; 2023 press releases mention UK retail partners. Current distributor not verified. Toolbank supplies resale trades and has an account application (https://toolbankservices.com/account-application).",
+      "blocker": "Confirm Toolbank currently carries ToughBuilt and offers single-item direct dispatch. Marketplace purchases (e.g. Temu) are not a verified supply route: authenticity and resale terms unknown."
     }
   ]
 }
