@@ -20,6 +20,7 @@ h1{font-size:clamp(40px,11vw,80px)}h1 span{color:#deff22}h2{font-size:28px}
 select,.buy{width:100%;min-height:48px;border-radius:6px;font:inherit}
 select{background:#101111;color:inherit;border:1px solid #666;padding:0 10px;margin-top:4px}
 .buy{display:flex;align-items:center;justify-content:center;background:#deff22;color:#101111;font-weight:700;text-decoration:none}
+.fallback{font-size:13px;color:#b9bab4}.fallback button{background:none;border:1px solid #666;border-radius:6px;color:inherit;font:inherit;min-height:44px;padding:0 12px;margin-top:6px;cursor:pointer}.fallback textarea{width:100%;margin-top:6px;background:#101111;color:inherit;border:1px solid #666;border-radius:6px;font:13px/1.4 system-ui,sans-serif;padding:8px}
 .info{margin-top:28px;border-top:1px solid #333}.info h2{margin:20px 0 6px}
 footer{color:#8d8e89;font-size:13px}
 </style></head><body>
@@ -79,9 +80,26 @@ for(const card of document.querySelectorAll('.p')){
   const body=`Hello NOSMO,\n\nI would like to order Portwest ${code} ${card.dataset.name}.\nSize: ${size.value}\nQuantity: 1\nDelivery postcode: `;
   buy.href=`mailto:hello@nosmo.tech?subject=${encodeURIComponent('NOSMO order | Portwest '+code)}&body=${encodeURIComponent(body)}`;
   buy.textContent='Order by email';
+  if(!help.hidden)show(body);
+ };
+ // mailto does nothing on a device with no mail app, so offer the same order as copyable text.
+ const help=document.createElement('div');help.className='fallback';help.hidden=true;buy.after(help);
+ const show=body=>{
+  const text=body+'\nName: ';
+  help.innerHTML='<p>Email did not open? Send this to <strong>hello@nosmo.tech</strong></p><button type="button">Copy order text</button>';
+  const button=help.querySelector('button');
+  button.onclick=async()=>{
+   try{await navigator.clipboard.writeText(text);button.textContent='Copied'}
+   catch{const box=document.createElement('textarea');box.rows=7;box.readOnly=true;box.value=text;help.append(box);box.select();button.hidden=true}
+  };
+  help.hidden=false;
  };
  // An order email without a size cannot be fulfilled, so ask for the size first.
- buy.onclick=e=>{if(!PAY[code]&&!size.value){e.preventDefault();buy.textContent='Choose a size first';size.focus()}};
+ buy.onclick=e=>{
+  if(PAY[code])return;
+  if(!size.value){e.preventDefault();buy.textContent='Choose a size first';size.focus();return}
+  show(decodeURIComponent(buy.href.split('&body=')[1]));
+ };
  size.onchange=set;set();
 }
 </script></body></html>
