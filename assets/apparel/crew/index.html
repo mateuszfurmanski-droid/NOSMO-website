@@ -254,6 +254,12 @@ body:has(#pattern-guide[open]){overflow:hidden}
  <h2 id="catalogue-entries-title">More workwear</h2>
  <div class="grid" id="catalogue-entry-grid"></div>
 </section>
+<section id="print-designs" hidden aria-labelledby="print-designs-title">
+ <style>#print-designs{margin:28px 0}#print-designs .pd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:10px}#print-designs .pd-grid a{display:block;border:1px solid var(--line);border-radius:6px;overflow:hidden;text-decoration:none;color:var(--ink)}#print-designs img{display:block;width:100%;height:auto}#print-designs span{display:block;padding:10px 12px;font-weight:700}</style>
+ <h2 id="print-designs-title">NOSMO print designs</h2>
+ <p>Coming soon. These are visualisations, not photos of finished shirts. Open a design to ask for a price.</p>
+ <div class="pd-grid"><a href="../details/t-shirt-collection.html#triangular-mesh-06"><img src="../details/designs/triangular-mesh-06.webp?rev=collar2" alt="06 Triangular Mesh T-shirt visualisation, front and back" width="1536" height="1024" loading="lazy" decoding="async"><span>06 Triangular Mesh</span></a><a href="../details/t-shirt-collection.html#broken-lines-05"><img src="../details/broken-lines-05.webp?rev=numeric1" alt="05 Broken Lines T-shirt visualisation, front and back" width="1536" height="1024" loading="lazy" decoding="async"><span>05 Broken Lines</span></a><a href="../details/t-shirt-collection.html#diagonal-cuts-18"><img src="../details/designs/diagonal-cuts-18.webp?rev=collar2" alt="18 Diagonal Cuts T-shirt visualisation, front and back" width="1536" height="1024" loading="lazy" decoding="async"><span>18 Diagonal Cuts</span></a><a href="../details/t-shirt-collection.html#twisted-mesh-19"><img src="../details/designs/twisted-mesh-19.webp?rev=collar2" alt="19 Twisted Mesh T-shirt visualisation, front and back" width="1536" height="1024" loading="lazy" decoding="async"><span>19 Twisted Mesh</span></a><a href="../details/t-shirt-collection.html#contour-wave-20"><img src="../details/designs/contour-wave-20.webp?rev=collar2" alt="20 Contour Wave T-shirt visualisation, front and back" width="1536" height="1024" loading="lazy" decoding="async"><span>20 Contour Wave</span></a><a href="../details/t-shirt-collection.html#concrete-estate-11"><img src="../details/designs/concrete-estate-11.webp?rev=collar2" alt="11 Concrete Estate T-shirt visualisation, front and back" width="1536" height="1024" loading="lazy" decoding="async"><span>11 Concrete Estate</span></a><a href="../details/t-shirt-collection.html#concrete-estate-11-full"><img src="../details/designs/concrete-estate-11-full.webp?rev=collar2" alt="11 Concrete Estate · Full Print T-shirt visualisation, front and back" width="1536" height="1024" loading="lazy" decoding="async"><span>11 Concrete Estate · Full Print</span></a><a href="../details/t-shirt-collection.html#concrete-ramp-21"><img src="../details/designs/concrete-ramp-21.webp?rev=collar2" alt="21 Concrete Ramp T-shirt visualisation, front and back" width="1536" height="1024" loading="lazy" decoding="async"><span>21 Concrete Ramp</span></a><a href="../details/t-shirt-collection.html#brushed-n-12"><img src="../details/designs/brushed-n-12.webp?rev=collar2" alt="12 Brushed N T-shirt visualisation, front and back" width="1536" height="1024" loading="lazy" decoding="async"><span>12 Brushed N</span></a></div>
+</section>
 <section class="order-range" id="order-range" hidden aria-labelledby="order-range-title">
  <h2 id="order-range-title">Order direct from NOSMO</h2>
  <p>Send your size and delivery postcode. We confirm availability and send an invoice.</p>
@@ -1303,6 +1309,7 @@ function filter(name) {
  }
  const directAvailable = directOrders.some(card => !card.hidden);
  $('order-range').hidden = !directAvailable;
+ $('print-designs').hidden = !(home || name === 'T-shirts');
  $('home-browse').hidden = !home;
  const hivisAll = home || clothing || hi || name === 'All';
  for (const card of $('hivis-grid').children) card.hidden = !(hivisAll || name === card.dataset.hivis);
