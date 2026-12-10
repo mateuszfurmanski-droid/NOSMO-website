@@ -1298,6 +1298,7 @@ function filter(name) {
  const trades=name==='Trades', gloves=['Gloves','PPE','All'].includes(name), business=name==='Business', brands=name==='Brands';
  $('trade-browser').hidden=!trades;$('glove-range').hidden=!gloves;$('business-range').hidden=!(business||trades||gloves||brands);
  $('supplier-expansion').hidden=!(brands||hi);
+ $('print-designs').hidden = !(home || name === 'T-shirts');
  if(trades)renderTrades();if(gloves)renderGloves();if(brands||hi)renderExpansion(name);
  $('shop-home').hidden = !home;
  const clothing = name === 'Clothing';
@@ -1309,7 +1310,6 @@ function filter(name) {
  }
  const directAvailable = directOrders.some(card => !card.hidden);
  $('order-range').hidden = !directAvailable;
- $('print-designs').hidden = !(home || name === 'T-shirts');
  $('home-browse').hidden = !home;
  const hivisAll = home || clothing || hi || name === 'All';
  for (const card of $('hivis-grid').children) card.hidden = !(hivisAll || name === card.dataset.hivis);
