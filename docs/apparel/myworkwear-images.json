@@ -722,6 +722,7 @@
    "PW_FC32": "https://www.myworkwear.co.uk/portwest-composite-textile-trainer-s1ps-esd-sr-fo",
    "PW_FT08": "https://www.myworkwear.co.uk/portwest-composite-wire-lace-safety-trainer-knit-s1p",
    "YK025": "https://www.myworkwear.co.uk/yoko-hi-vis-short-sleeve-t-shirt-hvj410"
-  }
+  },
+  "fetchAttempt": "2026-12-10 10:30-11:00 UTC: direct fetch of these product pages was not permitted in an unattended run; web search did not return them. Listing pages carry no product image URLs. Retry in a session where the owner can approve the page fetch, or with myworkwear.co.uk allowed in network settings."
  }
 }
