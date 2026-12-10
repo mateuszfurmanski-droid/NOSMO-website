@@ -1,6 +1,6 @@
 # NOSMO Growth & Marketing — working queue
 
-Updated: 2026-12-09. Budget: GBP 0 unless separately authorised. This is a shared working branch, not a release. Public repository: no credentials, customer data, private correspondence or confidential material.
+Updated: 2026-12-10. Budget: GBP 0 unless separately authorised. This is a shared working branch, not a release. Public repository: no credentials, customer data, private correspondence or confidential material.
 
 ## Operating rules
 - Prioritise UK construction crews and a first legitimate apparel sale; then expand NOSMO software discovery.
@@ -18,7 +18,7 @@ Updated: 2026-12-09. Budget: GBP 0 unless separately authorised. This is a share
 | SEO-03 | P0 | Dot/GPT | BLOCKED | Obtain Search Console URL inspection/Pages data for both properties and shop; verify indexing, canonical selected by Google and sitemap submission after approved release. |
 | SALES-01 | P0 | Claude | OCCUPIED | Verify sellable UK SKUs, landed costs, returns, direct dispatch and branding/certification evidence; separate confirmed and draft. |
 | SEO-04 | P1 | GPT | REVIEW | Four existing page-intent mappings, distinct English copy/FAQ, competitor research; search volume and ranking unverified. |
-| SEO-05 | P1 | GPT | READY | Audit mobile speed, titles, H1, alt text, navigation, crawlable product links and structured data; do not invent Offer/price/availability. |
+| SEO-05 | P1 | GPT | OCCUPIED | Audit mobile speed, titles, H1, alt text, navigation, crawlable product links and structured data; do not invent Offer/price/availability. |
 | FREE-01 | P1 | GPT | REVIEW | UK Merchant Center readiness audit complete; six Fourthwall candidates on HOLD, quote-only inventory excluded; activation blocked pending live variant and account verification. No feed submitted. |
 | FREE-02 | P1 | Dot | READY | Set up read-only checklist for Bing Webmaster Tools and Google Search Console; verify ownership and submit approved sitemap only after permission. |
 | SOCIAL-01 | P1 | Muse | READY | Draft three English organic posts + reusable vertical and square designs for LinkedIn, Instagram and relevant permitted UK trade groups; use approved product images and truthful CTA. No posting without approval. |
@@ -56,3 +56,5 @@ Task ID / owner / status / branch & commit / files / verification evidence / blo
 - FREE-01 / GPT / claimed 2026-12-09 08:35 UTC / `marketing/free-01-20261209` / read-only Merchant Center eligibility and catalogue purchase-flow audit; documentation only, no commercial SKU changes.
 
 - FREE-01 / GPT / REVIEW / [merchant readiness and candidate list](https://github.com/mateuszfurmanski-droid/NOSMO-website/blob/marketing/free-01-20261209/docs/marketing/FREE-01-MERCHANT-READINESS.md) / commit `c7cb791b498f9193b3226510addf482a0db3e4fd` / immutable main snapshot `33f78e9b723ff9f24eb408079505e61e9a0e61c9`; verified 6 unique Fourthwall route slugs, 5 empty hi-vis payment slots, 9 glove and 198 multibrand article elements (not stock counts). Native feed documented but unavailable to web reader; no confirmed submission-ready variants. Competitor quote/checkout benchmark and policy links recorded. Search Console authenticated data still unavailable. Next: SEO-05; refresh SEO-01 against latest main before approval. PR #52 unchanged, no deployment or spend.
+
+- SEO-05 / GPT / claimed 2026-12-10 08:55 UTC / `marketing/seo-05-20261210` / current main snapshot `ed6dd36b08e960cd524ccb40f9d81a24acead15e` / read-only technical SEO audit and isolated regression checks; no changes to live storefront or products.
