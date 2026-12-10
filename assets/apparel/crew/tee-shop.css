@@ -1,0 +1,228 @@
+#tee-shop {
+  padding: 4px 0 0;
+}
+
+#tee-shop h2 {
+  margin: 14px 0 16px;
+}
+
+.tee-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(12px, 2vw, 22px);
+}
+
+.tee-section-title {
+  margin: 36px 0 14px;
+  font-size: clamp(1.25rem, 3vw, 1.65rem);
+}
+
+.tee-card {
+  min-width: 0;
+  scroll-margin-top: 72px;
+}
+
+.tee-card-media {
+  position: relative;
+  margin-bottom: 9px;
+}
+
+.tee-card .photo-zoom {
+  aspect-ratio: 1;
+  border-radius: 8px;
+  background: #f0f0ec;
+}
+
+.tee-card[data-tee='quantum-carbon-lime'] img,
+#tee-hi-vis-grid img {
+  object-fit: contain;
+}
+
+.tee-card h3 {
+  font-size: clamp(.9rem, 2.2vw, 1.125rem);
+  line-height: 1.25;
+}
+
+.tee-card-price {
+  margin-top: 5px;
+  color: var(--lime);
+  font-size: .9rem;
+  font-weight: 740;
+}
+
+.tee-quick {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #424838;
+  border-radius: 10px;
+  background: #151912;
+  color: var(--lime);
+  box-shadow: 0 2px 9px #0004;
+  display: grid;
+  place-items: center;
+}
+
+.tee-quick::before,
+.tee-quick::after {
+  content: '';
+  grid-area: 1 / 1;
+  width: 16px;
+  height: 2px;
+  background: currentColor;
+}
+
+.tee-quick::after {
+  transform: rotate(90deg);
+}
+
+.tee-quick:hover {
+  color: #151912;
+  background: var(--lime);
+}
+
+#tee-picker {
+  width: min(440px, calc(100% - 24px));
+  max-height: calc(100dvh - 24px);
+  color: var(--ink);
+  background: #181c16;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: clamp(14px, 4vw, 22px);
+  box-shadow: 0 16px 56px #0008;
+  overscroll-behavior: contain;
+}
+
+#tee-picker::backdrop {
+  background: #080a08c7;
+}
+
+body:has(#tee-picker[open]) {
+  overflow: hidden;
+}
+
+.tee-picker-header,
+.tee-variant {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.tee-picker-header {
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.tee-picker-header h2 {
+  margin: 0;
+  font-size: clamp(1.15rem, 5vw, 1.5rem);
+  line-height: 1.15;
+}
+
+#tee-close {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 1.5rem;
+}
+
+.tee-variant img {
+  object-fit: contain;
+  border-radius: 7px;
+  background: #f0f0ec;
+}
+
+.tee-label {
+  color: var(--mute);
+  font-size: .875rem;
+  margin: 0 0 4px;
+  padding: 0;
+}
+
+#tee-colour {
+  font-weight: 700;
+}
+
+#tee-picker fieldset {
+  min-width: 0;
+  margin: 16px 0 14px;
+  border: 0;
+  padding: 0;
+}
+
+#tee-sizes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tee-size {
+  position: relative;
+  cursor: pointer;
+}
+
+.tee-size input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.tee-size span {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid #686e62;
+  border-radius: 7px;
+  padding: 0 8px;
+}
+
+.tee-size input:checked + span {
+  border-color: var(--lime);
+  background: var(--lime);
+  color: #171914;
+}
+
+.tee-size input:focus-visible + span {
+  outline: 2px solid var(--lime);
+  outline-offset: 2px;
+}
+
+#tee-note {
+  margin-bottom: 14px;
+  color: var(--mute);
+  font-size: .875rem;
+  line-height: 1.4;
+}
+
+.tee-checkout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 12px;
+  width: 100%;
+  min-height: 48px;
+  text-align: left;
+}
+
+#tee-price {
+  font-size: .875rem;
+}
+
+@media (max-width: 620px) {
+  .tee-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
