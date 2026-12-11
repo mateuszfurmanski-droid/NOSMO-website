@@ -37,7 +37,8 @@ async function multibrandItems() {
       name: brand + ' ' + card.querySelector('h2').textContent,
       sku,
       category: card.dataset.category,
-      terms: card.dataset.search + ' ' + (card.querySelector('.desc')?.textContent || ''),
+      terms: card.dataset.search + ' ' + (card.querySelector('.desc')?.textContent || '') +
+        (card.dataset.category === 'Footwear' ? ' boots shoes' : ''),
       href: './multibrand.html?' + new URLSearchParams({ model: card.dataset.search })
     };
   });
