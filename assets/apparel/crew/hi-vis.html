@@ -81,9 +81,12 @@ footer{color:#8d8e89;font-size:13px}
 const PAY={ES478:'',ES477:'',RT23:'',PW310:'',DX413:''};
 for(const card of document.querySelectorAll('.p')){
  const code=card.dataset.code, size=card.querySelector('select'), buy=card.querySelector('.buy');
+ // Colour and price are read from the card, so the order email always matches what the customer saw.
+ const colour=card.querySelector('.m').firstChild.textContent.split('·')[1].trim();
+ const price=card.querySelector('.price').firstChild.textContent.trim();
  const set=()=>{
   if(PAY[code]){buy.href=PAY[code];buy.textContent='Buy now';size.parentElement.hidden=true;return}
-  const body=`Hello NOSMO,\n\nI would like to order Portwest ${code} ${card.dataset.name}.\nSize: ${size.value}\nQuantity: 1\nDelivery postcode: `;
+  const body=`Hello NOSMO,\n\nI would like to order Portwest ${code} ${card.dataset.name}.\nColour: ${colour}\nSize: ${size.value}\nQuantity: 1\nPrice: ${price} each, UK mainland delivery included\nDelivery postcode: `;
   buy.href=`mailto:hello@nosmo.tech?subject=${encodeURIComponent('NOSMO order | Portwest '+code)}&body=${encodeURIComponent(body)}`;
   buy.textContent='Order by email';
   if(!help.hidden)show(body);
