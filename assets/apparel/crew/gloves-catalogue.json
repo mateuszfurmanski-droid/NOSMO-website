@@ -1,0 +1,1805 @@
+{
+  "currency": "GBP",
+  "market": "UK",
+  "status": "draft",
+  "allowedColours": [
+    "Black",
+    "Grey",
+    "Fluorescent yellow"
+  ],
+  "pricing": "Gross margin based on net landed cost including delivery and payment fees; no price until confirmed. Popularity not verified; Mandatory entries are proposed price leaders. Compare delivered retail price at equivalent quantity. Assess 5/10-pair bundles to spread delivery cost; no active checkout.",
+  "releaseGate": "Confirm UK dropshipping, resale permission, stock, delivered trade cost, exact variant conformity and image rights. Do not publish or enable ordering until confirmed.",
+  "products": [
+    {
+      "model": "Portwest A340",
+      "line": "Mandatory",
+      "colour": "Fluorescent yellow / black",
+      "use": "General grip",
+      "spec": "Latex foam · EN 388 2121X",
+      "source": "https://www.portwest.com/products/view/A340/YER",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Portwest",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Portwest A140",
+      "line": "Mandatory",
+      "colour": "Black",
+      "use": "Cold weather",
+      "spec": "Thermal liner · EN 388 1141X; EN 511 X1X",
+      "source": "https://www.portwest.co.uk/products/view/A140/BKR",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Portwest",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Superfit Eco PU SFE2",
+      "line": "Mandatory",
+      "colour": "Black",
+      "use": "Precision handling",
+      "spec": "PU coated · EN 388 3121A · supplier bundle of 12",
+      "source": "https://www.supertouch.com/gloves/superfit-eco-pu-gloves",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Supertouch",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Supertouch Deflector ND G251",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Cut protection",
+      "spec": "EN 388 4X42D · nitrile palm",
+      "source": "https://www.supertouch.com/gloves/supertouch-deflector-nd",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Supertouch",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Pawa PG562",
+      "line": "Professional",
+      "colour": "Black / grey",
+      "use": "Precision cut protection",
+      "spec": "EN 388 4X42E · 21 gauge · touchscreen",
+      "source": "https://www.supertouch.com/gloves/pawa-pg562-cut-resistant-nitrile-gloves",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Pawa",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Pawa PG540",
+      "line": "Professional",
+      "colour": "Grey",
+      "use": "Thermal cut protection",
+      "spec": "EN 388 2X42D · contact cold rating 2",
+      "source": "https://www.supertouch.com/gloves/pawa-pg540-cut-resistant-thermal-gloves",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Pawa",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Portwest A722",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Impact protection",
+      "spec": "EN 388 4X43CP · impact and cut C",
+      "source": "https://www.pps-ppe.com/catalogue/ppe/personal-protection-equipment/hand-protection/A722G8RM/?item_id=725",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Portwest",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Pawa PG550",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Heavy-duty cut protection",
+      "spec": "EN 388 4543F · nitrile palm",
+      "source": "https://www.supertouch.com/gloves/pawa-pg550-level-f-cut-resistant-gloves",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Pawa",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Pawa PG555",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Heavy-duty cut protection",
+      "spec": "EN 388 4X42F · sandy nitrile · touchscreen",
+      "source": "https://www.supertouch.com/gloves/pawa-pg555-level-f-cut-resistant-gloves",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Pawa",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Pawa PG251",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "Water-resistant cut protection",
+      "spec": "Water-resistant; exact protection rating to confirm",
+      "source": "https://www.supertouch.com/products/pawa-winter-gloves-collection",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Pawa",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Portwest A120",
+      "line": "Mandatory",
+      "colour": "Grey",
+      "use": "Precision handling",
+      "spec": "PU palm · EN 388 3131X",
+      "source": "https://portwest.co.uk/products/view/A120/GRR",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Portwest",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Portwest A625",
+      "line": "Professional",
+      "colour": "Fluorescent yellow / black",
+      "use": "Cut protection",
+      "spec": "Viz-Tex liner · EN 388 4X42D",
+      "source": "https://www.portwest.com/products/view/A625/Y8R",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Portwest",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Portwest A637",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Precision cut protection",
+      "spec": "18 gauge · EN 388 3X43C · touchscreen",
+      "source": "https://www.portwest.com/products/view/A637/G8R",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Portwest",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Portwest A649",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Precision cut protection",
+      "spec": "21 gauge · EN 388 4X42D · touchscreen",
+      "source": "https://www.portwest.com/products/view/A649/G8R",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Portwest",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Portwest A718",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Impact protection",
+      "spec": "EN 388 4X43CP · nitrile foam",
+      "source": "https://portwest.com/products/view/A718/G8R",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Portwest",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Portwest A732",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Heavy-duty impact and cut protection",
+      "spec": "18 gauge · EN 388 4X42F · TPR pads",
+      "source": "https://portwest.com/products/view/A732/G8R",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Portwest",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Portwest AP54",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Waterproof impact protection",
+      "spec": "EN 388 4X43FP · waterproof construction",
+      "source": "https://www.portwest.co.uk/products/view/AP54/G8R",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Portwest",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Portwest AP55",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Oil and water barrier / impact protection",
+      "spec": "EN 388 4X43DP · fully dipped nitrile",
+      "source": "https://portwest.co.uk/products/view/AP55/G8R",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Portwest",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Portwest A753",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "Waterproof cold-weather handling",
+      "spec": "EN 388 2221X · EN 511 121",
+      "source": "https://www.portwest.co.uk/products/view/A753/K8R",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Portwest",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Portwest A790",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "Anti-vibration",
+      "spec": "EN 388 4142X · EN 10819; does not replace vibration exposure controls",
+      "source": "https://www.portwest.com/products/view/A790/BKR",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "marketBenchmark": {
+        "retailer": "Power Tool World",
+        "priceExVat": 8.29,
+        "deliveryIncVat": 5.95,
+        "source": "https://www.powertoolworld.co.uk/portwest-a790-anti-vibration-gloves-black",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only, not a NOSMO selling price; delivery and size availability may differ."
+      },
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Portwest",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Snickers 9586 Power Open",
+      "line": "Professional",
+      "colour": "Black / grey",
+      "use": "Fingerless precision work",
+      "spec": "Three open fingers · EN 388; exposed fingertips not protected",
+      "source": "https://www.theworkwearco.com/products/snickers-workwear-9586-power-open-gloves",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "marketBenchmark": {
+        "retailer": "Screwfix",
+        "priceExVat": 20.825,
+        "priceIncVat": 24.99,
+        "source": "https://www.screwfix.com/c/safety-workwear/gloves/cat850338?brand=snickers&category=cat850338",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only, not a NOSMO selling price; delivery and size availability may differ."
+      },
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Snickers",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Snickers 9585 Power Core",
+      "line": "Professional",
+      "colour": "Black / grey",
+      "use": "Reinforced mechanical handling",
+      "spec": "EN 388; exact rating to confirm",
+      "source": "https://www.theworkwearco.com/products/snickers-workwear-9585-power-core-gloves",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "marketBenchmark": {
+        "retailer": "Screwfix",
+        "priceExVat": 21.65833333333333,
+        "priceIncVat": 25.99,
+        "source": "https://www.screwfix.com/c/safety-workwear/gloves/cat850338?brand=snickers&category=cat850338",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only, not a NOSMO selling price; delivery and size availability may differ."
+      },
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Snickers",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Snickers 9579 Weather Dry",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "Wet-weather handling",
+      "spec": "Waterproof range; exact model declaration to confirm",
+      "source": "https://www.snickersworkwear.co.uk/products/accessories/work-gloves",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "marketBenchmark": {
+        "retailer": "Screwfix",
+        "priceExVat": 36.65833333333334,
+        "priceIncVat": 43.99,
+        "source": "https://www.screwfix.com/c/safety-workwear/gloves/cat850338?brand=snickers&category=cat850338",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only, not a NOSMO selling price; delivery and size availability may differ."
+      },
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Snickers",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Snickers 9321 Precision Flex Light",
+      "line": "Mandatory",
+      "colour": "Black / grey",
+      "use": "Light precision handling",
+      "spec": "Exact EN 388 rating to confirm",
+      "source": "https://www.snickersworkwear.co.uk/products/accessories/work-gloves",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Snickers",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Snickers 9330 Precision Cut C",
+      "line": "Professional",
+      "colour": "Black / grey",
+      "use": "Precision cut protection",
+      "spec": "Manufacturer model name Cut C; declaration to confirm",
+      "source": "https://www.snickersworkwear.co.uk/products/accessories/work-gloves",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Snickers",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "EWM Powershield TIG",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "TIG welding",
+      "spec": "EN 12477 Type B · EN 388 2121X",
+      "source": "https://tbws.co.uk/shop/ewm-powershield-tig-glove-black-size-10/",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "TBWS",
+        "priceExVat": 8.1,
+        "source": "https://tbws.co.uk/shop/ewm-powershield-tig-glove-black-size-10/",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only, not a NOSMO selling price; delivery and size availability may differ."
+      },
+      "brand": "EWM",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Parweld Panther P3832",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "TIG welding",
+      "spec": "EN 12477 · exact type and declaration to confirm",
+      "source": "https://www.ukweldingsupplies.co.uk/product-page/parweld-panther-black-tig-gloves",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "UK Welding Supplies",
+        "priceExVat": 14,
+        "source": "https://www.ukweldingsupplies.co.uk/product-page/parweld-panther-black-tig-gloves",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only, not a NOSMO selling price; delivery and size availability may differ."
+      },
+      "brand": "Parweld",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Guide 1342",
+      "line": "Professional",
+      "colour": "Black / grey",
+      "use": "TIG welding",
+      "spec": "EN 12477 Type B · EN 388 3X32C",
+      "source": "https://www.klium.com/en/25431-guide-1342-welding-gloves-black-grey-223590848-152578",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Guide",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Mechanix FastFit",
+      "line": "Mandatory",
+      "colour": "Black",
+      "use": "General grip",
+      "spec": "EN 388 2111X; touchscreen synthetic leather",
+      "source": "https://www.mechanix.com/gb-en/gloves/all-work-gloves/MFF-05.html",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 17.99,
+        "priceExVat": 14.99,
+        "source": "https://www.mechanix.com/gb-en/gloves/all-work-gloves/MFF-05.html",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      },
+      "brand": "Mechanix",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Mechanix The Original",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "General mechanical handling",
+      "spec": "Synthetic leather; verify current declaration",
+      "source": "https://www.mechanix.com/gb-en/gloves/collections/the-original/",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 26.99,
+        "priceExVat": 22.49,
+        "source": "https://www.mechanix.com/gb-en/gloves/collections/the-original/",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      },
+      "brand": "Mechanix",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Mechanix M-Pact",
+      "line": "Professional",
+      "colour": "Black / grey",
+      "use": "Impact protection",
+      "spec": "EN 388 2121XP; TPR knuckle protection",
+      "source": "https://www.mechanix.com/gb-en/gloves/all-work-gloves/MPT-58.html?dwvar_MPT-58_color=black-grey",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 37.99,
+        "priceExVat": 31.66,
+        "source": "https://www.mechanix.com/gb-en/gloves/all-work-gloves/MPT-58.html?dwvar_MPT-58_color=black-grey",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      },
+      "brand": "Mechanix",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Mechanix The Original Hi-Viz",
+      "line": "Professional",
+      "colour": "Fluorescent yellow",
+      "use": "General mechanical handling",
+      "spec": "EN 388 2121X; touchscreen",
+      "source": "https://www.mechanix.com/gb-en/gloves/collections/best-sellers/SMG-91.html?dwvar_SMG-91_color=fluorescent-yellow",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 29.99,
+        "priceExVat": 24.99,
+        "source": "https://www.mechanix.com/gb-en/gloves/collections/best-sellers/SMG-91.html?dwvar_SMG-91_color=fluorescent-yellow",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      },
+      "brand": "Mechanix",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Mechanix SpeedKnit Utility Hi-Viz",
+      "line": "Mandatory",
+      "colour": "Fluorescent yellow",
+      "use": "General grip",
+      "spec": "EN 388 4121X; microfoam grip",
+      "source": "https://www.mechanix.com/gb-en/gloves/all-work-gloves/S1DE-91.html?dwvar_S1DE-91_color=fluorescent-yellow",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 3.99,
+        "priceExVat": 3.33,
+        "source": "https://www.mechanix.com/gb-en/gloves/all-work-gloves/S1DE-91.html?dwvar_S1DE-91_color=fluorescent-yellow",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      },
+      "brand": "Mechanix",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Mechanix Hi-Viz M-Pact 2",
+      "line": "Professional",
+      "colour": "Fluorescent yellow",
+      "use": "Impact protection",
+      "spec": "EN 388 2111XP; padded palm",
+      "source": "https://www.mechanix.com/gb-en/gloves/oil-gas/SP2.html?dwvar_SP2_color=fluorescent-yellow",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 47.99,
+        "priceExVat": 39.99,
+        "source": "https://www.mechanix.com/gb-en/gloves/oil-gas/SP2.html?dwvar_SP2_color=fluorescent-yellow",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      },
+      "brand": "Mechanix",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Mechanix Hi-Viz M-Pact D5",
+      "line": "Professional",
+      "colour": "Fluorescent yellow",
+      "use": "Heavy-duty impact and cut protection",
+      "spec": "EN 388 2X43DP",
+      "source": "https://www.mechanix.com/gb-en/gloves/oil-gas/SMP-C91.html?dwvar_SMP-C91_color=fluorescent-yellow",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 43.99,
+        "priceExVat": 36.66,
+        "source": "https://www.mechanix.com/gb-en/gloves/oil-gas/SMP-C91.html?dwvar_SMP-C91_color=fluorescent-yellow",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      },
+      "brand": "Mechanix",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Mechanix Hi-Viz M-Pact",
+      "line": "Professional",
+      "colour": "Fluorescent yellow",
+      "use": "Impact protection",
+      "spec": "EN 388 2121XP",
+      "source": "https://www.mechanix.com/gb-en/gloves/oil-gas/SMP.html?dwvar_SMP_color=fluorescent-yellow",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 38.99,
+        "priceExVat": 32.49,
+        "source": "https://www.mechanix.com/gb-en/gloves/oil-gas/SMP.html?dwvar_SMP_color=fluorescent-yellow",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      },
+      "brand": "Mechanix",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Mechanix Hi-Viz Original F6",
+      "line": "Professional",
+      "colour": "Fluorescent yellow",
+      "use": "Cut protection",
+      "spec": "Listed EN 388 2X43D; verify declaration and model naming",
+      "source": "https://www.mechanix.com/gb-en/gloves/collections/the-original/SMG-C.html?dwvar_SMG-C_color=fluorescent-yellow",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 34.99,
+        "priceExVat": 29.16,
+        "source": "https://www.mechanix.com/gb-en/gloves/collections/the-original/SMG-C.html?dwvar_SMG-C_color=fluorescent-yellow",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      },
+      "brand": "Mechanix",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Mechanix FastFit F6",
+      "line": "Professional",
+      "colour": "Fluorescent yellow",
+      "use": "Cut protection",
+      "spec": "Manufacturer page has conflicting cut ratings; withhold rating until declaration checked",
+      "source": "https://www.mechanix.com/gb-en/gloves/industrial-gloves/SFF-C.html",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Mechanix",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Mechanix M-Pact Fingerless Covert",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "Fingerless precision work",
+      "spec": "Exposed fingers unprotected; declaration pending",
+      "source": "https://www.mechanix.com/gb-en/gloves/collections/m-pact/",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 29.99,
+        "priceExVat": 24.99,
+        "source": "https://www.mechanix.com/gb-en/gloves/collections/m-pact/",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      },
+      "brand": "Mechanix",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Mechanix Specialty 0.5mm",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Precision handling",
+      "spec": "Thin palm; exact declaration pending",
+      "source": "https://www.decathlon.co.uk/brands/mechanix",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Decathlon marketplace",
+        "priceIncVat": 29.99,
+        "priceExVat": 24.99,
+        "source": "https://www.decathlon.co.uk/brands/mechanix",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      },
+      "brand": "Mechanix",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Mechanix ColdWork FastFit Covert",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "Cold weather",
+      "spec": "Winter glove; exact declaration pending",
+      "source": "https://www.mechanix.com/gb-en/gloves/collections/fastfit/",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 26.99,
+        "priceExVat": 22.49,
+        "source": "https://www.mechanix.com/gb-en/gloves/collections/fastfit/",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      },
+      "brand": "Mechanix",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Mechanix M-Pact 2 Covert",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "Impact protection",
+      "spec": "Impact design; exact declaration pending",
+      "source": "https://www.mechanix.com/gb-en/gloves/collections/m-pact/",
+      "marginPercent": {
+        "min": 30,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Mechanix",
+        "priceIncVat": 44.99,
+        "priceExVat": 37.49,
+        "source": "https://www.mechanix.com/gb-en/gloves/collections/m-pact/",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      },
+      "brand": "Mechanix",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "ATG MaxiFlex Ultimate 42-874",
+      "line": "Mandatory",
+      "colour": "Grey / black",
+      "use": "Precision handling",
+      "spec": "Nitrile microfoam palm; AD-APT",
+      "source": "https://www.safetygloves.co.uk/maxiflex-atg-gloves.html",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Workwear.co.uk",
+        "priceIncVat": 3.66,
+        "priceExVat": 3.05,
+        "source": "https://www.workwear.co.uk/maxiflex-gloves.html",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      },
+      "brand": "ATG",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "ATG MaxiFlex Ultimate 42-875",
+      "line": "Mandatory",
+      "colour": "Grey / black",
+      "use": "Precision handling",
+      "spec": "Three-quarter nitrile microfoam coating",
+      "source": "https://www.safetygloves.co.uk/maxiflex-atg-gloves.html",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "SafetyGloves.co.uk",
+        "priceIncVat": 4.92,
+        "priceExVat": 4.1,
+        "source": "https://www.safetygloves.co.uk/maxiflex-atg-gloves.html",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      },
+      "brand": "ATG",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "ATG MaxiFlex Endurance 42-848",
+      "line": "Mandatory",
+      "colour": "Grey / black",
+      "use": "General grip",
+      "spec": "Dotted palm; exact colour and declaration to confirm",
+      "source": "https://www.safetygloves.co.uk/maxiflex-atg-gloves.html",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Workwear.co.uk",
+        "priceIncVat": 5.06,
+        "priceExVat": 4.22,
+        "source": "https://www.workwear.co.uk/maxiflex-gloves.html",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      },
+      "brand": "ATG",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "ATG MaxiFlex Elite 42-274",
+      "line": "Mandatory",
+      "colour": "Grey / black",
+      "use": "Precision handling",
+      "spec": "Light palm-coated glove; exact colour and declaration to confirm",
+      "source": "https://www.workwear.co.uk/maxiflex-gloves.html",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Workwear.co.uk",
+        "priceIncVat": 4.62,
+        "priceExVat": 3.85,
+        "source": "https://www.workwear.co.uk/maxiflex-gloves.html",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      },
+      "brand": "ATG",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "uvex unilite 7700",
+      "line": "Mandatory",
+      "colour": "Grey / black",
+      "use": "Precision handling",
+      "spec": "EN 388 4121X; NBR/PU coating",
+      "source": "https://www.uvex-safety.co.uk/en/products/safety-gloves/uvex-unilite-7700-60585-UK/",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "uvex",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "uvex phynomic allround",
+      "line": "Mandatory",
+      "colour": "Grey / black",
+      "use": "General grip",
+      "spec": "EN 388 3121X; aqua-polymer foam",
+      "source": "https://www.uvex-safety.co.uk/en/products/safety-gloves/uvex-phynomic-allround-60049-UK/",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "uvex",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "uvex unidur 6643",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Cut protection",
+      "spec": "EN 388 4344B; NBR coated",
+      "source": "https://www.uvex-safety.co.uk/en/products/safety-gloves/uvex-unidur-6643-60314-UK/",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "uvex",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "uvex unidur 6659 foam",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Precision cut protection",
+      "spec": "EN 388 4X44C; nitrile foam",
+      "source": "https://www.uvex-safety.co.uk/en/products/safety-gloves/uvex-unidur-6659-foam-60938-UK/",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "uvex",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "uvex unipur 6634",
+      "line": "Mandatory",
+      "colour": "Grey / black",
+      "use": "General grip",
+      "spec": "EN 388 4131X; NBR coating",
+      "source": "https://www.uvex-safety.co.uk/en/products/safety-gloves/uvex-unipur-6634-60321-UK/",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "uvex",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "DEWALT Padded Powertool Grip",
+      "line": "Professional",
+      "colour": "Black / grey",
+      "use": "Power tool handling",
+      "spec": "Padded palm; not a certified anti-vibration claim",
+      "source": "https://www.screwfix.com/c/safety-workwear/work-gloves/cat850338?brand=dewalt&producttype=gloves",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Screwfix",
+        "priceIncVat": 16.29,
+        "priceExVat": 13.58,
+        "source": "https://www.screwfix.com/c/safety-workwear/work-gloves/cat850338?brand=dewalt&producttype=gloves",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      },
+      "brand": "DEWALT",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Milwaukee Winter Cut Level 5",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Thermal cut protection",
+      "spec": "UK retailer description; exact EN 388 and EN 511 declaration pending",
+      "source": "https://www.screwfix.com/c/work-gloves/cat850338?brand=milwaukee&parentcolour=black",
+      "marginPercent": {
+        "min": 25,
+        "max": 30
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "Screwfix",
+        "priceIncVat": 15.99,
+        "priceExVat": 13.33,
+        "source": "https://www.screwfix.com/c/work-gloves/cat850338?brand=milwaukee&parentcolour=black",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery, VAT treatment and stock to reconfirm."
+      },
+      "brand": "Milwaukee",
+      "packUnit": "pairs"
+    },
+    {
+      "model": "Ansell HyFlex 11-840",
+      "line": "Mandatory",
+      "colour": "Grey / black",
+      "use": "General grip",
+      "spec": "15 gauge, foam nitrile; supplier pack 12 pairs",
+      "source": "https://www.ansell.com/gb/en/products/hyflex-11-840",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packUnit": "pairs",
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "brand": "Ansell"
+    },
+    {
+      "model": "HexArmor Helix 1095",
+      "line": "Professional",
+      "colour": "Grey / black",
+      "use": "Impact protection",
+      "spec": "EN 388 4121XP; yellow accents, exact shade must be confirmed",
+      "source": "https://www.uvex-safety.com/en/products/safety-gloves/impact-protection-glove-hexarmor-helix-series-1095-6064207/",
+      "marginPercent": {
+        "min": 25,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packUnit": "pairs",
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "colourVerification": "Yellow accent shade unconfirmed; exclude from release until confirmed fluorescent or approved.",
+      "brand": "HexArmor"
+    },
+    {
+      "model": "Aurelia Bold",
+      "line": "Mandatory",
+      "colour": "Black",
+      "use": "Disposable nitrile",
+      "spec": "Powder-free nitrile; confirm relevant declaration",
+      "source": "https://www.safetygloves.co.uk/black-nitrile-gloves.html",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packUnit": "boxes",
+      "unitsPerBox": 100,
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "SafetyGloves.co.uk",
+        "priceExVat": 6,
+        "priceIncVat": 7.2,
+        "unit": "box of 100 gloves",
+        "source": "https://www.safetygloves.co.uk/black-nitrile-gloves.html",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery and VAT treatment to reconfirm."
+      },
+      "brand": "Aurelia"
+    },
+    {
+      "model": "Unigloves Black Pearl GP003",
+      "line": "Mandatory",
+      "colour": "Black",
+      "use": "Disposable nitrile",
+      "spec": "Powder-free nitrile; verify chemical suitability per substance",
+      "source": "https://www.safetygloves.co.uk/black-nitrile-gloves.html",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packUnit": "boxes",
+      "unitsPerBox": 100,
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "SafetyGloves.co.uk",
+        "priceExVat": 3.75,
+        "priceIncVat": 4.5,
+        "unit": "box of 100 gloves",
+        "source": "https://www.safetygloves.co.uk/black-nitrile-gloves.html",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery and VAT treatment to reconfirm."
+      },
+      "brand": "Unigloves"
+    },
+    {
+      "model": "Grippaz Black",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "Disposable nitrile",
+      "spec": "Textured nitrile grip; verify suitability per task",
+      "source": "https://www.safetygloves.co.uk/black-nitrile-gloves.html",
+      "marginPercent": {
+        "min": 25,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packUnit": "boxes",
+      "unitsPerBox": 50,
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "SafetyGloves.co.uk",
+        "priceExVat": 4.96,
+        "priceIncVat": 5.95,
+        "unit": "box of 50 gloves",
+        "source": "https://www.safetygloves.co.uk/black-nitrile-gloves.html",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery and VAT treatment to reconfirm."
+      },
+      "brand": "Grippaz"
+    },
+    {
+      "model": "Black Mamba BX-BMG",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "Disposable nitrile",
+      "spec": "Textured nitrile; chemical compatibility to confirm",
+      "source": "https://www.safetygloves.co.uk/black-mamba-disposable-nitrile-gloves-bx-bmg.html",
+      "marginPercent": {
+        "min": 25,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packUnit": "boxes",
+      "unitsPerBox": 100,
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "SafetyGloves.co.uk",
+        "priceExVat": 16.66,
+        "priceIncVat": 19.99,
+        "unit": "box of 100 gloves",
+        "source": "https://www.safetygloves.co.uk/black-mamba-disposable-nitrile-gloves-bx-bmg.html",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery and VAT treatment to reconfirm."
+      },
+      "brand": "Black Mamba"
+    },
+    {
+      "model": "Polyco Bodyguards GL896",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "Disposable nitrile",
+      "spec": "Type B chemical protection listed; verify substances and breakthrough time",
+      "source": "https://www.safetygloves.co.uk/black-nitrile-gloves.html",
+      "marginPercent": {
+        "min": 25,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packUnit": "boxes",
+      "unitsPerBox": 100,
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "SafetyGloves.co.uk",
+        "priceExVat": 7.4,
+        "priceIncVat": 8.88,
+        "unit": "box of 100 gloves",
+        "source": "https://www.safetygloves.co.uk/black-nitrile-gloves.html",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery and VAT treatment to reconfirm."
+      },
+      "brand": "Polyco"
+    },
+    {
+      "model": "Skytec TX924",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "Disposable nitrile",
+      "spec": "Diamond texture; chemical suitability and exact declaration pending",
+      "source": "https://www.safetygloves.co.uk/black-nitrile-gloves.html",
+      "marginPercent": {
+        "min": 25,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packUnit": "boxes",
+      "unitsPerBox": 100,
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "SafetyGloves.co.uk",
+        "priceExVat": 10.8,
+        "priceIncVat": 12.96,
+        "unit": "box of 100 gloves",
+        "source": "https://www.safetygloves.co.uk/black-nitrile-gloves.html",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery and VAT treatment to reconfirm."
+      },
+      "brand": "Skytec"
+    },
+    {
+      "model": "Meditrade Nitril Vanta",
+      "line": "Mandatory",
+      "colour": "Black",
+      "use": "Disposable nitrile",
+      "spec": "Powder-free nitrile; exact declaration pending",
+      "source": "https://www.safetygloves.co.uk/black-nitrile-gloves.html",
+      "marginPercent": {
+        "min": 15,
+        "max": 20
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packUnit": "boxes",
+      "unitsPerBox": 100,
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "SafetyGloves.co.uk",
+        "priceExVat": 4.41,
+        "priceIncVat": 5.29,
+        "unit": "box of 100 gloves",
+        "source": "https://www.safetygloves.co.uk/black-nitrile-gloves.html",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery and VAT treatment to reconfirm."
+      },
+      "brand": "Meditrade"
+    },
+    {
+      "model": "Meditrade StellarGrip Black",
+      "line": "Professional",
+      "colour": "Black",
+      "use": "Disposable nitrile",
+      "spec": "Diamond texture, 6.5 g; exact declaration pending",
+      "source": "https://www.safetygloves.co.uk/autoclave-gloves.html",
+      "marginPercent": {
+        "min": 25,
+        "max": 35
+      },
+      "status": "supplier-verification",
+      "priceGBP": null,
+      "directDelivery": "unconfirmed",
+      "resale": "unconfirmed",
+      "packOptions": [
+        1,
+        5,
+        10
+      ],
+      "packUnit": "boxes",
+      "unitsPerBox": 50,
+      "packOptionsStatus": "proposed; supplier MOQ and landed cost must be confirmed",
+      "marketBenchmark": {
+        "retailer": "SafetyGloves.co.uk",
+        "priceExVat": 4.99,
+        "priceIncVat": 5.99,
+        "unit": "box of 50 gloves",
+        "source": "https://www.safetygloves.co.uk/autoclave-gloves.html",
+        "checked": "2026-12-06",
+        "note": "Retail comparison only; delivery and VAT treatment to reconfirm."
+      },
+      "brand": "Meditrade"
+    }
+  ]
+}
