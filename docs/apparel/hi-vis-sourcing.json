@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "scope": "Development candidates only; not imported into public shopping or checkout. No private supplier correspondence or trade prices.",
   "classScope": "Manufacturer classes describe undecorated bases only. Confirm exact colour, size and finished decorated conformity. A carton quantity is not a supplier order MOQ.",
   "designScope": "Current design direction remains 06 Dual Mesh and 09 Carbon Flow. No artwork or print field approval is implied by a candidate record.",
@@ -331,6 +331,12 @@
       "date": "2026-12-10",
       "summary": "Public sources are dated: Toolbank was once announced as exclusive UK distributor; a January 2021 notice says ToughBuilt UK moved to its own distribution; 2023 press releases mention UK retail partners. Current distributor not verified. Toolbank supplies resale trades and has an account application (https://toolbankservices.com/account-application).",
       "blocker": "Confirm Toolbank currently carries ToughBuilt and offers single-item direct dispatch. Marketplace purchases (e.g. Temu) are not a verified supply route: authenticity and resale terms unknown."
+    },
+    {
+      "supplier": "Portwest (public spec check, hi-vis pilot)",
+      "date": "2026-12-11",
+      "summary": "Fabric and fit lines added to hi-vis.html. RT23 and DX413 checked on portwest.com product pages; ES478, ES477 and PW310 facts from UK reseller pages (howsafe.co.uk, theblackshack.ltd, bksafetywear.co.uk). DX413: portwest.com lists EN ISO 20471 Class 3 (S-6XL), while MyWorkwear states Class 2 once printed; the shop keeps the lower supplier-stated Class 2.",
+      "blocker": "Garment measurements for ES478, ES477 and PW310 not obtained from an official Portwest chart; reseller tables were not published."
     }
   ]
 }
