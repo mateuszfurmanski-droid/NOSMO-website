@@ -400,7 +400,6 @@ body:has(#pattern-guide[open]){overflow:hidden}
 </dialog>
 <dialog id="tr-fit" aria-labelledby="fit-title"><div class="viewer-head"><h2 id="fit-title"></h2><button type="button" class="fit-close" aria-label="Close product details" autofocus>×</button></div>
 <div class="viewer-body"><div id="trouser-photos" class="product-gallery"></div><div class="product-sidebar"><p class="fit-brand"></p><p class="fit-description"></p><strong class="fit-price"></strong><div class="supplier-gallery-links"></div>
-<a class="fit-brand-source" target="_blank" rel="noopener" hidden>View supplier branding options</a>
 
 <p class="fit-note">Colour swatches are illustrative. NOSMO-branded trousers are proposed; approved decoration, availability and final price will be confirmed before you order. The displayed base garment price excludes unconfirmed decoration.</p>
 <p class="fit-note fit-reviews">Reviews not yet verified</p>
@@ -845,7 +844,7 @@ const seriesOf = m => /^(quantum-09|dual-mesh-06|vector-lattice-10)$/.test(m.id)
 for(const m of models) m.series=seriesOf(m);
 import { styles as trouserStyles, trouserVariants, trouserById } from './trousers.js';
 import { footwearPhotos } from './footwear-photos.js?rev=visual1';
-import { mountTrousers, photoElement as outfitTrouserPhoto } from './trouser-gallery.js?rev=gallery3';
+import { mountTrousers, photoElement as outfitTrouserPhoto } from './trouser-gallery.js?rev=gallery4';
 
 const outfitMatches = {
  'quantum-09':['6241','Snickers AllroundWork 6241'],
@@ -910,7 +909,7 @@ for (const model of models) {
  teeComparisonGrid.append(article);
 }
 import { productViews } from './product-views.js?rev=visual1';
-import {mountProductGallery, showProductSources} from './product-gallery.js?rev=gallery3';
+import {mountProductGallery, showProductSources} from './product-gallery.js?rev=gallery4';
 import { mountCatalogueEntries } from './catalogue-entries.js?rev=listing-links';
 import { mountShopSearch } from './shop-search.js?rev=crew-packs';
 const publishedCatalogue = mountCatalogueEntries({

@@ -1,6 +1,6 @@
-import { colours, styles, trouserVariants, printedOffers } from './trousers.js?rev=singlepair1';
+import { colours, styles, trouserVariants, printedOffers } from './trousers.js?rev=singlepair2';
 
-import {mountProductGallery, showProductSources} from './product-gallery.js?rev=gallery3';
+import {mountProductGallery, showProductSources} from './product-gallery.js?rev=gallery4';
 import {trouserMedia} from './supplier-media.js';
 
 const money = n => new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP'}).format(n / 100);
@@ -157,9 +157,6 @@ export function mountTrousers(selected, updateBasket) {
     dialog.querySelector('.fit-note').textContent = 'We confirm size, availability, delivery and the final price for your crew enquiry.';
     dialog.querySelector('.fit-price').textContent = money(style.price) + ' estimated per pair, incl. VAT';
     showPhotos(style,variant);
-    const brandingLink = dialog.querySelector('.fit-brand-source');
-    brandingLink.hidden = !style.brandingSource;
-    if (style.brandingSource) brandingLink.href = style.brandingSource;
 
     variantField.replaceChildren(...list.map(v => option(v.id,v.detail)));
     variantField.value = variant.id;

@@ -96,6 +96,12 @@ export function mountProductGallery(host) {
   return {set};
 }
 
+// Customers only get links to the brand's own site, never to a shop that sells the same item.
+const brandHosts = new Set(['albatros.shoes','amblerssafety.com','apacheindustrialworkwear.co.uk','blaklader.uk','dewaltfootwear.com','dewaltworkwear.co.uk','diadorautility.com','ejendals.com','portwest.co.uk','portwest.com','puma-safety.com','regattaprofessional.com','rockfall.com','scruffs.com','shopcaterpillar.co.uk','snickersworkwear.co.uk','strauss.com','tuffstuffworkwear.co.uk']);
+const isBrandPage = href => {
+  try { return brandHosts.has(new URL(href).hostname.replace(/^www\./,'')); } catch { return false; }
+};
+
 export function showProductSources(host, media, source, isSheet = false) {
   host.replaceChildren();
   const makeLink = (href, text) => {
@@ -106,6 +112,7 @@ export function showProductSources(host, media, source, isSheet = false) {
     link.textContent = text;
     return link;
   };
-  if (media.source || source) host.append(makeLink(media.source || source, isSheet && !media.source ? 'Manufacturer specification' : 'Manufacturer product page'));
-  if (media.spin) host.append(makeLink(media.spin, 'Manufacturer 360° view'));
+  const page = [media.source, source].find(isBrandPage);
+  if (page) host.append(makeLink(page, isSheet && page === source ? 'Manufacturer specification' : 'Manufacturer product page'));
+  if (isBrandPage(media.spin)) host.append(makeLink(media.spin, 'Manufacturer 360° view'));
 }

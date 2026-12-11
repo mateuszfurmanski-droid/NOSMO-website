@@ -40,7 +40,7 @@ export const styles = [
   {key:'T803', brand:'Portwest', name:'KX3 Flexi Joggers', purpose:'Work joggers', price:5159,
     description:'Slim work joggers with an elasticated waist and cargo storage.', fit:'Letter size', example:'M',
     logoEnquiry:'A left-thigh NOSMO print is under review; the supplier has confirmed tracked delivery and plain-packaged direct dispatch, while resale terms and the final price are awaiting confirmation.',
-    url:'https://kingstonbranding.co.uk/product/portwest-kx3-flexi-joggers-t803/', colours:[black,['grey','Metal Grey']]},
+    url:'https://www.portwest.com/products/view/T803/', colours:[black,['grey','Metal Grey']]},
   {key:'1459-1845', brand:'Blåkläder', name:'Service Trousers Stretch', purpose:'Service & installation', price:9456,
     description:'Lightweight service trousers with articulated knees, stretch at the seat and a zipped leg pocket.', fit:'UK waist and length', example:'34R',
     logoEnquiry:'The supplier accepts branding enquiries. Position and method are confirmed individually.',
