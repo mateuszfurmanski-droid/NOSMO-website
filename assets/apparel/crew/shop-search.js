@@ -7,7 +7,8 @@ function normalize(value) {
     .replace(/\b(?:hi ?vi[sz]|high ?vi[sz](?:ibility)?)\b/g, 'hi vis')
     .replace(/\bknee ?pads?\b/g, 'kneepad')
     .replace(/\bjumpers?\b/g, 'sweatshirt')
-    .replace(/\bknives\b/g, 'knife');
+    .replace(/\bknives\b/g, 'knife')
+    .replace(/\b(?:t shirts?|tshirts?|tee ?shirts?|tees?(?! jays))\b/g,'tshirt');
 }
 
 // A plural also finds the singular, matched from the start of a word.
