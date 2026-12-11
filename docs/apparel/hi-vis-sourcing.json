@@ -288,7 +288,8 @@
       "date": "2026-12-08",
       "summary": "See hv-stonekit-84628.",
       "blocker": "OWNER HOLD: do not contact Strauss. Proof approval / chargeable setup requires owner authorisation.",
-      "ownerHold": "2026-12-08 owner decision (relayed 2026-12-09, Ref NOS-1209-M0): Strauss is not being pursued; no further messages, proof approval or production without a new owner decision. Note: follow-up C2 was sent 2026-12-09 10:26 after this hold was relayed - no further mail to Strauss."
+      "ownerHold": "2026-12-08 owner decision (relayed 2026-12-09, Ref NOS-1209-M0): Strauss is not being pursued; no further messages, proof approval or production without a new owner decision. Note: follow-up C2 was sent 2026-12-09 10:26 after this hold was relayed - no further mail to Strauss.",
+      "cancellation": "Cancellation of the unpaid, unapproved order confirmation 9832688 was sent 2026-12-10. Checked 2026-12-11: only an automatic acknowledgement (#8508707) has arrived; written cancellation is not yet confirmed. No payment is to be made."
     },
     {
       "supplier": "MyWorkwear (Portwest)",
