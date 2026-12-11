@@ -2,7 +2,21 @@ const maxResults = 40;
 
 function normalize(value) {
   return String(value ?? '').normalize('NFKD').replace(/\p{M}/gu, '')
-    .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+    .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
+    // Common spellings customers type, applied to queries and listings alike.
+    .replace(/\b(?:hi ?vi[sz]|high ?vi[sz](?:ibility)?)\b/g, 'hi vis')
+    .replace(/\bknee ?pads?\b/g, 'kneepad')
+    .replace(/\bjumpers?\b/g, 'sweatshirt')
+    .replace(/\bknives\b/g, 'knife');
+}
+
+// A plural also finds the singular, matched from the start of a word.
+// Not for these: "short" is a sleeve length and "cap" is a boot toe cap.
+const pluralOnly = new Set(['shorts', 'caps']);
+
+function has(text, word) {
+  return text.includes(word) ||
+    (word.length > 3 && word.endsWith('s') && !pluralOnly.has(word) && (' ' + text).includes(' ' + word.slice(0, -1)));
 }
 
 function prepare(item) {
@@ -13,10 +27,10 @@ function prepare(item) {
 }
 
 function rank(entry, query, words) {
-  if (!words.every(word => entry.text.includes(word))) return 0;
+  if (!words.every(word => has(entry.text, word))) return 0;
   if (entry.sku === query || entry.name === query) return 4;
   if (entry.name.includes(query)) return 3;
-  if (words.every(word => entry.identity.includes(word))) return 2;
+  if (words.every(word => has(entry.identity, word))) return 2;
   return 1;
 }
 
