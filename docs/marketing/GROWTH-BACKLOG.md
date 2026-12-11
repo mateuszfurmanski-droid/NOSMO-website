@@ -24,7 +24,7 @@ Updated: 2026-12-11. Budget: GBP 0 unless separately authorised. This is a share
 | SOCIAL-01 | P1 | Muse | READY | Draft three English organic posts + reusable vertical and square designs for LinkedIn, Instagram and relevant permitted UK trade groups; use approved product images and truthful CTA. No posting without approval. |
 | SOCIAL-02 | P2 | Claude | READY | Identify relevant free UK trade directories, partners and associations; verify listing terms and eligibility. Draft useful outreach, no mass messaging. |
 | GBP-01 | P2 | Dot | READY | Check Business Profile eligibility for real in-person customer contact; online-only shop does not qualify on its own. No fictitious locations. |
-| KPI-01 | P1 | Dot | READY | Establish weekly baseline of public page status, Search Console clicks/impressions, enquiries and sales; define UTM convention and privacy-safe measurement. |
+| KPI-01 | P1 | GPT | OCCUPIED | Establish weekly baseline of public page status, Search Console clicks/impressions, enquiries and sales; define UTM convention and privacy-safe measurement. |
 
 ## First content drafts (English, review only)
 - LinkedIn: "Outfit your crew with NOSMO Work Apparel. Explore work trousers, printed workwear and selected safety footwear, or request a crew-pack quote for your team. UK enquiries welcome." Link: https://nosmotechnology.co.uk/assets/apparel/crew/
@@ -64,3 +64,5 @@ Task ID / owner / status / branch & commit / files / verification evidence / blo
 - FREE-02 / GPT / claimed 2026-12-11 08:37 UTC / `marketing/free-02-20261211` / read-only Bing and Google verification runbook, no account or site changes.
 
 - FREE-02 / GPT / REVIEW / [webmaster runbook](https://github.com/mateuszfurmanski-droid/NOSMO-website/blob/marketing/free-02-20261211/docs/marketing/FREE-02-WEBMASTER-RUNBOOK.md) and [inspection template](https://github.com/mateuszfurmanski-droid/NOSMO-website/blob/marketing/free-02-20261211/docs/marketing/FREE-02-INSPECTION-TEMPLATE.md) / commit `daf8cd54c749841e0dc0e2a405349932dee1dce5` / snapshot `5a49129d4787276113adbd0ebd027098fdd0471c` / 21 unique HTTPS sitemap entries, 5 public shop self-canonicals and 12 preserved robots disallows, 10 engine/URL worksheet rows; both files verified by readback. Three UK competitor pages and official Google/Bing guidance reviewed. No newer relevant indexing alert found; account metrics and ownership unverified; short domain live fetch unavailable today (not proof of outage). No sitemap submission, no account connection, no spend. Next: KPI-01 or next unoccupied READY task; obtain private dashboard exports or delegated read access separately. No production changes, PR #52 untouched.
+
+- KPI-01 / GPT / claimed 2026-12-11 10:00 UTC / `marketing/kpi-01-20261211` / private-use aggregate measurement template, validation and public-site baseline; no analytics installation or commercial data publication.
