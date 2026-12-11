@@ -1,6 +1,6 @@
 # NOSMO Growth & Marketing — working queue
 
-Updated: 2026-12-10. Budget: GBP 0 unless separately authorised. This is a shared working branch, not a release. Public repository: no credentials, customer data, private correspondence or confidential material.
+Updated: 2026-12-11. Budget: GBP 0 unless separately authorised. This is a shared working branch, not a release. Public repository: no credentials, customer data, private correspondence or confidential material.
 
 ## Operating rules
 - Prioritise UK construction crews and a first legitimate apparel sale; then expand NOSMO software discovery.
@@ -20,7 +20,7 @@ Updated: 2026-12-10. Budget: GBP 0 unless separately authorised. This is a share
 | SEO-04 | P1 | GPT | REVIEW | Four existing page-intent mappings, distinct English copy/FAQ, competitor research; search volume and ranking unverified. |
 | SEO-05 | P1 | GPT | REVIEW | Five live canonicals and 21-URL sitemap verified; static audit and regression script saved, no hard failures. Category Product/Offer and mobile performance risks identified; actual CWV blocked. |
 | FREE-01 | P1 | GPT | REVIEW | UK Merchant Center readiness audit complete; six Fourthwall candidates on HOLD, quote-only inventory excluded; activation blocked pending live variant and account verification. No feed submitted. |
-| FREE-02 | P1 | Dot | READY | Set up read-only checklist for Bing Webmaster Tools and Google Search Console; verify ownership and submit approved sitemap only after permission. |
+| FREE-02 | P1 | GPT (read-only audit) | IN PROGRESS | Set up read-only checklist for Bing Webmaster Tools and Google Search Console; verify ownership and submit approved sitemap only after permission. |
 | SOCIAL-01 | P1 | Muse | READY | Draft three English organic posts + reusable vertical and square designs for LinkedIn, Instagram and relevant permitted UK trade groups; use approved product images and truthful CTA. No posting without approval. |
 | SOCIAL-02 | P2 | Claude | READY | Identify relevant free UK trade directories, partners and associations; verify listing terms and eligibility. Draft useful outreach, no mass messaging. |
 | GBP-01 | P2 | Dot | READY | Check Business Profile eligibility for real in-person customer contact; online-only shop does not qualify on its own. No fictitious locations. |
@@ -60,3 +60,5 @@ Task ID / owner / status / branch & commit / files / verification evidence / blo
 - SEO-05 / GPT / claimed 2026-12-10 08:55 UTC / `marketing/seo-05-20261210` / current main snapshot `ed6dd36b08e960cd524ccb40f9d81a24acead15e` / read-only technical SEO audit and isolated regression checks; no changes to live storefront or products.
 
 - SEO-05 / GPT / REVIEW / [technical audit](https://github.com/mateuszfurmanski-droid/NOSMO-website/blob/marketing/seo-05-20261210/docs/marketing/SEO-05-TECHNICAL-AUDIT.md) and [static regression script](https://github.com/mateuszfurmanski-droid/NOSMO-website/blob/marketing/seo-05-20261210/scripts/marketing/shop-seo-audit.cjs) / commit `6479b3ef025c8784432d86e8b9f9b9e40660c136` / 5 live public URLs and 21 sitemap entries; 0 static hard-check failures; 2 negative tests caught intentional faults; 5 category-level Product/Offer entities on email-order hi-vis page; 198 source cards on multibrand, 24 visible initially by JS. No CWV measurement (PageSpeed unavailable), no authenticated Search Console metrics. SEO-01 older patch superseded by current main, no merge. Next FREE-02, then browser profiling and verified single-product landing pages. PR #52 head unchanged `fbfbbbabeae1e131e5b76b5d58c5bd4735fb7f11`; no production change, no spend.
+
+- FREE-02 / GPT / claimed 2026-12-11 08:37 UTC / `marketing/free-02-20261211` / read-only Bing and Google verification runbook, no account or site changes.
