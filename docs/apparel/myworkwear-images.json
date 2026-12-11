@@ -681,6 +681,55 @@
    "colour": "Black",
    "page_url": "https://www.myworkwear.co.uk/portwest-mechanic-80-glove",
    "page_name": "Portwest Mechanic 80 Glove"
+  },
+  {
+   "sku": "UC102",
+   "image_url": "https://assets.myworkwear.co.uk/products/6/UC102-BK-L-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/4410-premium-poloshirt-uc102.html",
+   "page_name": "Uneek Heavyweight Poloshirt"
+  },
+  {
+   "sku": "UC105",
+   "image_url": "https://assets.myworkwear.co.uk/products/9/UC105-BK-L-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/4413-active-poloshirt-uc105.html",
+   "page_name": "Uneek Active Poloshirt"
+  },
+  {
+   "sku": "UC106",
+   "image_url": "https://assets.myworkwear.co.uk/products/10/UC106-BK-L-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/4414-ladies-poloshirt-uc106.html",
+   "page_name": "Uneek Ladies Classic Poloshirt"
+  },
+  {
+   "sku": "UC905",
+   "image_url": "https://assets.myworkwear.co.uk/products/102/UC905-BlacL-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/uneek-ladies-cargo-trousers",
+   "page_name": "Uneek Ladies Cargo Trousers"
+  },
+  {
+   "sku": "UC906",
+   "image_url": "https://assets.myworkwear.co.uk/products/7282/UC906-BK-L-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/uneek-super-pro-trouser",
+   "page_name": "Uneek Super Pro Trouser"
+  },
+  {
+   "sku": "UC810",
+   "image_url": "https://assets.myworkwear.co.uk/products/92/UC810-Orange-Front-standard.webp",
+   "colour": "Orange",
+   "page_url": "https://www.myworkwear.co.uk/12844-uneek-hi-vis-short-sleeve-t-shirt-uc810.html",
+   "page_name": "Uneek Hi Vis Short Sleeve T-Shirt"
+  },
+  {
+   "sku": "UX1",
+   "image_url": "https://assets.myworkwear.co.uk/products/113/UX01-BK-L-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/9753-uneek-the-ux-polo-ux1.html",
+   "page_name": "Uneek The UX Polo"
   }
  ],
  "missing": [
@@ -723,6 +772,6 @@
    "PW_FT08": "https://www.myworkwear.co.uk/portwest-composite-wire-lace-safety-trainer-knit-s1p",
    "YK025": "https://www.myworkwear.co.uk/yoko-hi-vis-short-sleeve-t-shirt-hvj410"
   },
-  "fetchAttempt": "2026-12-10 10:30-11:00 UTC: direct fetch of these product pages was not permitted in an unattended run; web search did not return them. Listing pages carry no product image URLs. Retry in a session where the owner can approve the page fetch, or with myworkwear.co.uk allowed in network settings. Second attempt 2026-12-10 14:00 UTC (web search, then fetch of returned links): no new image. The B1007 link opened a category listing without product images, the RX102 page returned a site error, and no matching product page appeared for FC32, FT08, B1051A or B1500. Do not repeat this method; it needs an approved page fetch or network access to myworkwear.co.uk. Third attempt 2026-12-10 23:35-23:45 UTC: searches returned no matching product page for the missing codes and direct fetches of the saved links waited for approval that nobody gave. No new image."
+  "fetchAttempt": "2026-12-10 10:30-11:00 UTC: direct fetch of these product pages was not permitted in an unattended run; web search did not return them. Listing pages carry no product image URLs. Retry in a session where the owner can approve the page fetch, or with myworkwear.co.uk allowed in network settings. Second attempt 2026-12-10 14:00 UTC (web search, then fetch of returned links): no new image. The B1007 link opened a category listing without product images, the RX102 page returned a site error, and no matching product page appeared for FC32, FT08, B1051A or B1500. Do not repeat this method; it needs an approved page fetch or network access to myworkwear.co.uk. Third attempt 2026-12-10 23:35-23:45 UTC: searches returned no matching product page for the missing codes and direct fetches of the saved links waited for approval that nobody gave. No new image. Fourth attempt 2026-12-11: web search limited to myworkwear.co.uk returns numbered product pages that can be fetched without approval; this gave 7 Uneek images (UC102, UC105, UC106, UC905, UC906, UC810, UX1), which replace Uneek-hosted photos with images covered by the written permission. The Uneek-hosted photo stays as a fallback. Not visually checked. Same search for 2560, RG663, RG649 and R905X found no matching product page. UC901-UC904 pages return category listings. No permission is recorded for the remaining images.uneekclothing.com photos."
  }
 }
