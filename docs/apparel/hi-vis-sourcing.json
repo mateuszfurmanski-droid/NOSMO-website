@@ -337,6 +337,12 @@
       "date": "2026-12-11",
       "summary": "Fabric and fit lines added to hi-vis.html. RT23 and DX413 checked on portwest.com product pages; ES478, ES477 and PW310 facts from UK reseller pages (howsafe.co.uk, theblackshack.ltd, bksafetywear.co.uk). DX413: portwest.com lists EN ISO 20471 Class 3 (S-6XL), while MyWorkwear states Class 2 once printed; the shop keeps the lower supplier-stated Class 2.",
       "blocker": "Garment measurements for ES478, ES477 and PW310 not obtained from an official Portwest chart; reseller tables were not published."
+    },
+    {
+      "supplier": "Portwest (measurement charts, second attempt)",
+      "date": "2026-12-11",
+      "summary": "No official garment measurements found for ES478, ES477 or PW310: the portwest.com PW310 product page has none, documents.portwest.com refuses automated access, and searches returned no size-chart PDF for these codes.",
+      "blocker": "Do not repeat automated search; ask MyWorkwear for the charts with the next message, or add them if the owner supplies them."
     }
   ]
 }
