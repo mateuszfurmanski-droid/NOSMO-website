@@ -141,7 +141,7 @@ summary.shop-menu-row::after {
 .home-tile img { aspect-ratio: 4/5; object-fit: cover; background: #deddd5; transition: transform .25s ease; }
 .home-tile:hover img { transform: scale(1.035); }
 .home-tile strong { position: absolute; bottom: 0; left: 0; right: 0; padding: 34px 15px 15px; background: linear-gradient(transparent,#101510d9); color: #fff; font-size: 16px; }
-.home-tile[data-category='Footwear'] img { object-fit: contain; padding: 10px; mix-blend-mode: multiply; }
+.home-tile[data-category='Footwear'] img, .home-tile[data-category='Gloves'] img { object-fit: contain; padding: 10px; mix-blend-mode: multiply; }
 .home-tile[data-category='Work trousers'] img { object-position: 63% center; }
 .verification-banner { padding: 12px 15px; border: 0; border-left: 2px solid #96a183; border-radius: 0; background: #1b211b; margin: 24px 0; }
 .verification-banner p { max-width: 95ch; font-size: 13px; }
