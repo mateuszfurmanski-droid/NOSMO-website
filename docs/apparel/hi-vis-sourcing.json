@@ -351,6 +351,18 @@
       "date": "2026-12-12",
       "summary": "Follow-up to the 2026-12-08 Tajima enquiry saved as a Gmail draft (Ref NOS-1212-C1), not sent; intended for Monday 2026-12-14. Catalogue redesign at commit 4e4f993 checked locally at phone and desktop width: no script errors, category filter and add-to-quote work; supplier-hosted photos could not be loaded from the test environment. PR #52 (6 December) is behind main and includes trouser prices the owner has not approved; do not merge it as it stands.",
       "blocker": "Coral Tools has not replied; its stockist application needs the owner's signature."
+    },
+    {
+      "supplier": "Result Clothing / ISE Ltd",
+      "date": "2026-12-12",
+      "summary": "Result replied the same day: enquiry forwarded to its main UK distributor ISE Ltd, which will contact NOSMO directly about price and delivery for ship-direct orders. Result states that all requested styles (R022X, R329X, R502X, R503X, R903X, R905X) are current and in stock, that declarations are on each product page at resultworkguard.com, and that image access can be given once NOSMO is accepted as a customer.",
+      "blocker": "Awaiting ISE Ltd: trade prices, account terms, direct dispatch details and image access."
+    },
+    {
+      "supplier": "RS Components (second Tajima route)",
+      "date": "2026-12-12",
+      "summary": "Public search shows RS UK lists some Tajima tape measures (https://uk.rs-online.com/web/b/tajima). Enquiry for the 14 Tajima part numbers in the catalogue saved as a Gmail draft (Ref NOS-1212-C3), not sent.",
+      "blocker": "RS stock of these part numbers, trade price, direct dispatch and image rights not verified."
     }
   ]
 }
