@@ -363,6 +363,12 @@
       "date": "2026-12-12",
       "summary": "Public search shows RS UK lists some Tajima tape measures (https://uk.rs-online.com/web/b/tajima). Enquiry for the 14 Tajima part numbers in the catalogue saved as a Gmail draft (Ref NOS-1212-C3), not sent.",
       "blocker": "RS stock of these part numbers, trade price, direct dispatch and image rights not verified."
+    },
+    {
+      "supplier": "21 models from 10 brands (Toolstation codes)",
+      "date": "2026-12-12",
+      "summary": "The 21 cards added in dd0f461 (Snickers, Dickies, Hard Yakka, DeWalt, Stanley, CAT, Puma, Milwaukee, JCB, ProDec) carried Toolstation retail prices (checked AL761 119.99 and AL762 143.99 inc VAT on toolstation.com). No supply route or margin is confirmed, so they now show 'Price on quote', as the Tajima tools do. Quote-email wording '1 items' fixed.",
+      "blocker": "Need a supplier that ships single items (trade terms and image permission) before any price or photo is added."
     }
   ]
 }
