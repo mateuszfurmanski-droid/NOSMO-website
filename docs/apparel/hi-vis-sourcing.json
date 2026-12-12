@@ -345,6 +345,12 @@
       "date": "2026-12-11",
       "summary": "No official garment measurements found for ES478, ES477 or PW310: the portwest.com PW310 product page has none, documents.portwest.com refuses automated access, and searches returned no size-chart PDF for these codes.",
       "blocker": "Do not repeat automated search; ask MyWorkwear for the charts with the next message, or add them if the owner supplies them."
+    },
+    {
+      "supplier": "Tajima (Coral Tools) and shop check",
+      "date": "2026-12-12",
+      "summary": "Follow-up to the 2026-12-08 Tajima enquiry saved as a Gmail draft (Ref NOS-1212-C1), not sent; intended for Monday 2026-12-14. Catalogue redesign at commit 4e4f993 checked locally at phone and desktop width: no script errors, category filter and add-to-quote work; supplier-hosted photos could not be loaded from the test environment. PR #52 (6 December) is behind main and includes trouser prices the owner has not approved; do not merge it as it stands.",
+      "blocker": "Coral Tools has not replied; its stockist application needs the owner's signature."
     }
   ]
 }
