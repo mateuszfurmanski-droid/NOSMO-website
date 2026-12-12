@@ -2,6 +2,7 @@
  "permission": "MyWorkwear, written, 2026-12-09 16:14: images and descriptions from myworkwear.co.uk may be used. Images are linked from assets.myworkwear.co.uk, not stored in this repo.",
  "checked": "2026-12-09",
  "note": "Image URLs were read from the product page with the matching product code; they were not visually checked.",
+ "priceCheck": "2026-12-12: card guide prices equal the MyWorkwear public single-item VAT-inclusive price (checked RX301 15.97, RX310 25.39), so a one-item order at the card price has no NOSMO margin; delivery is extra. Owner decision on markup is open.",
  "images": [
   {
    "sku": "2500",
