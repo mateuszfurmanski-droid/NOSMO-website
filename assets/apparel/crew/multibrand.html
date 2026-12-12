@@ -34,6 +34,7 @@ main{padding:6px;max-width:1480px}
 .product-photo:not([data-failed])~.tile span{display:none}
 dialog{background:#141414;color:white;border:1px solid #555;border-radius:8px;width:min(94vw,500px);max-height:92dvh;padding:0;overscroll-behavior:contain}
 dialog::backdrop{background:#000b}
+html{scrollbar-gutter:stable}
 body:has(dialog[open]){overflow:hidden}
 #close-item{position:sticky;top:6px;float:right;z-index:2;margin:6px 6px -48px 0;border:none;border-radius:50%;background:#161616;color:white;font-size:26px;width:40px;height:40px;cursor:pointer}
 #detail{padding:16px;overflow-wrap:anywhere}
@@ -352,7 +353,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')nav.open=false});
 filters.onclick=()=>{panel.hidden=!panel.hidden;filters.setAttribute('aria-expanded',String(!panel.hidden))};
 byId('close-item').onclick=()=>dialog.close();
 dialog.onclick=e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}};
-dialog.onclose=()=>detail.replaceChildren();
+let previousY=0;
+dialog.onclose=()=>{detail.replaceChildren();window.scrollTo(0,previousY)};
 for(const card of cards){
  const title=card.querySelector('h2').textContent,meta=card.querySelector('.meta').textContent;
  const price=card.querySelector('.price')?.textContent.replace('Price on quote','Quote')||'Quote';
@@ -372,7 +374,7 @@ for(const card of cards){
      if(child.matches('h2'))copy.id='product-title';
      detail.append(copy);
    }
-   dialog.showModal();dialog.scrollTop=0;
+   previousY=window.scrollY;dialog.showModal();dialog.scrollTop=0;
  };
 }
 photo.checked=!brand.value&&!category.value;
