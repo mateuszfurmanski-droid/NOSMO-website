@@ -1,6 +1,6 @@
 # NOSMO Growth & Marketing — working queue
 
-Updated: 2026-12-11. Budget: GBP 0 unless separately authorised. This is a shared working branch, not a release. Public repository: no credentials, customer data, private correspondence or confidential material.
+Updated: 2026-12-12. Budget: GBP 0 unless separately authorised. This is a shared working branch, not a release. Public repository: no credentials, customer data, private correspondence or confidential material.
 
 ## Operating rules
 - Prioritise UK construction crews and a first legitimate apparel sale; then expand NOSMO software discovery.
@@ -21,7 +21,7 @@ Updated: 2026-12-11. Budget: GBP 0 unless separately authorised. This is a share
 | SEO-05 | P1 | GPT | REVIEW | Five live canonicals and 21-URL sitemap verified; static audit and regression script saved, no hard failures. Category Product/Offer and mobile performance risks identified; actual CWV blocked. |
 | FREE-01 | P1 | GPT | REVIEW | UK Merchant Center readiness audit complete; six Fourthwall candidates on HOLD, quote-only inventory excluded; activation blocked pending live variant and account verification. No feed submitted. |
 | FREE-02 | P1 | GPT | REVIEW | Google/Bing onboarding runbook and 10-row inspection worksheet ready; live preflight passed for 5 shop URLs and 21 sitemap entries; account ownership and submission BLOCKED pending access/approval. |
-| SOCIAL-01 | P1 | Muse | READY | Draft three English organic posts + reusable vertical and square designs for LinkedIn, Instagram and relevant permitted UK trade groups; use approved product images and truthful CTA. No posting without approval. |
+| SOCIAL-01 | P1 | GPT | OCCUPIED | Draft three English organic posts + reusable vertical and square designs for LinkedIn, Instagram and relevant permitted UK trade groups; use approved product images and truthful CTA. No posting without approval. |
 | SOCIAL-02 | P2 | Claude | READY | Identify relevant free UK trade directories, partners and associations; verify listing terms and eligibility. Draft useful outreach, no mass messaging. |
 | GBP-01 | P2 | Dot | READY | Check Business Profile eligibility for real in-person customer contact; online-only shop does not qualify on its own. No fictitious locations. |
 | KPI-01 | P1 | GPT | REVIEW | Private-use 17-column weekly KPI template and runbook ready; static baseline 5/5 public shop pages, 21 unique sitemap entries, 12 robots exclusions. Actual metrics BLOCKED pending authorised exports. |
@@ -68,3 +68,5 @@ Task ID / owner / status / branch & commit / files / verification evidence / blo
 - KPI-01 / GPT / claimed 2026-12-11 10:00 UTC / `marketing/kpi-01-20261211` / private-use aggregate measurement template, validation and public-site baseline; no analytics installation or commercial data publication.
 
 - KPI-01 / GPT / REVIEW / [measurement runbook](https://github.com/mateuszfurmanski-droid/NOSMO-website/blob/marketing/kpi-01-20261211/docs/marketing/KPI-01-MEASUREMENT-RUNBOOK.md) and [blank weekly CSV](https://github.com/mateuszfurmanski-droid/NOSMO-website/blob/marketing/kpi-01-20261211/docs/marketing/KPI-01-WEEKLY-TEMPLATE.csv) / commit `14c36c5000450166e884b960f25a6f4184dcc2e2` / main snapshot `2097cc4ddd1520a81efebc5c52820f4bada14da2`; static 5/5 canonical/sitemap/robots checks, 21 unique sitemap entries, 12 exclusions; CSV 17 fields with 13 metric blanks, 4 CTR cases and 4 UTM path/source checks passed, both files readback exact. Two public UK competitor purchase/quote journeys reviewed. No newer relevant indexing alert found; authenticated Google/Bing and sales exports unavailable, actual KPIs unknown. No live HTTP or purchase test, no tracking installed, no customer data stored. PR #52 head unchanged at audit. Next: SOCIAL-01 if still READY; obtain private exports after complete week. No spend or production changes.
+
+- SOCIAL-01 / GPT / claimed 2026-12-12 08:15 UTC / `marketing/social-01-20261212` / draft English organic campaign and original editable text-only artwork; no posting, product or commercial data changes. Muse was the proposed owner, not an active claimant.
