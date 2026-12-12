@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "scope": "Development candidates only; not imported into public shopping or checkout. No private supplier correspondence or trade prices.",
   "classScope": "Manufacturer classes describe undecorated bases only. Confirm exact colour, size and finished decorated conformity. A carton quantity is not a supplier order MOQ.",
   "designScope": "Current design direction remains 06 Dual Mesh and 09 Carbon Flow. No artwork or print field approval is implied by a candidate record.",
@@ -307,6 +307,7 @@
       "supplier": "Kingston Branding (Hull)",
       "date": "2026-12-09",
       "summary": "Corrected single-pair quote received for Portwest T803 and Snickers 6251 with one printed logo (60 mm, left thigh); it supersedes the 2 Dec figures. Quotes for 5 and 10 pairs unchanged. Confirmed in writing: tracked delivery; direct send to customer in plain packaging. Dispatch 2-5 working days after artwork approval; mock-up approved before printing. Costs are kept private in the supplier email of 2026-12-09.",
+      "followUp": "2026-12-12: reminder sent to Kingston (Ref NOS-1212-C0) asking in writing for resale permission, photo/description use, and same price for other sizes / reseller price. No reply yet. Dassy 2026-12-12: still no trade terms after the 11 Dec nudge; no Tajima/Coral Tools reply.",
       "blocker": "Still unanswered: resale of printed garments, use of Kingston product photos, other sizes at same price, lower trade/reseller price, matching tops. Shop price must be owner-approved cost plus markup; no decorated trouser product published yet."
     },
     {
