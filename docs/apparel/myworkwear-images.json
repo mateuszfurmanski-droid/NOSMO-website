@@ -1,6 +1,6 @@
 {
  "permission": "MyWorkwear, written, 2026-12-09 16:14: images and descriptions from myworkwear.co.uk may be used. Images are linked from assets.myworkwear.co.uk, not stored in this repo.",
- "checked": "2026-12-09",
+ "checked": "2026-12-12",
  "note": "Image URLs were read from the product page with the matching product code; they were not visually checked.",
  "priceCheck": "2026-12-12: card guide prices equal the MyWorkwear public single-item VAT-inclusive price (checked RX301 15.97, RX310 25.39), so a one-item order at the card price has no NOSMO margin; delivery is extra. Owner decision on markup is open.",
  "images": [
@@ -752,6 +752,90 @@
    "colour": "Black",
    "page_url": "https://www.myworkwear.co.uk/yoko-hi-vis-short-sleeve-t-shirt-hvj410",
    "page_name": "Yoko Hi-vis short sleeve t-shirt (HVJ410)"
+  },
+  {
+   "sku": "4200",
+   "image_url": "https://assets.myworkwear.co.uk/products/6336/4200bkh-thumbnail.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/soft-shell-jackets-orn-tern-softshell",
+   "page_name": "ORN Tern Softshell"
+  },
+  {
+   "sku": "4280",
+   "image_url": "https://assets.myworkwear.co.uk/products/7360/4280nvryh-thumbnail.webp",
+   "colour": "Navy/Royal",
+   "page_url": "https://www.myworkwear.co.uk/orn-orn-silverswift-softshell",
+   "page_name": "ORN Silverswift Softshell"
+  },
+  {
+   "sku": "2560",
+   "image_url": "https://assets.myworkwear.co.uk/products/6325/2560bkh-thumbnail.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/orn-orn-ladies-condor-kneepad-trouser",
+   "page_name": "ORN Ladies Condor Kneepad Trouser"
+  },
+  {
+   "sku": "2900",
+   "image_url": "https://assets.myworkwear.co.uk/products/6330/2900bkh-thumbnail.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/12772-vulture-ballistic-trouser-2900.html",
+   "page_name": "ORN Vulture Ballistic Trouser"
+  },
+  {
+   "sku": "ST171",
+   "image_url": "https://assets.myworkwear.co.uk/products/3537/5c5c3e3deb9f5b1c75ce95163ce1fcbe-standard.webp",
+   "colour": "Black/Azure",
+   "page_url": "https://www.myworkwear.co.uk/stormtech-orbiter-softshell",
+   "page_name": "Stormtech Orbiter softshell"
+  },
+  {
+   "sku": "RG649",
+   "image_url": "https://assets.myworkwear.co.uk/products/7173/RG649_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/regatta-professional-pro-ultra-light-fleece",
+   "page_name": "Regatta Professional Pro ultra light fleece"
+  },
+  {
+   "sku": "R905X",
+   "image_url": "https://assets.myworkwear.co.uk/products/2868/R905X_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/result-genuine-recycled-recycled-microfleece-top",
+   "page_name": "Result Recycled microfleece top"
+  },
+  {
+   "sku": "RX102",
+   "image_url": "https://assets.myworkwear.co.uk/products/2379/RX102_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/prortx-pro-long-sleeve-polo",
+   "page_name": "ProRTX Pro long sleeve polo"
+  },
+  {
+   "sku": "RG663",
+   "image_url": "https://assets.myworkwear.co.uk/products/2735/RG663_Navy_NewRoyal_FT-standard.webp",
+   "colour": "Navy/New Royal",
+   "page_url": "https://www.myworkwear.co.uk/regatta-professional-contrast-wicking-polo",
+   "page_name": "Regatta Professional Contrast wicking polo"
+  },
+  {
+   "sku": "B1007",
+   "image_url": "https://assets.myworkwear.co.uk/products/7629/B1007GBU-thumbnail.webp",
+   "colour": "Grey/Blue",
+   "page_url": "https://www.myworkwear.co.uk/portwest-base-k-energy-s3-hro-src",
+   "page_name": "Portwest Base K-Energy"
+  },
+  {
+   "sku": "B1051A",
+   "image_url": "https://assets.myworkwear.co.uk/products/7643/B1051ABGN-thumbnail.webp",
+   "colour": "Black/Green",
+   "page_url": "https://www.myworkwear.co.uk/portwest-base-k-landing-s3s-esd-hro-sc-fo-sr",
+   "page_name": "Portwest Base K-Landing"
+  },
+  {
+   "sku": "FT08",
+   "image_url": "https://assets.myworkwear.co.uk/products/5040/FT08BGY-thumbnail.webp",
+   "colour": "Black/Grey",
+   "page_url": "https://www.myworkwear.co.uk/portwest-composite-wire-lace-safety-trainer-knit-s1p",
+   "page_name": "Portwest Composite Textile Wire Lace Trainer"
   }
  ],
  "missing": [
