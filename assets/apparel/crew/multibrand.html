@@ -22,7 +22,7 @@ main{padding:6px;max-width:1480px}
 @media(min-width:620px){#products{--cols:4}}
 @media(min-width:820px){#products{--cols:5}}
 #products article{position:relative;min-width:0;border:1px solid black;border-radius:0;padding:0;background:white;aspect-ratio:1;overflow:hidden}
-#products article>:not(.tile):not(.product-photo){display:none}
+#products article>:not(.tile):not(.product-photo):not(.mark){display:none}
 #products .product-photo{margin:0;border-radius:0;position:absolute;inset:0;pointer-events:none}
 #products .product-photo img{padding:3px}
 #products .zoom-symbol,#products .product-photo[data-failed]{display:none}
@@ -696,7 +696,7 @@ function section(name,items,select){
  const group=node('div');group.className='type-group';types.append(node('h3',name),group);
  for(const value of items){
  const b=button(value,()=>{byId('clear-filters').click();select.value=value;types.close();panel.hidden=true;filters.setAttribute('aria-expanded','false');topRefresh()},'');
- const n=cards.filter(c=>select===trade?forTrade(c.dataset,value):badge(c.dataset)===value).length;
+ const n=cards.filter(c=>(select===trade?forTrade(c.dataset,value):badge(c.dataset)===value)&&c.querySelector('.product-photo:not([data-failed])')).length;
  b.append(node('small',String(n)));b.disabled=!n;group.append(b)
  }
 }
