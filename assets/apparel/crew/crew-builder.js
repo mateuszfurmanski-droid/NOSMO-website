@@ -161,7 +161,7 @@ nav{margin:22px 0 10px}.panel{padding:16px;margin-top:15px}.split{display:grid;g
 @media(max-width:740px){#groups{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.split{grid-template-columns:minmax(0,1fr)}.stats{gap:10px}.stats span{padding-left:9px}.stats strong{font-size:19px}.pad,.panel{padding:10px}.step{flex-wrap:wrap}.actions button,button,.open{padding:8px 6px;font-size:12px}.actions{flex-wrap:wrap}.step input{width:41px}.step button{width:28px}.pair{font-size:12px}header{gap:6px}main{padding-top:14px}.entry img{width:42px;height:53px}.tools{display:grid;grid-template-columns:1fr 1fr}.line{gap:6px}}
 `
 const html=`<style>${css}</style><dialog aria-label="Outfit your crew">
-<header><div><b>NOSMO</b>　<em>CREW</em></div><div class=line><label class=open>Load plan<input id=load type=file accept=".json" hidden></label><button id=save>Save plan</button><button id=csv class=primary>Export CSV ↓</button><button id=close>Back to shop ×</button></div></header>
+<header><div><b>NOSMO</b>　<em>CREW</em></div><div class=line><label class=open>Load plan<input id=load type=file accept=".json" hidden></label><button id=save>Save plan</button><button id=csv>Export CSV ↓</button><button class="primary quote">Email for a quote</button><button id=close>Back to shop ×</button></div></header>
 <main><div id=status role=status>Loading shop catalogue…</div><div id=body hidden>
 <nav><div><h1>Outfit your crew</h1><p>Build a kit once. Choose how many people wear it.</p></div>
 <div class=stats><span>People<strong id=count></strong></span><span>Average / person<strong id=average></strong></span><span>Crew estimate<strong id=total></strong></span></div></nav>
@@ -173,7 +173,7 @@ const html=`<style>${css}</style><dialog aria-label="Outfit your crew">
 <div class=panel id=catalog style="scroll-margin:106px"><h2>Shop catalogue</h2><input id=find type=search placeholder="Search product, brand or SKU" aria-label="Search products">
 <div class=tools><select id=cat aria-label="Category"></select><select id=brand aria-label="Brand"></select></div>
 <p class=txt id=matches></p><div id=results></div></div></div>
-<div class=panel><strong>How the estimate works</strong><p>GBP guide prices, not a final offer. Items per person are multiplied by headcount. Quantity rates and whole packs are worked out separately for each product in each group. The per-person share is rounded for display. No unlisted discount, VAT, delivery or branding charge is added. Confirm mixed sizes, availability and final charges before ordering.</p><p>Extra decoration needs a quote and approval. This planner does not certify PPE or approve print locations. Files stay on your device. Save before leaving.</p></div>
+<div class=panel><strong>How the estimate works</strong><p>GBP guide prices, not a final offer. Items per person are multiplied by headcount. Quantity rates and whole packs are worked out separately for each product in each group. The per-person share is rounded for display. No unlisted discount, VAT, delivery or branding charge is added. Confirm mixed sizes, availability and final charges before ordering.</p><p>Extra decoration needs a quote and approval. This planner does not certify PPE or approve print locations. Files stay on your device. Save before leaving.</p><p><button class="primary quote">Email this plan for a quote</button></p><small>Opens your email app. Nothing is sent until you press send.</small></div>
 </div></main></dialog>`
 const el=(tag,text,cls)=>{const a=document.createElement(tag);if(text!=null)a.textContent=text;if(cls)a.className=cls;return a}
 function button(text,fn,cls){const a=el('button',text,cls);a.onclick=fn;return a}
@@ -288,6 +288,29 @@ function exportCSV(){
  const escape=s=>'"'+String(s).replace(/^\s*[=+@-]/,"'$&").replaceAll('"','""')+'"'
  download('NOSMO-crew.csv','\ufeff'+table.map(r=>r.map(escape).join(',')).join('\r\n'),'text/csv;charset=utf-8')
 }
+async function emailQuote(){
+ const lines=['Hello NOSMO, please quote this crew kit.','','Name / company:','Delivery postcode:','']
+ let sum=0,missing=0,people=0
+ for(const g of team){
+  const b=bill(g);sum+=b.total;missing+=b.missing;people+=g.n
+  lines.push(g.name+' - '+g.n+(g.n===1?' person':' people'))
+  for(const l of b.lines)lines.push('- '+(l.p?.name||l.i.key)+', '+l.i.qty+' per person ('+l.n+' total)'+(l.i.variant?', sizes/colours: '+l.i.variant:'')+(l.i.extra?', extra logo/print':''))
+  if(!b.lines.length)lines.push('- no items chosen yet')
+  lines.push('')
+ }
+ lines.push('People: '+people,'Site guide estimate: '+money(sum,missing))
+ const text=lines.join('\n'),mail=body=>'mailto:hello@nosmo.tech?subject='+encodeURIComponent('Crew kit quote - '+people+(people===1?' person':' people'))+'&body='+encodeURIComponent(body)
+ let url=mail(text)
+ // Some mail apps cut off long mailto links, so long plans travel by clipboard or file.
+ if(url.length>1800){
+  let body='Hello NOSMO, please quote my crew kit. I have pasted the plan below:\n\n'
+  try{await navigator.clipboard.writeText(text);$('status').textContent='Plan copied. Paste it into the email to hello@nosmo.tech.'}
+  catch{download('NOSMO-quote.txt',text,'text/plain;charset=utf-8');body='Hello NOSMO, please quote my crew kit. I have attached NOSMO-quote.txt.';$('status').textContent='Plan downloaded. Attach NOSMO-quote.txt to the email to hello@nosmo.tech.'}
+  $('status').scrollIntoView({block:'center'})
+  url=mail(body)
+ }
+ location.href=url
+}
 function loadPlan(o){
  let rows=o.groups
  if(o.version==='crew-09'){
@@ -320,6 +343,7 @@ function launch(){
  $('save').onclick=()=>download('NOSMO-plan.json',JSON.stringify({version:'nosmo-crew-10',groups:team}),'application/json')
  $('load').onchange=async e=>{try{let f=e.target.files[0];if(!f||f.size>130000000)throw Error();let o=JSON.parse(await f.text());if(confirm('Replace the current groups with this plan?'))loadPlan(o)}catch{$('status').textContent='Invalid crew plan.'}finally{$('load').value=''}}
  $('csv').onclick=exportCSV
+ for(const q of root.querySelectorAll('.quote'))q.onclick=emailQuote
  $('spin').onclick=()=>{team.forEach((g,i)=>{g.angle+=Math.PI;mannequin($('groups').children[i].querySelector('canvas'),g,i)})}
  $('new').onclick=()=>{if(team.length>=9)return;team.push({name:'Group '+(team.length+1),n:1,items:[],angle:0});current=team.length-1;draw();$('editor').scrollIntoView()}
  $('remove').onclick=()=>{if(team.length===1)return;removed=[current,team.splice(current,1)[0]];current=Math.min(current,team.length-1);draw()}

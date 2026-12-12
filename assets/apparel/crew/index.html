@@ -1721,7 +1721,7 @@ async function showCrew(event){
  event?.preventDefault();
  document.getElementById('browse-menu').open=false;
  try{
-  const {openPlanner}=await (crewPlanner ||= import('./crew-builder.js?v=10a'));
+  const {openPlanner}=await (crewPlanner ||= import('./crew-builder.js?v=10b'));
   openPlanner({models,retailPence,footwearProducts,footwearGuidePrices,footwearSlug,supplierImages,
    trouserVariants,outfitTrouserPhoto,trouserStyles,crewProducts,crewProductImage,expansionCatalogue,isPublicReference,publicCatalogueReady,publishedCatalogue});
  }catch(error){crewPlanner=null;console.error(error);alert('Could not load the crew planner. Please reload the shop and try again.')}
