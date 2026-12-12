@@ -190,6 +190,7 @@ body:has(#pattern-guide[open]){overflow:hidden}
             <summary class="shop-menu-row">For businesses</summary>
             <div class="shop-menu-options">
               <button type="button" data-range="Crew workwear" aria-pressed="false">Crew workwear</button>
+              <a href="?crew=1" data-plan-crew>Crew outfit calculator</a>
               <a href="./crew-packs.html">Crew packs</a>
               <button type="button" data-range="Business" aria-pressed="false">Business enquiries</button>
             </div>
@@ -216,7 +217,8 @@ body:has(#pattern-guide[open]){overflow:hidden}
    <div class="hero-actions">
     <a class="cta" href="#shop-ready">Shop online</a>
     <a class="hero-link" href="#compare-tees">Compare T-shirts</a>
-    <a class="hero-link" href="#crew-workwear">Outfit your crew</a>
+    <a class="cta" data-plan-crew href="?crew=1">Build &amp; price your crew</a>
+    <a class="hero-link" href="#crew-workwear">Crew packs</a>
     <a class="hero-link" href="./multibrand.html?rev=7f696e6">Product gallery</a>
    </div>
   </div>
@@ -1712,6 +1714,20 @@ const publicCatalogueReady = publishedCatalogue.load(() => {
  const listing = query.get('listing');
  if (listing) publishedCatalogue.open(listing);
 });
+
+// The planner reads the same public offers that the store actually renders.
+let crewPlanner;
+async function showCrew(event){
+ event?.preventDefault();
+ document.getElementById('browse-menu').open=false;
+ try{
+  const {openPlanner}=await (crewPlanner ||= import('./crew-builder.js?v=10a'));
+  openPlanner({models,retailPence,footwearProducts,footwearGuidePrices,footwearSlug,supplierImages,
+   trouserVariants,outfitTrouserPhoto,trouserStyles,crewProducts,crewProductImage,expansionCatalogue,isPublicReference,publicCatalogueReady,publishedCatalogue});
+ }catch(error){crewPlanner=null;console.error(error);alert('Could not load the crew planner. Please reload the shop and try again.')}
+}
+document.querySelectorAll('[data-plan-crew]').forEach(a=>a.addEventListener('click',showCrew));
+if(query.get('crew')==='1')showCrew();
 
 function searchableCard(card, detailsLink, category, sku = '') {
  return {
