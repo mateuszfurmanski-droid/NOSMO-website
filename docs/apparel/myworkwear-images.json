@@ -731,6 +731,20 @@
    "colour": "Black",
    "page_url": "https://www.myworkwear.co.uk/9753-uneek-the-ux-polo-ux1.html",
    "page_name": "Uneek The UX Polo"
+  },
+  {
+   "sku": "FC32",
+   "image_url": "https://assets.myworkwear.co.uk/products/4787/FC32BZR-thumbnail.webp",
+   "colour": "Black / Zoom Grey",
+   "page_url": "https://www.myworkwear.co.uk/13660-portwest-composite-textile-trainer-s1ps-esd-sr-fo-fc32-pwfc32.html",
+   "page_name": "Portwest Composite Textile Trainer S1PS ESD SR FO FC32"
+  },
+  {
+   "sku": "SH073",
+   "image_url": "https://assets.myworkwear.co.uk/products/7758/SH073_Black_FT-standard.webp",
+   "colour": "Black",
+   "page_url": "https://www.myworkwear.co.uk/scruffs-harbour-microfleece-jacket",
+   "page_name": "Scruffs Harbour microfleece jacket"
   }
  ],
  "missing": [
@@ -744,7 +758,6 @@
   "RG649",
   "R905X",
   "3260",
-  "SH073",
   "RX102",
   "RG663",
   "RG579",
